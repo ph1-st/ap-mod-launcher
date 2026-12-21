@@ -151,6 +151,25 @@ def test_coverage_counts_lines_as_file_mode_translates_them(tmp_path: Path):
     assert [line.jp for line in labels] == ["剧情", "开发"]
 
 
+def test_lines_the_database_skips_are_labels_not_missing(tmp_path: Path):
+    from ap_modding import translation_db
+    from ap_modding.translation_db import Entry
+
+    translation_db.write(
+        tmp_path, [Entry("普攻四段", "", "skip"), Entry("確定", "OK")], "2026.12.21.1", ""
+    )
+    db = translation_db.load(tmp_path, tmp_path / "none")
+    lines = [
+        Line("game", "1", "普攻四段"),  # kanji only, passes as Japanese; the database skips it
+        Line("game", "2", "新しい台詞"),
+        Line("menu", "k", "確定"),
+    ]
+    counts, missing, labels = textscan.coverage(lines, db)
+    assert counts["game"] == {"japanese": 1, "translated": 0, "chinese": 1}
+    assert [line.jp for line in missing] == ["新しい台詞"]
+    assert [line.jp for line in labels] == ["普攻四段"]
+
+
 def test_lines_written_and_read_back_are_the_same(tmp_path: Path):
     lines = [
         Line("game", "1", "行商ラビン\n次の行"),

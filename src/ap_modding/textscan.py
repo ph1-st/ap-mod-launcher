@@ -285,7 +285,10 @@ def coverage(lines: Iterable[Line], db) -> tuple[dict, list[Line], list[Line]]:
     """Which of the game's lines the translation database (translation_db.Database) gives
     English, as file mode applies it (game text also through lines with other spacing or
     numbers). Returns per place {"japanese", "translated", "chinese"}, the Japanese lines
-    without English and the Chinese labels without English (each text once per place)."""
+    without English and the Chinese labels without English (each text once per place).
+    A line the database marks "skip" is a developer label by the translation's own
+    decision: it counts and is listed with the labels, never as missing (otherwise every
+    Translate missing lines would send the database's skipped labels again)."""
     table = english.translation_table(db.pairs())
     templates = english.number_templates(table)
     counts = {place: {"japanese": 0, "translated": 0, "chinese": 0} for place in SOURCES}
@@ -296,11 +299,13 @@ def coverage(lines: Iterable[Line], db) -> tuple[dict, list[Line], list[Line]]:
         if (line.source, line.jp) in seen:
             continue
         seen.add((line.source, line.jp))
+        entry = db.entries.get(line.jp)
+        skipped = entry is not None and entry.status == "skip"
         done = db.english(line.jp) is not None
-        if not done and line.source == "game":
+        if not done and line.source == "game" and not skipped:
             done = english.translate(line.jp.encode(), table, templates)[0] is not None
         place = counts.setdefault(line.source, {"japanese": 0, "translated": 0, "chinese": 0})
-        if line.kind == "chinese":
+        if line.kind == "chinese" or skipped:
             place["chinese"] += 1
             if not done:
                 labels.append(line)
