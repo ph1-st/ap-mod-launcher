@@ -853,3 +853,132 @@ Driving a star wedge into star-vein-rich land makes it resonate with the element
 | **Starlight Exchange (星灯り交換所)** | Spends Flowing Light Fragments |
 | L5 Sports Day (L5運動会) (proposed) | |
 | Three Great Paranormal Incidents (三大怪異事件) (proposed) | Mansion rumors quest |
+
+## Added 2026-12-21
+
+## Fleece
+- Trading in Fleece requires a **Trade Permit (商業許可証)**. Charlulu shells are not accepted.
+- With the Starborn's guarantee, Chiyo can pay a small deposit up front when buying at the Fleece Marché.
+
+## Festival of the Hunt systems
+- Training consumes **Focus (集中)** and funds. Low Focus raises the chance of **Indomitable (不撓不屈)** outcomes.
+- **Street Performance** earns money and relieves fatigue.
+- **Travels (遊歴)** let Chiyo meet Good Friends and Kibo, clear hunt quests and find Uni opportunities.
+- **Hunting Points** buy teachings from Good Friends: higher starting stats, starting Affection and new supporters.
+- **Hard Mode** unlocks for the Iai, Foe-Taming, Counter and Mind's Eye starts. It gives more starting funds and harder sorties.
+- Treasure maps lead, for **Action Points (行動力)**, to Lost Forest hunts. These need a **High-Class Hunting Pass (高級狩猟許可証)** with a rescue service included.
+
+## Sprout Valley
+- Plants in the Tower of Heaven showed Symphoria that the ruin was in use a hundred moons ago.
+- A stone tablet from a dead dragonkin warrior, set into a pedestal, called down a giant sword that restored and activated the broken pedestal.
+
+## Juxia Pass
+- A rear-support base for the Chen front against the Fiends.
+- Garrison custom names the strongest soldier the Great Hero (巨侠 / 大英雄).
+- It had a Command Platform, a Martial Drill Platform and a supply road.
+- Renyang Pass guards say Fiends destroyed it and it sank underground.
+
+## Beastfolk language
+- 'Uuna!' means 'Leave it to me!'
+- Sozanka is rendered 'Zurzanka' in phrases like 'Mrsikun Zurzanka i moeta. Kodr faravel.'
+
+## Threat ranks
+- 禍位 (ruby ドゥームクラス) is Doom-class: Rudalis's rank.
+
+## Fleece
+- Gold and wheat stand for Fleece's two pillars, trade and agriculture, which makes Celesha the city's symbol.
+- The Barni's flight 13 cargo record (Reina) lists:
+  - flour, Hearty Corn, pricey Jinghua Inekaori rice, Kinsa Pumpkins and Sweet Cabbage;
+  - raw Pepe ('don't breathe deeply') and bottled Pepe;
+  - special-order Retchilf powder, a hardcover book, and wine; gold-plaque barrels are top grade.
+- A visitors' log records Qin Shi, Larin and Barrett, Massima, Joy (who left flowers), Iwano's patrol, Rachel and Rudo.
+
+## Wingfolk
+- Outsiders are barred from Wingfolk land, except those a Skyhawk accepts.
+- Rumor says blowing a plucked feather at someone is an insult. Lumi hints the Molting Festival rumor is actually true.
+- The last trial of the Rite of Flight: no one has broken the previous Hawk Lord's record.
+
+## Materials
+- Peachy feathers can substitute for flint; their flame colour suits tapestries.
+- A Frostkaya's wolf-tail plumes are the Beastfolk 'symbol of a silent oath'; extinct in its native range.
+- Cliffside Aple have tougher skin and firmer flesh.
+- A Wingfolk charm is woven from shed feathers and cotton.
+
+## Tower of Heaven details
+- A legend says fallen stars crumble into glowing sand that gathers into an endless blue sea.
+- The tower holds walls of incubators, a broken giant stone blade with an exposed energy core, rounded dragonkin statues, crystals like Karmana's, and a Dragon King Era device of unknown use (coins? drinks? a Kibo hut?).
+- An inscription reads 'Not calamity but selection; not ruin but sublimation' (conlang 'Nat Dehoken, faor selefaal. Nat aiivon, faor.').
+
+## Chen mechanisms
+- Mechanism arts can link six rooms into a looping space that traps anyone inside the array.
+
+## Fleece
+- Has a **Bazaar (バザール)**.
+- **Mercenaries (傭兵)** frequent the hunt.
+- A **Morning Training Club** dangles a prize of 30 million Uni.
+- Scams circulate, such as a 'Conqueror King' letter asking for 5,000 Uni.
+- A gang tried to tunnel into the city's vault.
+- Fergut holds martial exhibitions under the banner 'Exploring the King's Martial Arts'.
+
+## Chen Dynasty
+- Has a street act of somersaulting with a porcelain plate balanced on the head.
+
+## Kibo behaviour (Festival of the Hunt)
+- Gururu emit sleep-inducing gas.
+- Monya carry a flame on the head.
+- Otamit fear fire (a Melarid's tail) but ignore Carabecco.
+- Melarid mirror a person's steps and will roll over for dried meat.
+- Waver build dams; Mustiva builds huts for other Kibo.
+- Homy pelt intruders with fruit and call their kin with "kikiki".
+- Mailjark have hind legs and chase on land.
+- Starmy meow.
+
+## Lost Forest
+- The High-Class Hunting Pass rescue service also carries treasure chests out, collecting the pass as it does so.
+- A Pammy apparently hid a Chen-marked chest there, leaving a bamboo stick and small footprints.
+
+## Fleece
+- Has a book stall run by a Chen trader who prizes kung fu manuals.
+- Handicraft vendors buy seashells for sea-themed goods.
+
+## Qiyun and the Oni
+- **Cursed blades (妖刀)** choose wielders not by skill but by an obsession sharper than the blade. Oborokage can sense other cursed blades.
+- Yokai and Oni were once feared for their strange powers. Qiyun had a war-torn age (乱世) in which the Oni fought.
+- **Yokai Market (妖ノ市):** market the Yokai Merchants bring to Fleece.
+
+## Fiend Hunter Tournament
+- Commemorates the first lord's slaying of Fiends around Fleece. Hunters earn points by hunting; bells ring three times on hunt days, and spoils must be turned in before the third.
+- Special days reenact the first lord's 'Second Expedition' and 'Final Expedition'.
+- Prizes: 1,000,000 Uni and the adventurers' Handbook of Insights.
+- This year frenzied, Sunya-tainted Kibo (Flameraga, Raikaumo) and berserk venue Kibo disrupted it, and the Guild and Komugi are investigating.
+
+## Fleece
+- Folk legend: the first lord fought a 'World-Destroying Demon' for three days and nights and struck it down at dawn.
+- Odd jobs pay well because most adventurers chase hunt bounties.
+- Children debate whether the Federation's magitech gun or the sword is faster.
+
+## Qiyun and the Oni
+- The Oni are an old Qiyun clan: few in number, revering courage and martial skill. Other races fear their power and see their horns as an omen of calamity.
+- **Warring age:** warlords and daimyo courted the Oni, who killed one another on every battlefield. Wearied, the Oni followed the Minamoto into the Emperor's service on his promise of a peaceful life, and ended the warring age amid much hatred.
+- **War with the Federation:** the Roginia Federation then invaded with ironclads. The Oni's heavy sacrifices won the Emperor terms for a ceasefire and a trade treaty.
+- **Exile:** the Federation feared the cursed blades, and Qiyun deemed the Oni unneeded in peacetime. It issued the **Sword Abolition Edict (廃刀令)** and confined the Oni to Yuki Island. Many Oni then scattered across the continent, carrying cursed blades with them.
+- **Cursed blades:** they are forged by Oni smiths infused with Sunya (妖力). They grant great power but devour the wielder's soul, turning them into a **Blade Oni (刀鬼)**. The Minamoto forged 99 for their strongest warriors; Magatsumaru belonged to a famed Oni warrior whose soul it swallowed.
+- **Wandering yokai:** some Qiyun yokai love adventure and travel with peddlers in merchant caravans.
+- Qiyun schools hold school festivals.
+
+## Evolution Cult
+- A woman agent 'dressed like a big grape' hands out rings that create frenzied Kibo.
+
+## Colorful Parade Troupe
+- It came to Fleece at the lord's invitation for the Golden Wheat Ear Carnival and camps outside the city, in trial operation.
+- Attractions include a doll-stacking balance game and a dance-with-Kibo rhythm game.
+- Its members say no Kibo is harmed in their shows.
+- The Yokai Market is held beside it, and Shiroro was assigned to support it.
+
+## Qiyun
+- **Akatsu (赤津):** capital of Qiyun, home of the school Chiyo attended.
+
+## Cursed blades and yokai
+- Magatsumaru claims that the true 'yokai energy' lives in the human heart, not in the blade.
+- **Grudge Oni:** weak on its own. Without a host it flees into the gaps between worlds or drags the weak-hearted into an abyss of resentment. Ordinary weapons cannot harm its true body.
+- Some yokai love noisy places and mingle with people at the Yokai Market.

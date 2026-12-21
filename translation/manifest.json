@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "version": "2026.12.06.5",
-  "game": "3330236",
+  "version": "2026.12.21.1",
+  "game": "35620693",
   "file": "english.jsonl",
-  "size": 19798699,
-  "sha256": "35dcbbf5ea44c5152e3d348ec43671e1842a63f5ee820814f751dfe16f22d9ab",
-  "entries": 83108,
+  "size": 21221538,
+  "sha256": "811130f0a30f12749b38f535fa3c27daa0cc19d89eca0cade1c81c2e6b42e46e",
+  "entries": 87628,
   "status": {
     "reviewed": 76166,
     "official": 168,
-    "machine": 2533,
+    "machine": 7053,
     "skip": 4241
   },
   "lore": {
@@ -18,24 +18,24 @@
       "sha256": "e2ba729d64de1d99a0a19e368cd7c4d4137cbef1583a889db3b293317d0156ac"
     },
     "characters.md": {
-      "size": 103312,
-      "sha256": "06f58fd7b22edc7bf447cb78d72786d950c238a9c667712a84eb069509474214"
+      "size": 120091,
+      "sha256": "4a75a24aba1f3e0f6dab8e8f9cdab9c70b1a0c293a480ca147aa8b5c4648d208"
     },
     "world.md": {
-      "size": 58090,
-      "sha256": "ab0c14779ed93039eeaa94c74de0db3b2cd13dfbd921714e9e02c8f6c1fecfe2"
+      "size": 66250,
+      "sha256": "e3b664d62082fb7e4d71c0d77d55df0e83631d9a848606a84f126ca773383f5d"
     },
     "story.md": {
-      "size": 40478,
-      "sha256": "a28e14860a028771242c38168705d80ef1fb29936deab03b0df3a72f734716f1"
+      "size": 71946,
+      "sha256": "e0a03f3d5c469a9c3c05952bff8554bd43e3c8c3694e7d956962e385faa89dd1"
     },
     "glossary.jsonl": {
-      "size": 1719926,
-      "sha256": "a791c1e800c45a559b8e6341a3d682373ea4a94f4f974214bf148ff783149b6f"
+      "size": 1765531,
+      "sha256": "30f71b683dce71929735511b2db6d6f4ef087ac581718659d2a0b51d3f204b6b"
     },
     "scenes.jsonl": {
-      "size": 412201,
-      "sha256": "12792ed8a3572d3e39c40857b9ea19b6bebbe6141e57e8f4c18477b25d63ec11"
+      "size": 447067,
+      "sha256": "948fc39130e49d743b34e526ff578ffbb68eb46e342ed453f79b4edb7b81e439"
     }
   }
 }

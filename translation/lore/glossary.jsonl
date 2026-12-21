@@ -34,6 +34,7 @@
 {"jp": "11月25日", "en": "December 15", "type": "name", "about": ""}
 {"jp": "120秒以内にクリア", "en": "Clear within 120 seconds", "type": "name", "about": ""}
 {"jp": "120秒以内に敵を倒す", "en": "Defeat an enemy within 120 seconds", "type": "name", "about": ""}
+{"jp": "12in1多機能洗剤", "en": "12-in-1 Multipurpose Detergent", "type": "item", "about": "Cut-price detergent Aira's grandmother has her family use for hair, face and dishes."}
 {"jp": "12月15日", "en": "December 15", "type": "name", "about": ""}
 {"jp": "14個", "en": "14", "type": "name", "about": ""}
 {"jp": "15秒", "en": "15s", "type": "name", "about": ""}
@@ -308,6 +309,7 @@
 {"jp": "Lv.70見聞の証", "en": "Lv.70 Proof of Experience", "type": "name", "about": ""}
 {"jp": "Lv.MAX未満", "en": "Below Lv.MAX", "type": "name", "about": ""}
 {"jp": "Lキー", "en": "L Key", "type": "name", "about": ""}
+{"jp": "Mrsikun Zurzanka i moeta. Kodr faravel.", "en": "Mrsikun Zurzanka i moeta. Kodr faravel.", "type": "conlang phrase", "about": "Beastfolk phrase meaning 'I must thank Sozanka for this meeting. I look forward to meeting again.' Leave untranslated."}
 {"jp": "Mキー", "en": "M Key", "type": "name", "about": ""}
 {"jp": "NPCとインタラクトする", "en": "Interact with an NPC", "type": "name", "about": ""}
 {"jp": "NumLockキー", "en": "NumLock Key", "type": "name", "about": ""}
@@ -364,6 +366,8 @@
 {"jp": "★4キャラクターを1体選ぶ", "en": "Choose one ★4 character", "type": "name", "about": ""}
 {"jp": "★4内容一覧", "en": "★4 Contents List", "type": "name", "about": ""}
 {"jp": "★5内容一覧", "en": "★5 Contents List", "type": "name", "about": ""}
+{"jp": "『10日で100万ユニ稼ぐ方法』", "en": "\"How to Earn a Million Uni in 10 Days\"", "type": "book", "about": "Get-rich book at a stall; its contents don't match its title and are nonsense."}
+{"jp": "『5ユニで3日間を過ごす方法』", "en": "\"How to Live Three Days on 5 Uni\"", "type": "book", "about": "Thrift book that turns out to hold many real saving tips."}
 {"jp": "『いい子』のアビィ", "en": "Abby the \"Good Girl\"", "type": "name", "about": ""}
 {"jp": "『いい子の悪い夢』", "en": "\"The Good Child's Bad Dream\"", "type": "name", "about": ""}
 {"jp": "『お化け屋敷』の恐怖", "en": "The Terror of the \"Haunted House\"", "type": "name", "about": ""}
@@ -390,6 +394,7 @@
 {"jp": "『ドゥルに注意』の看板", "en": "\"Beware of Dur\" Sign", "type": "name", "about": ""}
 {"jp": "『ノノ特製豆板醤』", "en": "“Nono's Special Chili Bean Paste”", "type": "name", "about": ""}
 {"jp": "『パチ』と聞いて飛び起きる", "en": "Waking Up at the Sound of \"Pachi\"", "type": "name", "about": ""}
+{"jp": "『フリスでの田植えの日々』", "en": "\"My Rice-Planting Days in Fleece\"", "type": "book", "about": "Book title in Festival of the Hunt."}
 {"jp": "『フリスへようこそ』", "en": "\"Welcome to Fleece\"", "type": "name", "about": ""}
 {"jp": "『フリス建国史考』", "en": "\"A Study of the Founding of Fleece\"", "type": "name", "about": ""}
 {"jp": "『フリス建国史考』（抜粋）", "en": "\"A Study of the Founding of Fleece\" (Excerpt)", "type": "name", "about": ""}
@@ -404,10 +409,13 @@
 {"jp": "『借金の星』", "en": "\"Star of Debt\"", "type": "name", "about": ""}
 {"jp": "『備蓄食糧』", "en": "\"Emergency Rations\"", "type": "name", "about": ""}
 {"jp": "『傾いた』灯柱", "en": "\"Tilted\" Lamp Post", "type": "name", "about": ""}
+{"jp": "『刀鳴』秘技", "en": "\"Blade Song\" Secret Art", "type": "event encounter", "about": "Chiyo event: Rubina and Chiyo argue whether the spear or the sword is better."}
 {"jp": "『切り株会合』", "en": "\"Stump Meeting\"", "type": "name", "about": ""}
 {"jp": "『勝負師』", "en": "\"Gambler\"", "type": "character", "about": "Codename of an agent alongside 'Rhapsody' in a secret group."}
 {"jp": "『古エルデンランドの300勇士』", "en": "\"The 300 Heroes of Old Eldenland\"", "type": "name", "about": ""}
+{"jp": "『古今名刀展』", "en": "Famous Blades Old and New Exhibition", "type": "event", "about": "Limited-time sword exhibition that excites Moren."}
 {"jp": "『名探偵ミル』", "en": "\"Mir, the Great Detective\"", "type": "name", "about": ""}
+{"jp": "『因縁と言の葉』", "en": "\"Karma and Words\"", "type": "book", "about": "Book Lyudmila insists on selling when every other book is 'sold out'."}
 {"jp": "『夢遊』のクワを探す", "en": "Find the \"Sleepwalker\" Hoe", "type": "name", "about": ""}
 {"jp": "『大商団の小公女』", "en": "\"The Merchant Guild's Little Princess\"", "type": "name", "about": ""}
 {"jp": "『大地の息吹を讃えて』", "en": "\"In Praise of the Breath of the Earth\"", "type": "name", "about": ""}
@@ -438,14 +446,19 @@
 {"jp": "『清らかなる波のさざめき』", "en": "\"The Murmur of Pure Waves\"", "type": "name", "about": ""}
 {"jp": "『源家』の娘", "en": "Daughter of the 'Minamoto House'", "type": "name", "about": ""}
 {"jp": "『監視塔の伝言板』を読む", "en": "Read \"Watchtower Message Board\"", "type": "name", "about": ""}
+{"jp": "『目で見えないディテール』", "en": "\"Details the Eye Cannot See\"", "type": "book", "about": "Manual on sale at Lyudmila's shop."}
+{"jp": "『相手の力を利用する3つのコツ』", "en": "\"3 Tricks for Using Your Opponent's Strength\"", "type": "book", "about": "Manual on sale at Lyudmila's shop."}
 {"jp": "『私がフリスで田植えをした』", "en": "\"I Planted Rice in Fleece\"", "type": "name", "about": ""}
+{"jp": "『私はいかにして100体のキボとスターリンクしたか』", "en": "\"How I Star Linked with 100 Kibo\"", "type": "book", "about": "Book title in Festival of the Hunt."}
 {"jp": "『秘刃の破勢』選択ボックス", "en": "\"Hidden Blade's Breaking Force\" Select Box", "type": "name", "about": ""}
 {"jp": "『秘密基地』に入って調査する", "en": "Enter and investigate the \"Secret Base\"", "type": "name", "about": ""}
+{"jp": "『素振り』の習慣", "en": "The Practice-Swing Habit", "type": "tuning", "about": "Chiyo treats anything with a handle like a sword."}
 {"jp": "『翠緑の英冠』", "en": "\"Verdant Crown\"", "type": "name", "about": ""}
 {"jp": "『胞子解毒剤』", "en": "\"Spore Antidote\"", "type": "name", "about": ""}
 {"jp": "『蛟龍戯珠』", "en": "\"Flood Dragon Plays with the Pearl\"", "type": "name", "about": ""}
 {"jp": "『見逃せない100の美味』", "en": "\"100 Delicacies You Can't Miss\"", "type": "name", "about": ""}
 {"jp": "『角曲がりの一族』の最も頑丈な盾", "en": "The Sturdiest Shield of the \"Bent-Horn Clan\"", "type": "name", "about": ""}
+{"jp": "『解』", "en": "'Unbinding'", "type": "power", "about": "Oborokage's power, which can break a cursed blade's barrier."}
 {"jp": "『農園拡張許可』を提出する", "en": "Submit the Farm Expansion Permit", "type": "name", "about": ""}
 {"jp": "『郭小宝の手紙（一）』", "en": "\"Guo Xiaobao's Letter (I)\"", "type": "name", "about": ""}
 {"jp": "『郭小宝の手紙（二）』", "en": "\"Guo Xiaobao's Letter (II)\"", "type": "name", "about": ""}
@@ -453,6 +466,8 @@
 {"jp": "『金麦ボーイ』ジェフ", "en": "\"Golden Wheat Boy\" Jeff", "type": "name", "about": ""}
 {"jp": "『鉄輪の貴婦人』", "en": "~'Lady of the Iron Wheel'", "type": "character", "about": "Nickname of a Fleece figure who joked about the storm."}
 {"jp": "『銭』途洋々", "en": "A Bright Future Paved with Money", "type": "name", "about": ""}
+{"jp": "『驚愕！征服王の知られざる99の秘話』", "en": "\"Shocking! 99 Untold Secrets of the Conqueror King\"", "type": "book", "about": "Complete set found as Lost Forest treasure; Fergut buys it at once."}
+{"jp": "『骨格と靭帯』", "en": "\"Bones and Ligaments\"", "type": "book", "about": "Manual on sale at Lyudmila's shop."}
 {"jp": "『高速稼働する飛空船の機械原理』", "en": "\"The Mechanics of High-Speed Airships\"", "type": "name", "about": ""}
 {"jp": "『魔法の鍬物語集』", "en": "\"Tales of the Magic Hoe\"", "type": "name", "about": ""}
 {"jp": "【T】キーを押して騎乗", "en": "Press 【T】 to Ride", "type": "name", "about": ""}
@@ -549,9 +564,12 @@
 {"jp": "おやすみ〜", "en": "Good night~", "type": "name", "about": ""}
 {"jp": "おやすみ愛しい子", "en": "Good Night, Dear Child", "type": "name", "about": ""}
 {"jp": "おやすみ～", "en": "Good night~", "type": "name", "about": ""}
+{"jp": "おやつ奪還王", "en": "Snack Reclamation King", "type": "title", "about": "Mock title the children give Chiyo after she recovers their snacks, mostly crumbs, from the Waokki."}
+{"jp": "おやつ泥棒", "en": "Snack Thieves", "type": "event encounter", "about": "Waokki steal spectators' snacks."}
 {"jp": "おやつ袋", "en": "Snack Bag", "type": "name", "about": ""}
 {"jp": "おチビちゃん", "en": "Little One", "type": "name", "about": ""}
 {"jp": "お互いさま", "en": "We're Even", "type": "name", "about": ""}
+{"jp": "お使い業務", "en": "Errand Work", "type": "event encounter", "about": "Chiyo earns money running errands."}
 {"jp": "お別れ", "en": "Part Ways", "type": "name", "about": ""}
 {"jp": "お別れ確認", "en": "Farewell Confirmation", "type": "name", "about": ""}
 {"jp": "お姉さん", "en": "Young Lady", "type": "name", "about": ""}
@@ -580,12 +598,15 @@
 {"jp": "かがり火の柱", "en": "Bonfire Pillar", "type": "name", "about": ""}
 {"jp": "かがり火の準備", "en": "Preparing the Bonfire", "type": "name", "about": ""}
 {"jp": "かすり傷ひとつない", "en": "Not a Scratch", "type": "name", "about": ""}
+{"jp": "かっこいい！太刀！かっこいい！", "en": "Cool! Tachi! So Cool!", "type": "achievement", "about": "Gain two SSS-rank abilities in one ending of Festival of the Hunt."}
 {"jp": "かつての情熱", "en": "Former Passion", "type": "name", "about": ""}
 {"jp": "からくり石板を踏む", "en": "Step on the mechanism slab", "type": "name", "about": ""}
 {"jp": "かわいいほっぺ", "en": "Cute Cheeks", "type": "name", "about": ""}
 {"jp": "かわいいアメ袋", "en": "Cute Candy Bag", "type": "name", "about": ""}
 {"jp": "かわいい木登り", "en": "Adorable Tree Climbing", "type": "name", "about": ""}
+{"jp": "かわいそうな獲物……", "en": "Poor Little Prey...", "type": "encounter", "about": "Hunt of cutely dressed-up Scrain 'Fiends' that the participants adore."}
 {"jp": "かんしゃく", "en": "Tantrum", "type": "name", "about": ""}
+{"jp": "がっしりとした大型獣", "en": "The Sturdy Great Beast", "type": "quest", "about": "Festival of the Hunt hunt quest; Chiyo can 'rescue' or 'hunt' it; raises Bond Points with Han Youyou."}
 {"jp": "がっつり炭火炙り肉", "en": "Hearty Charcoal-Grilled Meat", "type": "name", "about": ""}
 {"jp": "がむしゃら", "en": "Reckless", "type": "name", "about": ""}
 {"jp": "きっとあるよ", "en": "There Must Be a Way", "type": "name", "about": ""}
@@ -646,6 +667,7 @@
 {"jp": "これまでに得た情報をまとめる", "en": "Sum up the information gathered so far", "type": "name", "about": ""}
 {"jp": "これまでの経緯をリリカに説め――", "en": "I'll explain everything so far to Lyrica—", "type": "name", "about": ""}
 {"jp": "これも料理だよ", "en": "This counts as cooking too", "type": "name", "about": ""}
+{"jp": "これ太刀なり", "en": "This Is the Way of the Tachi", "type": "achievement", "about": "Reach SS rank in any stat in Festival of the Hunt."}
 {"jp": "こんにちは", "en": "Hello", "type": "name", "about": ""}
 {"jp": "ごきげんよう", "en": "Good Day", "type": "name", "about": ""}
 {"jp": "ごちそうと激闘", "en": "Feast and Fierce Fight", "type": "name", "about": ""}
@@ -743,6 +765,7 @@
 {"jp": "その他村人", "en": "Other Charlulu villagers", "type": "character", "about": "Guug, Ronk, Reil, Seal, Nell, Jol, Anan, Tobi, Kinny, Eebe, Bessie, Gord, Penny, Nido, Gula, Shafi, Fuki, Gina, Hedy, Uzon, Sisil, Kei, Corina, Sarula, Sarara, Hawk, Vicky, Chata, Perna, Norma, Namo, Zola, Riya, Raksha, Ernest, Lian, Asam, Youga, Poya, Lyle, Yaal, Ruta"}
 {"jp": "その他規約違反", "en": "Other Violations", "type": "name", "about": ""}
 {"jp": "その必要はないよ", "en": "No Need for That", "type": "name", "about": ""}
+{"jp": "その腕前を見込んで", "en": "Trusting in Your Skill", "type": "event encounter", "about": "The mercenary Log seeks lessons."}
 {"jp": "そよ風弾", "en": "Breeze Bullet", "type": "name", "about": ""}
 {"jp": "それぞれの事情", "en": "Everyone Has Their Reasons", "type": "name", "about": ""}
 {"jp": "それって――", "en": "That means—", "type": "name", "about": ""}
@@ -778,6 +801,13 @@
 {"jp": "つぎは子鹿にもあげよう", "en": "Next, Let's Give Some to the Fawn Too", "type": "name", "about": ""}
 {"jp": "つぎは小鹿にもあげよう", "en": "Some for the Fawn Next Time", "type": "name", "about": ""}
 {"jp": "つぎは直接来てもいいよ", "en": "Next time, feel free to come in person.", "type": "name", "about": ""}
+{"jp": "つやめく宝藍のタマゴ", "en": "Lustrous Sapphire Egg", "type": "Kibo egg", "about": "Water egg guaranteed to hatch a Lazurin within 6 hatches."}
+{"jp": "つやめく氷鱗のタマゴ", "en": "Lustrous Ice Scale Egg", "type": "Kibo egg", "about": "Mysterious egg guaranteed to hatch a Jeidion within 6 hatches."}
+{"jp": "つやめく灼華のタマゴ", "en": "Lustrous Scorchbloom Egg", "type": "Kibo egg", "about": "Fire egg guaranteed to hatch a Qinghua Kitsune Kit within 6 hatches."}
+{"jp": "つやめく熾炎のタマゴ", "en": "Lustrous Emberblaze Egg", "type": "Kibo egg", "about": "Fire egg guaranteed to hatch a Dorafi within 6 hatches."}
+{"jp": "つやめく綿雪のタマゴ", "en": "Lustrous Fluffsnow Egg", "type": "Kibo egg", "about": "Ice egg guaranteed to hatch a Snobow within 6 hatches."}
+{"jp": "つやめく雷光のタマゴ", "en": "Lustrous Lightning Egg", "type": "Kibo egg", "about": "Thunder egg guaranteed to hatch an Electrilly within 6 hatches."}
+{"jp": "つやめく風翼のタマゴ", "en": "Lustrous Windwing Egg", "type": "Kibo egg", "about": "Wind egg guaranteed to hatch a Griffa within 6 hatches."}
 {"jp": "つるつるの", "en": "Smooth", "type": "name", "about": ""}
 {"jp": "でもさすがに多すぎる気がする", "en": "But This Seems Like Too Many", "type": "name", "about": ""}
 {"jp": "ときめきのプレゼント", "en": "A Heart-Fluttering Present", "type": "name", "about": ""}
@@ -793,6 +823,7 @@
 {"jp": "どこでも輝く", "en": "Shine Anywhere", "type": "name", "about": ""}
 {"jp": "どこで手に入れたの", "en": "Where Did You Get That?", "type": "name", "about": ""}
 {"jp": "どこにいるの", "en": "Where Are You?", "type": "name", "about": ""}
+{"jp": "どさくさの魚捕り", "en": "Fishing in Troubled Waters", "type": "event encounter", "about": "Ezio breaks spice-shop goods; Shiroro is involved."}
 {"jp": "どの森も特別なんだよね", "en": "Every Forest Is Special", "type": "name", "about": ""}
 {"jp": "どれだけいても撫でるのはきみ", "en": "Out of All Those, I Pet You", "type": "name", "about": ""}
 {"jp": "どんぐりお宝探検隊", "en": "~Acorn Treasure Expedition", "type": "faction", "about": "Treasure group (Nono and Titi)."}
@@ -854,6 +885,7 @@
 {"jp": "ふたりでインタラクト", "en": "Interact Together", "type": "name", "about": ""}
 {"jp": "ふたりの行方を聞き出す", "en": "Find out where the two went", "type": "name", "about": ""}
 {"jp": "ふっ", "en": "Hup", "type": "name", "about": ""}
+{"jp": "ふっくらカラベッコ", "en": "Plump Carabecco", "type": "event encounter", "about": "Trouble at the tournament decoration venue."}
 {"jp": "ふふふ～ん♪", "en": "Hehe, hmm~ ♪", "type": "name", "about": ""}
 {"jp": "ふふん～これが実力の差よ♪", "en": "Hmph~ That's the difference in our strength♪", "type": "name", "about": ""}
 {"jp": "ふらふらする少年", "en": "Wandering Boy", "type": "name", "about": ""}
@@ -882,6 +914,7 @@
 {"jp": "ぼろぼろの獣皮の大量買取", "en": "Bulk Tattered Hide Purchase", "type": "name", "about": ""}
 {"jp": "ぼろぼろの獣皮の超大量買取", "en": "Tattered Hide Mass Purchase", "type": "name", "about": ""}
 {"jp": "ぼんやりした住民", "en": "Absent-Minded Resident", "type": "name", "about": ""}
+{"jp": "ぼんやりキング", "en": "Space-Out King", "type": "event encounter", "about": "A Fleece contest of sitting perfectly still."}
 {"jp": "ぽかぽか", "en": "Toasty Warmth", "type": "name", "about": ""}
 {"jp": "まきつく蔓", "en": "Clinging Vines", "type": "name", "about": ""}
 {"jp": "まずは蝶の群れを追い払おう", "en": "First, Drive Off the Butterflies", "type": "name", "about": ""}
@@ -1298,6 +1331,7 @@
 {"jp": "イトーン大公国", "en": "~Grand Duchy of Iton", "type": "place", "about": "Snowy land with a ski resort (see also Iton Bookshop)."}
 {"jp": "イトーン書房", "en": "Iton Bookshop", "type": "name", "about": ""}
 {"jp": "イトーン苦雪出版社", "en": "Iton Bitter Snow Press", "type": "name", "about": ""}
+{"jp": "イネカオリ", "en": "Inekaori", "type": "crop", "about": "Very expensive rice transshipped from Jinghua Cape, on the Barni's cargo list."}
 {"jp": "イビルアイ", "en": "Evil Eye", "type": "enemy", "about": "Floating Fiend scout that summons the 'fiend tide' (凶潮)."}
 {"jp": "イベント", "en": "Event", "type": "name", "about": ""}
 {"jp": "イベント-御霊の戦歌", "en": "Event - War Song of the Spirits", "type": "name", "about": ""}
@@ -1321,6 +1355,7 @@
 {"jp": "インタラクト|協力攻撃", "en": "Interact|Co-op Attack", "type": "name", "about": ""}
 {"jp": "インフォストリーム獲得調整値", "en": "Infostream Gain Adjustment", "type": "name", "about": ""}
 {"jp": "インフォストリーム量", "en": "Infostream Amount", "type": "name", "about": ""}
+{"jp": "インフルエンサー", "en": "Influencer", "type": "event encounter", "about": "Maple thanks Chiyo as the tournament's most active entrant."}
 {"jp": "イヴリン", "en": "Evelyn", "type": "name", "about": ""}
 {"jp": "イースガル", "en": "Isgar", "type": "name", "about": ""}
 {"jp": "イースガルのレベルを100にする", "en": "Raise Isgar to Level 100", "type": "name", "about": ""}
@@ -1397,6 +1432,7 @@
 {"jp": "ウェーブアタック", "en": "Wave Attack", "type": "name", "about": ""}
 {"jp": "ウォリス", "en": "Wallis", "type": "name", "about": ""}
 {"jp": "ウォリック", "en": "Warwick", "type": "name", "about": ""}
+{"jp": "ウォルター", "en": "Walter", "type": "character", "about": "Curious child listening to the old storyteller."}
 {"jp": "ウォルフ", "en": "Wolf", "type": "character", "about": "Ral's Finwolf, wearing a fang necklace and collecting fangs; skips boring patrols; speaks in the Cabbird dream."}
 {"jp": "ウォルフと話す", "en": "Talk to Wolf", "type": "name", "about": ""}
 {"jp": "ウォータースプラッシュ", "en": "Water Splash", "type": "name", "about": ""}
@@ -1479,6 +1515,7 @@
 {"jp": "ウルフリット", "en": "Wolf Fries", "type": "name", "about": ""}
 {"jp": "ウンディーネ", "en": "Undine", "type": "character", "about": "Lady accompanying Horn."}
 {"jp": "ウーチ", "en": "Uchi", "type": "character", "about": "Recorder of the Charlulu hunters' rally."}
+{"jp": "ウーナ", "en": "Uuna", "type": "Beastfolk word", "about": "Beastfolk Language for 'Leave it to me!'"}
 {"jp": "エアサック", "en": "~Air Sac", "type": "item", "about": "Airship organ storing wind karma; found torn."}
 {"jp": "エイダ", "en": "Ada", "type": "character", "about": "A Rosia Empire scholar and tourist who studies Fleece culture."}
 {"jp": "エイプル", "en": "Aple", "type": "item", "about": "Fruit Kibo love; used as Gayak payment."}
@@ -1514,6 +1551,7 @@
 {"jp": "エトワリーの木材", "en": "Etoile Lumber", "type": "name", "about": ""}
 {"jp": "エド / ヴォヤット / リヴィ", "en": "~Ed / Voyatt / Livi", "type": "character", "about": "Forest keepers at Melt Lake."}
 {"jp": "エド/ヴォヤット/リヴィ", "en": "~Ed / ~Voyat / ~Livi", "type": "character", "about": "Melt Lake forest keepers; Livi fell in with the Red Scorpion Gang and vanished."}
+{"jp": "エドー", "en": "Old Man Edo", "type": "character", "about": "Fleece pickle-stall owner whose crunchy but pungent pickles sell poorly."}
 {"jp": "エネルギー", "en": "Energy", "type": "name", "about": ""}
 {"jp": "エネルギーを収束させる", "en": "Converge Energy", "type": "name", "about": ""}
 {"jp": "エネルギーコア", "en": "Energy Core", "type": "name", "about": ""}
@@ -1623,6 +1661,7 @@
 {"jp": "エンディングを4つ達成で解放", "en": "Unlocked by reaching 4 endings", "type": "name", "about": ""}
 {"jp": "エンディングを切り替える", "en": "Switch Ending", "type": "name", "about": ""}
 {"jp": "エンディングを適用", "en": "Apply Ending", "type": "name", "about": ""}
+{"jp": "エントロピーの記念碑", "en": "Monument to Entropy", "type": "object", "about": "Lopsided tower of broken fences that Chiyo builds; the Master names it."}
 {"jp": "エンリコ", "en": "Enrico", "type": "name", "about": ""}
 {"jp": "エヴァーガーデン", "en": "Garden of Evergreen", "type": "place", "about": "Metsa's garden around an Yggdrasil sapling in Sprout Valley, preserving otherwise extinct flowers."}
 {"jp": "エヴァーガーデンのガーデナー", "en": "Gardener of Garden of Evergreen", "type": "name", "about": ""}
@@ -1957,6 +1996,7 @@
 {"jp": "キノカの反響", "en": "Kinoka's Echo", "type": "name", "about": ""}
 {"jp": "キノカの角突き", "en": "Kinoka's Horn Thrust", "type": "name", "about": ""}
 {"jp": "キノコの切り株", "en": "Mushroom Stump", "type": "name", "about": ""}
+{"jp": "キノコの匂いzzz", "en": "Mushroom Smell zzz", "type": "event encounter", "about": "An irritated Gururu releases mysterious gas."}
 {"jp": "キノコの大冒険", "en": "The Great Mushroom Adventure", "type": "name", "about": ""}
 {"jp": "キボ", "en": "Kibo", "type": "lore_concept", "about": "Creatures of Promilia that can be Star Linked, ridden, made to work on the farm and used in Kibo Duels."}
 {"jp": "キボ100体とスターリンクする", "en": "Star Link with 100 Kibo", "type": "name", "about": ""}
@@ -2404,6 +2444,7 @@
 {"jp": "キャラ切替", "en": "Switch Character", "type": "name", "about": ""}
 {"jp": "キャラ移動", "en": "Move Character", "type": "name", "about": ""}
 {"jp": "キャラ説明の設定待ち", "en": "Character description pending.", "type": "name", "about": ""}
+{"jp": "キャロル", "en": "Carol", "type": "character", "about": "Member of the Debtors' Mutual Aid Society."}
 {"jp": "キャンセル", "en": "Cancel", "type": "name", "about": ""}
 {"jp": "キャンディを購入する", "en": "Buy Candy", "type": "name", "about": ""}
 {"jp": "キャンプする者を観察する", "en": "Observe the campers", "type": "name", "about": ""}
@@ -2414,6 +2455,7 @@
 {"jp": "キラキラの欠片", "en": "Sparkling Fragment", "type": "name", "about": ""}
 {"jp": "キラキラの粉", "en": "Sparkling Powder", "type": "name", "about": ""}
 {"jp": "キラキラの黄金", "en": "Glittering Gold", "type": "name", "about": ""}
+{"jp": "キラキラ冒険記", "en": "Glittering Adventures", "type": "book", "about": "Storybook Abby recalls, about a little dragon unlike the others searching for friends who aren't afraid of it."}
 {"jp": "キラキラ旋風", "en": "Sparkle Whirlwind", "type": "name", "about": ""}
 {"jp": "キラキラ珍品", "en": "Sparkly Curios", "type": "game_mechanic", "about": "Farm shop using Shining Coins; also called きらめき珍品ショップ."}
 {"jp": "キラキラ珍品の解放後に利用可能", "en": "Available after Sparkle Curios is unlocked", "type": "name", "about": ""}
@@ -2602,6 +2644,7 @@
 {"jp": "クルテン", "en": "Kurten", "type": "name", "about": ""}
 {"jp": "クレア", "en": "Claire", "type": "character", "about": "Boy/youth who saved a Starmy; the 'repaying' girl is his childhood neighbor"}
 {"jp": "クレアとスターミィの縁を確認する", "en": "Check the bond between Claire and Starmy.", "type": "name", "about": ""}
+{"jp": "クレイジーメイメイデー！", "en": "Crazy Meimei Day!", "type": "event encounter", "about": "500 Uni for four dishes; a fox-tailed customer drools."}
 {"jp": "クロ", "en": "Kuro", "type": "name", "about": ""}
 {"jp": "クロエ", "en": "Chloe", "type": "name", "about": ""}
 {"jp": "クロスアサルト", "en": "Cross Assault", "type": "name", "about": ""}
@@ -2893,6 +2936,7 @@
 {"jp": "ゴーヤ商会", "en": "~Goya Chamber of Commerce", "type": "faction", "about": "Rosian trading house in Fleece (later written ゴヤード商会)."}
 {"jp": "ゴールドロップ", "en": "Goldrop", "type": "name", "about": ""}
 {"jp": "サイスストーム", "en": "Scythe Storm", "type": "name", "about": ""}
+{"jp": "サクサクスイートパイ", "en": "Crispy Sweet Pie", "type": "dish", "about": "Meimei House pie; a voucher for it is a lottery prize."}
 {"jp": "サット", "en": "Sat", "type": "name", "about": ""}
 {"jp": "サトゥル", "en": "Saturn", "type": "character", "about": "Gathers medicine materials from the Dragonkin Ruins."}
 {"jp": "サトゥルと話す", "en": "Talk to Saturn", "type": "name", "about": ""}
@@ -3180,6 +3224,7 @@
 {"jp": "シンフォーリア＆モーレン", "en": "Symphoria & Moren", "type": "name", "about": ""}
 {"jp": "シークリッド", "en": "Seekrid", "type": "character", "about": "Regent King (執政王) of the dragonkin in the Dragon King era, celebrated for his conquests."}
 {"jp": "シークリッド・竜形態", "en": "Seekrid (Dragon Form)", "type": "name", "about": ""}
+{"jp": "シーチィ", "en": "Seechi", "type": "Kibo", "about": "Kibo a client wants made into a topiary."}
 {"jp": "シードストーム", "en": "Seed Storm", "type": "name", "about": ""}
 {"jp": "シードミサイル", "en": "Seed Missile", "type": "name", "about": ""}
 {"jp": "シードロ", "en": "Seedro", "type": "name", "about": ""}
@@ -3277,8 +3322,13 @@
 {"jp": "スイフトスフレ", "en": "Swift Soufflé", "type": "name", "about": ""}
 {"jp": "スイミツカ", "en": "Suimitsuka", "type": "name", "about": ""}
 {"jp": "スイミツカの種10個", "en": "Suimitsuka Seed x10", "type": "name", "about": ""}
+{"jp": "スイミツカ割り", "en": "Suimitsuka Splitting", "type": "training method", "about": "Blindfolded fruit-splitting drill the Starborn teaches Chiyo."}
+{"jp": "スイミツカ割り！", "en": "Suimitsuka Splitting!", "type": "encounter", "about": "Iai training the Starborn taught Chiyo: cutting a large number of Suimitsuka fruits."}
 {"jp": "スイーツ", "en": "Sweets", "type": "name", "about": ""}
 {"jp": "スイーツタイム", "en": "Sweets Time", "type": "name", "about": ""}
+{"jp": "スイーツハンター", "en": "Sweets Hunter", "type": "event encounter", "about": "A Downybrinny nibbles every sweet at a supply station."}
+{"jp": "スイートティータイム", "en": "Sweet Tea Time", "type": "dish", "about": "Sweet Pair Set option with a shared dessert-decorating experience."}
+{"jp": "スイートペアセット", "en": "Sweet Pair Set", "type": "event encounter", "about": "Meimei House challenge discount."}
 {"jp": "スイープテール", "en": "Sweep Tail", "type": "name", "about": ""}
 {"jp": "スウィフティー", "en": "Swiftie", "type": "name", "about": ""}
 {"jp": "スウィーガ", "en": "Sweega", "type": "kibo", "about": "Kibo with Farm felling; メロウミー (Mellowmee) and ブルル (Bruru) appear nearby."}
@@ -3514,6 +3564,7 @@
 {"jp": "スプリントクラッシュ", "en": "Sprint Crash", "type": "name", "about": ""}
 {"jp": "スペイン語キーボード", "en": "Spanish Keyboard", "type": "name", "about": ""}
 {"jp": "スペシャルオークション", "en": "~Special Auction", "type": "event", "about": "Auction in the Harvest Hall on the Carnival's last day; this year's centerpiece is the fastest new airship."}
+{"jp": "スポンサー大作戦！", "en": "Operation Sponsorship!", "type": "event encounter", "about": "Chiyo hunts in shop ad costumes for fees."}
 {"jp": "スマイルホラー", "en": "~Smile Horror", "type": "other", "about": "Youth trend of seeking grinning bats."}
 {"jp": "スムーズカメラ", "en": "Smooth Camera", "type": "name", "about": ""}
 {"jp": "スリーフラワーデュー", "en": "Three-Flower Dew", "type": "name", "about": ""}
@@ -3683,6 +3734,7 @@
 {"jp": "ダイコンの成長期", "en": "Growing Radish", "type": "name", "about": ""}
 {"jp": "ダイコンの苗", "en": "Radish Seedling", "type": "name", "about": ""}
 {"jp": "ダイス運のお守り", "en": "Lucky Dice Charm", "type": "name", "about": ""}
+{"jp": "ダイナマイト漁禁止！", "en": "No Dynamite Fishing!", "type": "event encounter", "about": "Bomark blow up fish at Melt Lake."}
 {"jp": "ダウン", "en": "Down", "type": "name", "about": ""}
 {"jp": "ダウンロードへ", "en": "Download", "type": "name", "about": ""}
 {"jp": "ダウンロード停止", "en": "Stop Download", "type": "name", "about": ""}
@@ -3752,6 +3804,7 @@
 {"jp": "チェーンライトニング", "en": "Chain Lightning", "type": "name", "about": ""}
 {"jp": "チクチク手作り", "en": "Stitch by Stitch", "type": "name", "about": ""}
 {"jp": "チケット", "en": "Ticket", "type": "name", "about": ""}
+{"jp": "チケットマスター", "en": "Ticket Master", "type": "title", "about": "What a troupe ticket clerk hopes to 'evolve' into through belief in his work."}
 {"jp": "チシキ", "en": "Chishiki", "type": "item", "about": "Fruit whose juice is rumored to make one taller."}
 {"jp": "チシキの丸木舟", "en": "Chishiki Dugout Canoe", "type": "name", "about": ""}
 {"jp": "チシキの大量買取", "en": "Bulk Chishiki Purchase", "type": "name", "about": ""}
@@ -4141,6 +4194,7 @@
 {"jp": "トウモロコシの成熟期", "en": "Mature Stage Corn", "type": "name", "about": ""}
 {"jp": "トウモロコシの成長期", "en": "Growing Corn", "type": "name", "about": ""}
 {"jp": "トウモロコシの苗", "en": "Corn Seedling", "type": "name", "about": ""}
+{"jp": "トキメク言霊ノ秘薬", "en": "Heart-Racing Word-Spirit Elixir", "type": "item", "about": "Luruka's language potion; it worked on the Starborn but did nothing for Terara."}
 {"jp": "トシュア", "en": "Toshua", "type": "character", "about": "A townsperson who thanks the Starborn and Rubina for installing a device."}
 {"jp": "トッティライト\nの飾り", "en": "Tottilight\nOrnament", "type": "name", "about": ""}
 {"jp": "トッティライトの飾り", "en": "Totty Light Ornament", "type": "name", "about": ""}
@@ -4539,6 +4593,7 @@
 {"jp": "ハンターの心得", "en": "Hunter's Know-How", "type": "name", "about": ""}
 {"jp": "ハンターの直感", "en": "Hunter's Intuition", "type": "name", "about": ""}
 {"jp": "ハンターの魂は不滅", "en": "The Hunter's Soul Is Immortal", "type": "name", "about": ""}
+{"jp": "ハンターレベル", "en": "Hunter Level", "type": "event stat", "about": "Chiyo's level in the tournament; rises as her training stats grow."}
 {"jp": "ハンナ", "en": "Hanna", "type": "name", "about": ""}
 {"jp": "ハンリエッタ", "en": "Henrietta", "type": "character", "about": "Arrogant tsundere girl; quarreled with her childhood friend and crush"}
 {"jp": "ハンリエッタの協力", "en": "Henrietta's Aid", "type": "name", "about": ""}
@@ -4591,6 +4646,7 @@
 {"jp": "バインデスト系", "en": "Bindest Line", "type": "name", "about": ""}
 {"jp": "バウンドブラックホール", "en": "Bouncing Black Hole", "type": "name", "about": ""}
 {"jp": "バカイ", "en": "Bakai", "type": "name", "about": ""}
+{"jp": "バザール", "en": "Bazaar", "type": "place", "about": "Fleece bazaar where Chiyo buys training supplies."}
 {"jp": "バターシュガーパン", "en": "Butter Sugar Bread", "type": "name", "about": ""}
 {"jp": "バックアクセサリー", "en": "Back Accessory", "type": "name", "about": ""}
 {"jp": "バックボード", "en": "Backboard", "type": "name", "about": ""}
@@ -4670,7 +4726,9 @@
 {"jp": "パミーの物語・節約", "en": "Pammy's Tale: Thrift", "type": "name", "about": ""}
 {"jp": "パミーの物語・臨戦", "en": "Pammy's Tale: Battle Ready", "type": "name", "about": ""}
 {"jp": "パミーの行商", "en": "Pammy Peddler", "type": "name", "about": ""}
+{"jp": "パミーメータ", "en": "Pammy Meter", "type": "concept", "about": "Romimi's measure of how Pammy-like an applicant's act is."}
 {"jp": "パミー武館", "en": "Pammy Martial Hall", "type": "name", "about": ""}
+{"jp": "パミー流", "en": "Pammy Style", "type": "concept", "about": "The Colorful Parade Troupe's 'school' of performance: thrilling, flashy and fun for everyone."}
 {"jp": "パミー通信", "en": "Pammy Messenger", "type": "game_mechanic", "about": "In-game messaging."}
 {"jp": "パミー通信-NPC", "en": "Pammy Messenger - NPCs", "type": "name", "about": ""}
 {"jp": "パミー通信-キャラクター", "en": "Pammy Messenger - Characters", "type": "name", "about": ""}
@@ -5050,6 +5108,7 @@
 {"jp": "フゥ～", "en": "Fuuu~", "type": "name", "about": ""}
 {"jp": "フウゥ～", "en": "Fuuu~", "type": "name", "about": ""}
 {"jp": "フェザーリーフ", "en": "Featherleaf", "type": "item", "about": "Leaf for garments."}
+{"jp": "フェザーリーフの飾り", "en": "Featherleaf Ornament", "type": "backboard", "about": "Backboard decoration made from Featherleaf specimens."}
 {"jp": "フェザーリーフをジュリリに渡す", "en": "Give the Featherleaf to Juriri", "type": "name", "about": ""}
 {"jp": "フェザーリーフを採集する", "en": "Gather Featherleaf", "type": "name", "about": ""}
 {"jp": "フェザーリーフを調べる", "en": "Examine the Featherleaf", "type": "name", "about": ""}
@@ -5302,6 +5361,7 @@
 {"jp": "フルネフィの飛舞", "en": "Furnefi's Flying Dance", "type": "name", "about": ""}
 {"jp": "フルネフィ系", "en": "Furnefi Line", "type": "name", "about": ""}
 {"jp": "フルパワー", "en": "Full Power", "type": "name", "about": ""}
+{"jp": "フルーツスリング", "en": "Fruit Sling", "type": "training tool", "about": "Sling used in Chiyo's Counter training. It can be upgraded for higher stat gains at a higher Focus and Uni cost."}
 {"jp": "フルーツスリング・上級", "en": "Fruit Sling: Advanced", "type": "name", "about": ""}
 {"jp": "フルーツスリング・中級", "en": "Fruit Sling: Intermediate", "type": "name", "about": ""}
 {"jp": "フルーツスリング・初級", "en": "Fruit Sling: Basic", "type": "name", "about": ""}
@@ -5438,6 +5498,7 @@
 {"jp": "ブラウディの角突き", "en": "Browdy's Horn Thrust", "type": "name", "about": ""}
 {"jp": "ブラウディを一緒に観察する", "en": "Observe Browdy Together", "type": "name", "about": ""}
 {"jp": "ブラウン", "en": "Brown", "type": "name", "about": ""}
+{"jp": "ブラック", "en": "Black", "type": "character", "about": "Fleece entrepreneur running a Kibo bathing service; Chiyo can invest in it."}
 {"jp": "ブラックホール", "en": "Black Hole", "type": "name", "about": ""}
 {"jp": "ブラック親方", "en": "Slave Driver", "type": "name", "about": ""}
 {"jp": "ブリギッテ", "en": "Brigitte", "type": "name", "about": ""}
@@ -5536,6 +5597,7 @@
 {"jp": "ブレイク終了持続時間", "en": "Break End Duration", "type": "name", "about": ""}
 {"jp": "ブレイク耐久性", "en": "Break Durability", "type": "name", "about": ""}
 {"jp": "ブレイク被ダメージ増幅", "en": "Break Damage Taken Amp", "type": "name", "about": ""}
+{"jp": "ブレンダ", "en": "Brenda", "type": "character", "about": "Member of the Debtors' Mutual Aid Society."}
 {"jp": "ブロック", "en": "Block", "type": "name", "about": ""}
 {"jp": "ブロックリスト", "en": "Block List", "type": "name", "about": ""}
 {"jp": "ブロックリストから解除", "en": "Remove from Block List", "type": "name", "about": ""}
@@ -6080,6 +6142,7 @@
 {"jp": "マスターの悩み", "en": "The Master's Worry", "type": "name", "about": ""}
 {"jp": "マスターチャレンジの受付係と話す", "en": "Talk to the Master Challenge receptionist", "type": "name", "about": ""}
 {"jp": "マスターチャレンジ受付", "en": "Master Challenge Reception", "type": "name", "about": ""}
+{"jp": "マスター・ヤン", "en": "Master Yang", "type": "character", "about": "Self-styled Kibo training master, best-selling author and speaker whose costly course Carol's grandfather is saving for."}
 {"jp": "マスター狩猟", "en": "Master Hunt", "type": "name", "about": ""}
 {"jp": "マスティーバ", "en": "Mustiva", "type": "kibo", "about": "Water Kibo."}
 {"jp": "マスティーバ Lv.Max", "en": "Mustiva Lv.Max", "type": "name", "about": ""}
@@ -6153,6 +6216,8 @@
 {"jp": "マーカーをすべて選択", "en": "Select All Markers", "type": "name", "about": ""}
 {"jp": "マーカーを作成", "en": "Create Marker", "type": "name", "about": ""}
 {"jp": "マーガレット", "en": "Margaret", "type": "name", "about": ""}
+{"jp": "マーシャ", "en": "Marsha", "type": "character", "about": "Fiend Hunter Tournament staffer who worries about the many misbehaving Kibo this year."}
+{"jp": "マーシャの想い", "en": "Marsha's Thoughts", "type": "event encounter", "about": "Marsha worries about prankster Kibo."}
 {"jp": "マーシャル", "en": "Marshall", "type": "name", "about": ""}
 {"jp": "マーティン", "en": "Martin", "type": "name", "about": ""}
 {"jp": "マーヴェル", "en": "Marvel", "type": "name", "about": ""}
@@ -6251,6 +6316,7 @@
 {"jp": "メイプルの弦音", "en": "Maple's String Tone", "type": "name", "about": ""}
 {"jp": "メイプルの絆レベル10で獲得", "en": "Obtained at Maple's Bond Level 10", "type": "name", "about": ""}
 {"jp": "メイメイ", "en": "Meimei", "type": "kibo", "about": "Sleep-inducing Kibo."}
+{"jp": "メイメイの名手", "en": "Masters of Meimei", "type": "encounter", "about": "Chain in which Chiyo learns from the hidden experts at Meimei House."}
 {"jp": "メイメイハウス", "en": "Meimei House", "type": "place", "about": "Restaurant in Fleece."}
 {"jp": "メイメイハウスへ向かう", "en": "Head to the Meimei House", "type": "name", "about": ""}
 {"jp": "メイメイハウス新作料理", "en": "Meimei House New Dish", "type": "name", "about": ""}
@@ -7016,6 +7082,7 @@
 {"jp": "ルダリス", "en": "Rudalis", "type": "character", "about": "Boss whose fallen subordinates serve as savage fangs; boss fight with the Great Wolf Uru"}
 {"jp": "ルダリスを倒す", "en": "Defeat Rudalis", "type": "name", "about": ""}
 {"jp": "ルダリスボス戦 – 大狼ウル", "en": "Rudalis Boss Fight: Great Wolf Uru", "type": "name", "about": ""}
+{"jp": "ルド", "en": "Rudo", "type": "character", "about": "Visitor in a Fleece visitors' log."}
 {"jp": "ルドルフ", "en": "Rudolf", "type": "name", "about": ""}
 {"jp": "ルナ", "en": "Luna", "type": "name", "about": ""}
 {"jp": "ルノ", "en": "Runo", "type": "name", "about": ""}
@@ -7147,6 +7214,7 @@
 {"jp": "ルーキーⅢ", "en": "Rookie III", "type": "name", "about": ""}
 {"jp": "ルーキーⅣ", "en": "Rookie IV", "type": "name", "about": ""}
 {"jp": "ルーキーⅤ", "en": "Rookie V", "type": "name", "about": ""}
+{"jp": "ルーシー", "en": "Lucy", "type": "character", "about": "Earnest child listening to the old storyteller."}
 {"jp": "ルーツは同じなのかも", "en": "Maybe we share the same roots", "type": "name", "about": ""}
 {"jp": "ループ加速", "en": "Loop Acceleration", "type": "name", "about": ""}
 {"jp": "ルーメリー", "en": "Lumerry", "type": "name", "about": ""}
@@ -7161,6 +7229,7 @@
 {"jp": "レア星彩／異彩確定", "en": "Rare Starlit/Variant Guaranteed", "type": "name", "about": ""}
 {"jp": "レア異彩確定", "en": "Rare Variant Guaranteed", "type": "name", "about": ""}
 {"jp": "レア異彩確率+", "en": "Rare Variant Chance+", "type": "name", "about": ""}
+{"jp": "レア鉱石ギャンブル", "en": "Rare Ore Gambling", "type": "concept", "about": "Gambling habit that cost Brenda's father the family smithy."}
 {"jp": "レイ", "en": "Ray", "type": "name", "about": ""}
 {"jp": "レイジャーク", "en": "Rayjark", "type": "kibo", "about": "Fast shark-like Kibo that rams ships."}
 {"jp": "レイジャークのレベルを30にする", "en": "Raise Rayjark to Lv. 30", "type": "name", "about": ""}
@@ -7171,6 +7240,7 @@
 {"jp": "レイジャークのレベルを90にする", "en": "Raise Rayjark to Lv. 90", "type": "name", "about": ""}
 {"jp": "レイジャークの潜行", "en": "Rayjark's Dive", "type": "name", "about": ""}
 {"jp": "レイジャークの激流", "en": "Rayjark's Torrent", "type": "name", "about": ""}
+{"jp": "レイチェル", "en": "Rachel", "type": "character", "about": "Visitor in a Fleece visitors' log."}
 {"jp": "レイドス", "en": "Reidosu", "type": "kibo", "about": "Rare deer where flowers bloom; Metsa's first visitor and guardian (her 'fawn')."}
 {"jp": "レイドスのレベルを100にする", "en": "Raise Reidosu to Lv. 100", "type": "name", "about": ""}
 {"jp": "レイドスのレベルを30にする", "en": "Raise Reidosu to Lv. 30", "type": "name", "about": ""}
@@ -7319,7 +7389,9 @@
 {"jp": "ロイレーの選択", "en": "Roiree's Choice", "type": "name", "about": ""}
 {"jp": "ロイレーの鞍", "en": "Roiree Saddle", "type": "name", "about": ""}
 {"jp": "ロウク", "en": "Rouk", "type": "name", "about": ""}
+{"jp": "ロエン", "en": "Roen", "type": "character", "about": "Meimei House waiter troubled by angry Howapo."}
 {"jp": "ロクサーナ", "en": "Roxana", "type": "character", "about": "Dancer from Tharsis performing in Fleece"}
+{"jp": "ログ", "en": "Log", "type": "character", "about": "Mercenary who asks Chiyo to teach him her moves for pay."}
 {"jp": "ログアウト", "en": "Log Out", "type": "name", "about": ""}
 {"jp": "ログアップロード", "en": "Upload Log", "type": "name", "about": ""}
 {"jp": "ログイン", "en": "Log In", "type": "name", "about": ""}
@@ -7394,10 +7466,12 @@
 {"jp": "ローブルアロマシャンプー", "en": "~Roble Aroma Shampoo", "type": "item", "about": "Shampoo the Starborn invents from Roble nectar for Roiree."}
 {"jp": "ロール", "en": "Role", "type": "name", "about": ""}
 {"jp": "ローレント", "en": "Laurent", "type": "name", "about": ""}
+{"jp": "ローン", "en": "loan", "type": "term", "about": "Repayment scheme with 'interest' that the Starborn offers Chiyo."}
 {"jp": "ワァワァ～", "en": "Waa waa~", "type": "name", "about": ""}
 {"jp": "ワイルド", "en": "Wild", "type": "name", "about": ""}
 {"jp": "ワイルド・ドライブ", "en": "Wild Drive", "type": "name", "about": ""}
 {"jp": "ワオッキー", "en": "Waokki", "type": "kibo", "about": "Thieves."}
+{"jp": "ワオッキーのキング", "en": "Waokki King", "type": "Kibo", "about": "Leader of a Waokki troop in the Lost Forest."}
 {"jp": "ワオッキーのレベルを100にする", "en": "Get Waokki to Lv. 100", "type": "name", "about": ""}
 {"jp": "ワオッキーのレベルを30にする", "en": "Get Waokki to Lv. 30", "type": "name", "about": ""}
 {"jp": "ワオッキーのレベルを50にする", "en": "Get Waokki to Lv. 50", "type": "name", "about": ""}
@@ -7488,6 +7562,7 @@
 {"jp": "一縁一会", "en": "One Bond, One Meeting", "type": "name", "about": ""}
 {"jp": "一袋のユニ", "en": "Bag of Uni", "type": "name", "about": ""}
 {"jp": "一覧", "en": "List", "type": "name", "about": ""}
+{"jp": "一諾千金", "en": "A promise is worth a thousand gold", "type": "motto", "about": "Minamoto house precept: a promise once made must be kept."}
 {"jp": "一部クエスト報酬のプレビュー", "en": "Preview of Some Quest Rewards", "type": "name", "about": ""}
 {"jp": "一騎グランザロス当千", "en": "One Granzaros, a Thousand Foes", "type": "name", "about": ""}
 {"jp": "一騎スカイホーク当千", "en": "One Skyhawk, a Thousand Foes", "type": "name", "about": ""}
@@ -7499,6 +7574,7 @@
 {"jp": "七", "en": "Seven", "type": "name", "about": ""}
 {"jp": "七霊誕生", "en": "Birth of the Seven Spirits", "type": "name", "about": ""}
 {"jp": "万", "en": "Ten Thousand", "type": "name", "about": ""}
+{"jp": "万全の備え", "en": "Fully Prepared", "type": "stand", "about": "Chiyo profile stand: 'Rest assured. Everything is ready.'"}
 {"jp": "万朔の夢ここに巡り逢う", "en": "Dreams of Ten Thousand Moons Meet Here", "type": "name", "about": ""}
 {"jp": "万物のアウラの足音", "en": "Footsteps of All Things' Aura", "type": "name", "about": ""}
 {"jp": "万物の祝福を捧げよう", "en": "Let Me Offer the Blessing of All Things", "type": "name", "about": ""}
@@ -7516,6 +7592,7 @@
 {"jp": "三重氷壁", "en": "Triple Ice Wall", "type": "name", "about": ""}
 {"jp": "三重雷光", "en": "Triple Lightning Beam", "type": "name", "about": ""}
 {"jp": "三重電球", "en": "Triple Lightning Orbs", "type": "name", "about": ""}
+{"jp": "三鮫二脚", "en": "Three-Shark Two-Legged Race", "type": "wordplay", "about": "Narration's joke for the perfectly synchronized running of the Life-Reaping Three-Headed Shark."}
 {"jp": "上の階に行く方法を探す", "en": "Find a way to the upper floor", "type": "name", "about": ""}
 {"jp": "上の階へ行く方法を探す", "en": "Find a way to the upper floor", "type": "name", "about": ""}
 {"jp": "上位狩猟", "en": "High-Rank Hunt", "type": "name", "about": ""}
@@ -7644,6 +7721,8 @@
 {"jp": "不意打ちⅢ", "en": "Ambush III", "type": "name", "about": ""}
 {"jp": "不意打ちⅣ", "en": "Ambush IV", "type": "name", "about": ""}
 {"jp": "不意打ちⅤ", "en": "Ambush V", "type": "name", "about": ""}
+{"jp": "不撓", "en": "Indomitable", "type": "trait", "about": "Trait with tiers Normal, Good and Superior."}
+{"jp": "不撓不屈", "en": "Indomitable", "type": "training event", "about": "Training outcome that becomes more likely when Chiyo's Focus is low."}
 {"jp": "不敗伝説", "en": "~Undefeated Legend", "type": "title_or_role", "about": "Village Chief's old duel title."}
 {"jp": "不明", "en": "Unknown", "type": "name", "about": ""}
 {"jp": "不明なエラー", "en": "Unknown Error", "type": "name", "about": ""}
@@ -7662,6 +7741,7 @@
 {"jp": "世界の書", "en": "~World Book", "type": "item", "about": "Records seven previous Starborn."}
 {"jp": "世界は広いし探検は終わらない", "en": "The World Is Wide, the Adventure Never Ends", "type": "name", "about": ""}
 {"jp": "世界を柔らかさで満たす", "en": "Filling the World with Softness", "type": "name", "about": ""}
+{"jp": "世界を滅ぼす悪魔", "en": "World-Destroying Demon", "type": "legend", "about": "Foe the first lord slew on his second expedition; a Flameraga matches its description."}
 {"jp": "世界チャンネルで発言する", "en": "Post in the World channel.", "type": "name", "about": ""}
 {"jp": "世界創成", "en": "Genesis of the World", "type": "name", "about": ""}
 {"jp": "世界見聞・1", "en": "Seeing the World 1", "type": "name", "about": ""}
@@ -7727,9 +7807,11 @@
 {"jp": "乗りものホイールを開く", "en": "Open Mount Wheel", "type": "name", "about": ""}
 {"jp": "乗りもの・シュガードウ号", "en": "Mount: Sugardew", "type": "name", "about": ""}
 {"jp": "乗りもの・神輝の聖蒜鳥", "en": "Mount: Divine Radiance Holy Garlic Bird", "type": "name", "about": ""}
+{"jp": "乗りもの・鈴と願いを馳せて", "en": "Mount: Racing with Bells and Wishes", "type": "mount", "about": "Festival-season mount."}
 {"jp": "乗務員のファイトの心得", "en": "Crew Member's Fight Creed", "type": "name", "about": ""}
 {"jp": "九", "en": "Nine", "type": "name", "about": ""}
 {"jp": "九尾の仙狐", "en": "Nine-Tailed Celestial Fox", "type": "character", "about": "Fraudulent fox spirit severing 'en' in Fleece via a formation"}
+{"jp": "九尾の大妖狐", "en": "The Great Nine-Tailed Fox", "type": "quest", "about": "Festival of the Hunt prey said to lurk by Melt Lake and worth many points; Mind's Eye check."}
 {"jp": "乱刀・断界", "en": "Wild Blade: Realm Sever", "type": "name", "about": ""}
 {"jp": "乱戦Ⅰ", "en": "Melee I", "type": "name", "about": ""}
 {"jp": "乱戦Ⅱ", "en": "Melee II", "type": "name", "about": ""}
@@ -7758,6 +7840,7 @@
 {"jp": "予言はすでに成就した", "en": "The Prophecy Is Fulfilled", "type": "name", "about": ""}
 {"jp": "事故報告書", "en": "Accident Report", "type": "name", "about": ""}
 {"jp": "二", "en": "Two", "type": "name", "about": ""}
+{"jp": "二度目の出征", "en": "Second Expedition", "type": "event", "about": "Tournament event reenacting the first lord's second expedition."}
 {"jp": "二段ジャンプ", "en": "Double Jump", "type": "name", "about": ""}
 {"jp": "二色のペペアメ", "en": "Two-Tone Pepe Candy", "type": "name", "about": ""}
 {"jp": "互いに高め合う", "en": "Pushing Each Other Higher", "type": "name", "about": ""}
@@ -7829,6 +7912,7 @@
 {"jp": "仙風御さん", "en": "Immortal Wind Ride", "type": "name", "about": ""}
 {"jp": "以下のすべての報酬を獲得", "en": "Obtain all of the following rewards", "type": "name", "about": ""}
 {"jp": "以下の効果は", "en": "The following effects", "type": "name", "about": ""}
+{"jp": "以心伝心のペア鍋", "en": "Heart-to-Heart Pair Hotpot", "type": "dish", "about": "Sweet Pair Set option: a hidden menu unlocks when both diners pick the same ingredient at once."}
 {"jp": "仮：★3で解放", "en": "Temp: Unlocks at ★3", "type": "name", "about": ""}
 {"jp": "仲がいいわね～", "en": "You two are so close~", "type": "name", "about": ""}
 {"jp": "仲間なんだから", "en": "We're Companions", "type": "name", "about": ""}
@@ -7856,6 +7940,7 @@
 {"jp": "伐木場", "en": "Logging Camp", "type": "name", "about": ""}
 {"jp": "伐木場を建設", "en": "Build Lumber Camp", "type": "name", "about": ""}
 {"jp": "休まず耕す", "en": "Tilling Without Rest", "type": "name", "about": ""}
+{"jp": "休むも修行", "en": "Rest Is Training Too", "type": "event encounter", "about": "Chiyo's Master teaches her to rest."}
 {"jp": "休憩", "en": "Rest", "type": "name", "about": ""}
 {"jp": "休暇願い", "en": "Leave Request", "type": "name", "about": ""}
 {"jp": "会えるのを楽しみにしてるよ", "en": "I'm Looking Forward to Seeing You", "type": "name", "about": ""}
@@ -8023,11 +8108,13 @@
 {"jp": "修復された古剣", "en": "Restored Ancient Sword", "type": "name", "about": ""}
 {"jp": "修復する", "en": "Repair", "type": "name", "about": ""}
 {"jp": "修正完了", "en": "Fix Complete", "type": "name", "about": ""}
+{"jp": "修繕大作戦", "en": "Operation Repair", "type": "event encounter", "about": "Chiyo repairs broken event facilities."}
 {"jp": "修行", "en": "Training", "type": "name", "about": ""}
 {"jp": "修行で大切なのは継続だよ", "en": "Consistency Is Key in Training", "type": "name", "about": ""}
 {"jp": "修行について", "en": "About Training", "type": "name", "about": ""}
 {"jp": "修行の旅跡", "en": "Trail of Training", "type": "name", "about": ""}
 {"jp": "修行の真意", "en": "The True Purpose of Training", "type": "name", "about": ""}
+{"jp": "修行の道", "en": "Path of Training", "type": "encounter category", "about": "Festival of the Hunt category."}
 {"jp": "修行の道・1", "en": "Path of Training, Part 1", "type": "name", "about": ""}
 {"jp": "修行の道・2", "en": "Path of Training, Part 2", "type": "name", "about": ""}
 {"jp": "修行の道・3", "en": "Path of Training, Part 3", "type": "name", "about": ""}
@@ -8048,12 +8135,16 @@
 {"jp": "修行試験", "en": "Training Trial", "type": "event", "about": "The fox-spirit exam 小玉 must pass."}
 {"jp": "倉庫に切り替え", "en": "Switch to Storage", "type": "name", "about": ""}
 {"jp": "倉庫は満杯でも困らない", "en": "Full Storage? No Problem", "type": "name", "about": ""}
+{"jp": "倉庫修行", "en": "Warehouse Training", "type": "event encounter", "about": "Chiyo learns Mind's Eye from Shiroro."}
 {"jp": "個人チャット", "en": "Private Chat", "type": "name", "about": ""}
 {"jp": "個人チャットブロック", "en": "Block Private Chat", "type": "name", "about": ""}
 {"jp": "個人チャットミュート", "en": "Mute Private Chat", "type": "name", "about": ""}
 {"jp": "倒した木樽の数", "en": "Barrels Smashed", "type": "name", "about": ""}
 {"jp": "倒れている者の様子を確認する", "en": "Check on the person who has collapsed", "type": "name", "about": ""}
 {"jp": "倒れる", "en": "Collapse", "type": "name", "about": ""}
+{"jp": "借金お嬢さま", "en": "The Debt-Ridden Young Lady", "type": "achievement", "about": "Spend over 2,000 Uni of Starborn's Sponsorship in Festival of the Hunt."}
+{"jp": "借金人生互助会", "en": "Lifelong Debtors' Mutual Aid Society", "type": "faction", "about": "Full name of the Mutual Aid Society: members watch each other's spending and race to repay their debts."}
+{"jp": "借金返済計画", "en": "Debt Repayment Plan", "type": "event encounter", "about": "Chiyo repairs the facilities she broke."}
 {"jp": "倹約の物語", "en": "Tale of Frugality", "type": "name", "about": ""}
 {"jp": "偃甲", "en": "~Yanjia", "type": "other", "about": "Two giant mechanical guardians at Renyang Pass, the pinnacle of Chen mechanism arts; unused since the war with Eldenland."}
 {"jp": "偉大な探検家の旅", "en": "A Great Explorer's Journey", "type": "name", "about": ""}
@@ -8085,6 +8176,7 @@
 {"jp": "傾き", "en": "Tilt", "type": "name", "about": ""}
 {"jp": "傾世の恋", "en": "A Love to Topple the World", "type": "name", "about": ""}
 {"jp": "働いた分だけ報酬を得る", "en": "Paid for Every Bit of Work", "type": "name", "about": ""}
+{"jp": "働き者のチョフコ", "en": "Hardworking Chofuko", "type": "event encounter", "about": "Chofuko line up to dung together."}
 {"jp": "像を調べる", "en": "Examine the Statue", "type": "name", "about": ""}
 {"jp": "僕――|私――", "en": "I--|I--", "type": "name", "about": ""}
 {"jp": "僵尸", "en": "~Jiangshi", "type": "other", "about": "Hopping corpse that people compare Lan Xiangzi to."}
@@ -8101,6 +8193,7 @@
 {"jp": "優位確保", "en": "Secure Advantage", "type": "name", "about": ""}
 {"jp": "優秀すぎる職業病", "en": "Occupational Hazard of Excellence", "type": "name", "about": ""}
 {"jp": "優秀な資質を持つキボ", "en": "Kibo with Excellent Aptitude", "type": "name", "about": ""}
+{"jp": "優良市民", "en": "Exemplary Citizen", "type": "title", "about": "Medal Shiroro pins on Chiyo for helping catch criminals."}
 {"jp": "元に戻す", "en": "Undo", "type": "name", "about": ""}
 {"jp": "元気いっぱい", "en": "Full of Energy", "type": "name", "about": ""}
 {"jp": "元気な案内娘", "en": "Cheerful Guide Girl", "type": "name", "about": ""}
@@ -8178,6 +8271,7 @@
 {"jp": "先へ進む道を探す", "en": "Find a way forward", "type": "name", "about": ""}
 {"jp": "先制の牙", "en": "Preemptive Fangs", "type": "name", "about": ""}
 {"jp": "先制攻撃", "en": "First Strike", "type": "name", "about": ""}
+{"jp": "先生", "en": "Teacher", "type": "address", "about": "Chiyo's name for the Starborn after their money lecture (also 我が師, 'my teacher')."}
 {"jp": "先祖の幻影に近づく", "en": "Approach the vision of the ancestors", "type": "name", "about": ""}
 {"jp": "先祖の歩み", "en": "Footsteps of Her Ancestors", "type": "name", "about": ""}
 {"jp": "先祖返り", "en": "Throwback", "type": "lore_concept", "about": "Atavism that lets Abby take human form."}
@@ -8464,11 +8558,16 @@
 {"jp": "出現する可能性のある装備", "en": "Possible Equipment Drops", "type": "name", "about": ""}
 {"jp": "出発の準備をする", "en": "Prepare to set out", "type": "name", "about": ""}
 {"jp": "出血", "en": "Bleed", "type": "name", "about": ""}
+{"jp": "刀の代弁者", "en": "Spokesperson for the Sword", "type": "event encounter", "about": "A smith asks Chiyo to advertise his swords."}
 {"jp": "刀を持つ少女", "en": "Sword-Wielding Girl", "type": "name", "about": ""}
 {"jp": "刀掛け・上級", "en": "Sword Rack: Advanced", "type": "name", "about": ""}
 {"jp": "刀掛け・中級", "en": "Sword Rack: Intermediate", "type": "name", "about": ""}
 {"jp": "刀掛け・初級", "en": "Sword Rack: Basic", "type": "name", "about": ""}
 {"jp": "刀掛け・最上級", "en": "Sword Rack: Supreme", "type": "name", "about": ""}
+{"jp": "刀狩り", "en": "Blade Hunter", "type": "title", "about": "Magatsumaru's scornful name for Chiyo."}
+{"jp": "刀落無痕", "en": "Blade Falls Without a Trace", "type": "encounter", "about": "Chain in which Chiyo cuts falling leaves, then falling Carabecco feathers."}
+{"jp": "刀鬼", "en": "Blade Oni", "type": "concept", "about": "What a cursed-blade wielder becomes once the blade has eaten their soul: a being bound to battle and slaughter."}
+{"jp": "刀鳴", "en": "Blade Song", "type": "concept", "about": "Ringing sound of a sword stroke that Chiyo seeks to intimidate foes."}
 {"jp": "刃なき大剣", "en": "Bladeless Greatsword", "type": "name", "about": ""}
 {"jp": "刃は風に磨かれる", "en": "Blade Honed by Wind", "type": "name", "about": ""}
 {"jp": "刃心・澄明", "en": "Blade Heart: Clarity", "type": "name", "about": ""}
@@ -8519,6 +8618,7 @@
 {"jp": "初翼の試練に挑む", "en": "Take On the First Wing Trial", "type": "name", "about": ""}
 {"jp": "初見の贈りもの", "en": "First-Time Gift", "type": "name", "about": ""}
 {"jp": "判定成功", "en": "Check Passed", "type": "name", "about": ""}
+{"jp": "判定戦・ホワッポ", "en": "Check Battle: Howapo", "type": "quest", "about": "Hunt testing dodging of Fiend attacks; Mind's Eye and Counter checks."}
 {"jp": "判定難易度", "en": "Judgment Difficulty", "type": "name", "about": ""}
 {"jp": "別に下手じゃないよ", "en": "It's Not Bad", "type": "name", "about": ""}
 {"jp": "別のことをお願いする", "en": "Ask for Something Else", "type": "name", "about": ""}
@@ -8572,10 +8672,14 @@
 {"jp": "剣", "en": "Swords", "type": "name", "about": ""}
 {"jp": "剣と槍", "en": "Sword and Spear", "type": "name", "about": ""}
 {"jp": "剣は紫霆の舞いが如く", "en": "Sword Like a Dance of Violet Thunder", "type": "name", "about": ""}
+{"jp": "剣刃と爪牙の決戦！祈雲群山の頂きにて", "en": "Clash of Blade and Fang! Atop the Peaks of Qiyun", "type": "book", "about": "Thin, overpriced 'nonfiction' about a Qiyun swordsman's battle with a wolf yokai; really an advertising pamphlet for the Yokai Market."}
+{"jp": "剣劇役者", "en": "Sword-Play Actors", "type": "event encounter", "about": "Chiyo and Nameless act in Romimi's show."}
+{"jp": "剣姫と七人のパミー", "en": "The Sword Princess and the Seven Pammy", "type": "play", "about": "Colorful Parade Troupe play with 47 legendary monsters, needing sword-fight actors."}
 {"jp": "剣客", "en": "Swordsman", "type": "name", "about": ""}
 {"jp": "剣心一如", "en": "Heart and Blade as One", "type": "name", "about": ""}
 {"jp": "剣技", "en": "Swordplay", "type": "name", "about": ""}
 {"jp": "剣聖", "en": "~Sword Saint", "type": "title_or_role", "about": "Avalian has four; Moren's parents are two of them."}
+{"jp": "剣術秘伝書", "en": "Secret Swordsmanship Manuals", "type": "encounter", "about": "Lyudmila brings old books out of her storehouse; Chiyo can afford only one."}
 {"jp": "剣閃の調べ", "en": "Melody of Blades", "type": "name", "about": ""}
 {"jp": "剣闘士", "en": "Gladiator", "type": "name", "about": ""}
 {"jp": "剣魂の奏者", "en": "Sword Soul Performer", "type": "title_or_role", "about": "Moren's epithet."}
@@ -8648,6 +8752,7 @@
 {"jp": "勇敢・普通", "en": "Brave: Normal", "type": "name", "about": ""}
 {"jp": "勇毅", "en": "Valor", "type": "name", "about": ""}
 {"jp": "勇気", "en": "Courage", "type": "game_mechanic", "about": "小玉 stat."}
+{"jp": "勇気に満ちた声", "en": "Voice Full of Courage", "type": "speaker", "about": "Speaker label for Chiyo's battle cry."}
 {"jp": "勇気のアウラ", "en": "Aura of Courage", "type": "name", "about": ""}
 {"jp": "勇気の修行", "en": "Courage Training", "type": "name", "about": ""}
 {"jp": "勇気の精進", "en": "Courage Mastery", "type": "name", "about": ""}
@@ -8706,6 +8811,7 @@
 {"jp": "半分の瓦・乙", "en": "Half Tile B", "type": "name", "about": ""}
 {"jp": "半分の瓦・甲", "en": "Half Tile A", "type": "name", "about": ""}
 {"jp": "半分取り出す", "en": "Take Half", "type": "name", "about": ""}
+{"jp": "半額騒動", "en": "Half-Price Uproar", "type": "event encounter", "about": "Three parts: a peddler sells defective half-price goods; Shiroro and the Pale Gold Oni track him."}
 {"jp": "卓上ゲームセット", "en": "Tabletop Game Set", "type": "name", "about": ""}
 {"jp": "卓越した技術", "en": "Superior Technique", "type": "name", "about": ""}
 {"jp": "協会受付係", "en": "Guild Receptionist", "type": "name", "about": ""}
@@ -8722,6 +8828,7 @@
 {"jp": "博愛・卓越", "en": "Benevolent · Superb", "type": "name", "about": ""}
 {"jp": "博愛・普通", "en": "Benevolent · Common", "type": "name", "about": ""}
 {"jp": "占い師パミー", "en": "~Pammy Fortune-Teller", "type": "character", "about": "Hooded Pammy at the Colorful Parade Troupe who blesses 小玉"}
+{"jp": "印付け", "en": "Marking", "type": "crafting term", "about": "UI label, probably a crafting step."}
 {"jp": "危機潜在能力", "en": "Latent Crisis Power", "type": "name", "about": ""}
 {"jp": "危機討伐", "en": "Crisis Subjugation", "type": "game_mechanic", "about": "Co-op boss mode with Single and Multiplayer modes and difficulties up to IV."}
 {"jp": "危機討伐を10回クリアする", "en": "Clear Crisis Subjugation 10 times", "type": "name", "about": ""}
@@ -8783,6 +8890,8 @@
 {"jp": "友愛団子", "en": "Friendship Dango", "type": "item", "about": "Sweet that makes you stop defeating wild Kibo for 30s."}
 {"jp": "友愛団子を製作する", "en": "Craft Friendship Dango", "type": "name", "about": ""}
 {"jp": "友達より会う回数が多い", "en": "Seen More Than Friends", "type": "name", "about": ""}
+{"jp": "友達作りの心得", "en": "The Art of Making Friends", "type": "event encounter", "about": "Festival of the Hunt encounter."}
+{"jp": "双刃の魔剣", "en": "Twin-Edged Demon Sword", "type": "legend", "about": "What the demon's fangs are likened to in the tale."}
 {"jp": "双剣", "en": "Dual Blades", "type": "name", "about": ""}
 {"jp": "双掌（召喚物）", "en": "Twin Palms (Summon)", "type": "name", "about": ""}
 {"jp": "双翼の舞", "en": "Dance of Twin Wings", "type": "enemy", "about": "Calamity boss stage."}
@@ -8849,6 +8958,8 @@
 {"jp": "古の燼鱗", "en": "Ancient Ember Scale", "type": "name", "about": ""}
 {"jp": "古びた鎖環", "en": "Worn Chain Link", "type": "name", "about": ""}
 {"jp": "古エルデンランド", "en": "~Old Eldenland", "type": "faction", "about": "Mentioned in a book title."}
+{"jp": "古今名刀展", "en": "Famous Blades Old and New", "type": "event encounter", "about": "Moren hurries to the sword exhibition."}
+{"jp": "古今名剣展", "en": "Famous Swords Old and New Exhibition", "type": "event", "about": "Limited-time sword exhibition in Fleece that Moren rushes to see."}
 {"jp": "古代の獣人", "en": "Ancient Beastfolk", "type": "name", "about": ""}
 {"jp": "古代シャーマンの幻影", "en": "Phantom of an Ancient Shaman", "type": "name", "about": ""}
 {"jp": "古代獣人の幻影", "en": "~Ancient Beastfolk Phantom", "type": "character", "about": "Sings a hymn of the children of Sozanka."}
@@ -8857,6 +8968,7 @@
 {"jp": "古書を鑑定する", "en": "Appraise the Old Book", "type": "name", "about": ""}
 {"jp": "古木のお告げ", "en": "Oracle of the Old Tree", "type": "name", "about": ""}
 {"jp": "古根の鎧", "en": "Ancient Root Armor", "type": "name", "about": ""}
+{"jp": "古物商", "en": "Antique Dealer", "type": "character", "about": "Collector who held Magatsumaru, demanded 10 million Uni for it, and was then attacked by it."}
 {"jp": "叩きつけダメージ", "en": "Slam Damage", "type": "name", "about": ""}
 {"jp": "叩き落とし", "en": "Slam Down", "type": "name", "about": ""}
 {"jp": "叫ぶ", "en": "Shout", "type": "name", "about": ""}
@@ -8926,10 +9038,12 @@
 {"jp": "名もなき竜人", "en": "Nameless Dragonkin", "type": "name", "about": ""}
 {"jp": "名もなき送り主", "en": "Nameless Sender", "type": "name", "about": ""}
 {"jp": "名もなき黄金", "en": "Nameless Gold", "type": "name", "about": ""}
+{"jp": "名刀、ただいま果物ナイフ", "en": "Famed Blade, Now a Fruit Knife", "type": "event encounter", "about": "Chiyo adds gimmicks to her street sword act."}
 {"jp": "名前の彫られた木彫り", "en": "Name-Carved Woodcarving", "type": "name", "about": ""}
 {"jp": "名前の表示", "en": "Show Names", "type": "name", "about": ""}
 {"jp": "名前を表示", "en": "Show Name", "type": "name", "about": ""}
 {"jp": "名前入力", "en": "Enter Name", "type": "name", "about": ""}
+{"jp": "名匠の技", "en": "A Master Craftsman's Skill", "type": "encounter", "about": "Chiyo repairs the equipment and public facilities she broke while training."}
 {"jp": "名声の物語", "en": "Tale of Renown", "type": "name", "about": ""}
 {"jp": "名無し", "en": "Nameless", "type": "character", "about": "Taciturn ronin once saved by Chiyo; Foe-Taming supporter"}
 {"jp": "名誉村民", "en": "Honorary Villager", "type": "name", "about": ""}
@@ -8948,6 +9062,8 @@
 {"jp": "吸魂結界", "en": "Soul-Draining Barrier", "type": "name", "about": ""}
 {"jp": "吹き抜けるそよ風", "en": "Passing Breeze", "type": "name", "about": ""}
 {"jp": "吹き飛ばし", "en": "Knockback", "type": "name", "about": ""}
+{"jp": "吹雪の山荘", "en": "The Blizzard Lodge", "type": "event encounter", "about": "Shiroro teaches deduction through classic mystery novels."}
+{"jp": "告霊の章", "en": "Chapter of the Spirits' Message", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "周囲の新兵と話す", "en": "Talk to the recruits nearby", "type": "name", "about": ""}
 {"jp": "周囲の環境を調べる", "en": "Examine the surroundings", "type": "name", "about": ""}
 {"jp": "周囲を調べる", "en": "Investigate the surroundings", "type": "name", "about": ""}
@@ -8972,6 +9088,7 @@
 {"jp": "命あるかぎり殻から出る道は拓ける", "en": "As Long as There Is Life, a Path Out of the Shell Will Open", "type": "name", "about": ""}
 {"jp": "命のランタン", "en": "Lantern of Life", "type": "name", "about": ""}
 {"jp": "命のランタンの苗", "en": "Life Lantern Sapling", "type": "name", "about": ""}
+{"jp": "命奪う三頭鮫", "en": "Life-Reaping Three-Headed Shark", "type": "nickname", "about": "Grandiose hunt name given to the Mailjark (Rubina-style naming)."}
 {"jp": "命育む綿花", "en": "Life-Nurturing Cotton", "type": "name", "about": ""}
 {"jp": "命萌ゆる旅", "en": "Journey of Budding Life", "type": "name", "about": ""}
 {"jp": "咲きゆくあなたへ", "en": "To You, Blooming", "type": "name", "about": ""}
@@ -8989,6 +9106,7 @@
 {"jp": "商品を1回売却する", "en": "Sell goods 1 time", "type": "name", "about": ""}
 {"jp": "商品価格の高騰による追加収益", "en": "Extra Earnings from Price Surge", "type": "name", "about": ""}
 {"jp": "商品購入", "en": "Purchase Item", "type": "name", "about": ""}
+{"jp": "商業許可証", "en": "Trade Permit", "type": "document", "about": "Permit required to trade in Fleece."}
 {"jp": "問い質す", "en": "Press for Answers", "type": "name", "about": ""}
 {"jp": "啓示のレンズ", "en": "~Lens of Revelation", "type": "item", "about": "Kibo observation tool."}
 {"jp": "啓蒙のパフォーマンス", "en": "The Enlightening Performance", "type": "name", "about": ""}
@@ -9312,6 +9430,7 @@
 {"jp": "外観を元に戻す", "en": "Restore Original Appearance", "type": "name", "about": ""}
 {"jp": "多彩な", "en": "Colorful", "type": "name", "about": ""}
 {"jp": "多忙な身の上", "en": "A Busy Life", "type": "name", "about": ""}
+{"jp": "多機能栄養剤", "en": "Multifunction Nutrient Pills", "type": "item", "about": "Dubious 100-pills-for-9-Uni supplement that Aira's grandmother makes her family eat instead of meals."}
 {"jp": "多種多様なキボの相棒", "en": "Kibo Partners of Every Kind", "type": "name", "about": ""}
 {"jp": "多重の渦", "en": "Multi Whirlpool", "type": "name", "about": ""}
 {"jp": "多重バブル", "en": "Multi-Bubble", "type": "name", "about": ""}
@@ -9325,6 +9444,7 @@
 {"jp": "夜に棲む梟の声", "en": "Call of the Night Owl", "type": "name", "about": ""}
 {"jp": "夜に羽ばたく想い", "en": "Feelings Taking Wing at Night", "type": "name", "about": ""}
 {"jp": "夜のとばりが下りるのを待つ", "en": "Wait for nightfall", "type": "name", "about": ""}
+{"jp": "夜の市の修行", "en": "Night Market Training", "type": "event encounter", "about": "Shal trains Chiyo at night-market stalls."}
 {"jp": "夜の帳に杯を", "en": "A Toast to the Night Veil", "type": "name", "about": ""}
 {"jp": "夜の帳のなかで思索する", "en": "Contemplating in the Veil of Night", "type": "name", "about": ""}
 {"jp": "夜の見回りの結果について話し合う", "en": "Discuss the results of the night patrol", "type": "name", "about": ""}
@@ -9383,6 +9503,7 @@
 {"jp": "大型キボ", "en": "Large Kibo", "type": "name", "about": ""}
 {"jp": "大型バブル", "en": "Large Bubble", "type": "name", "about": ""}
 {"jp": "大型農場", "en": "Large Farm", "type": "name", "about": ""}
+{"jp": "大妖", "en": "Great Yokai", "type": "term", "about": "Legendary yokai said to arrive with the Yokai Merchants; Chiyo wants to challenge it."}
 {"jp": "大寰鐘", "en": "~Great Huan Bell", "type": "item", "about": "Juxia Pass's signal bell."}
 {"jp": "大幅", "en": "Greatly", "type": "name", "about": ""}
 {"jp": "大得意", "en": "Totally Proud", "type": "name", "about": ""}
@@ -9495,6 +9616,7 @@
 {"jp": "天の配剤", "en": "Heaven's Design", "type": "name", "about": ""}
 {"jp": "天下一のはじまりだね", "en": "The Start of Number One", "type": "name", "about": ""}
 {"jp": "天人", "en": "Celestial", "type": "name", "about": ""}
+{"jp": "天人型機動兵器", "en": "Celestial-Type Mobile Weapon", "type": "joke", "about": "Another handbook entry: someone wants to pilot one."}
 {"jp": "天候", "en": "Weather", "type": "game_mechanic", "about": "Field weather that certain Kibo can change; for example 霜雪 (~Frost Snow) boosts Ice Kibo and applies Chill to all other Kibo."}
 {"jp": "天光の凝華・爍", "en": "Heavenly Light Crystallized: Shuo", "type": "name", "about": ""}
 {"jp": "天光の凝華・蛍", "en": "Condensed Skylight: Firefly", "type": "name", "about": ""}
@@ -9543,6 +9665,8 @@
 {"jp": "太い柄と大きな傘", "en": "Thick Stem and Big Cap", "type": "name", "about": ""}
 {"jp": "太い柄と大傘", "en": "Thick Stem, Big Umbrella", "type": "name", "about": ""}
 {"jp": "太刀", "en": "Tachi", "type": "name", "about": ""}
+{"jp": "太刀と包丁", "en": "Tachi and Kitchen Knife", "type": "event encounter", "about": "Federica recruits Chiyo to chop vegetables."}
+{"jp": "太刀の手入れ", "en": "Tachi Maintenance", "type": "event encounter", "about": "Chiyo cares for her worn blade."}
 {"jp": "太古の血脈", "en": "Ancient Bloodline", "type": "name", "about": ""}
 {"jp": "太古の鍵", "en": "Ancient Key", "type": "name", "about": ""}
 {"jp": "失くした包み", "en": "Lost Package", "type": "name", "about": ""}
@@ -9580,6 +9704,7 @@
 {"jp": "奔流の", "en": "Torrential", "type": "name", "about": ""}
 {"jp": "奥深き鼓動", "en": "A Deep-Seated Heartbeat", "type": "name", "about": ""}
 {"jp": "女の子の声", "en": "Girl's Voice", "type": "name", "about": ""}
+{"jp": "女の子の母親", "en": "Girl's Mother", "type": "character", "about": "Mother of a girl who watches Chiyo's street act; thanks her rescuers at the troupe."}
 {"jp": "女主人公", "en": "Female Protagonist", "type": "name", "about": ""}
 {"jp": "女商人", "en": "Female Merchant", "type": "name", "about": ""}
 {"jp": "女市民", "en": "Townswoman", "type": "name", "about": ""}
@@ -9588,6 +9713,7 @@
 {"jp": "好み", "en": "Preferences", "type": "name", "about": ""}
 {"jp": "好奇心", "en": "Curiosity", "type": "name", "about": ""}
 {"jp": "好感度", "en": "Affection", "type": "name", "about": ""}
+{"jp": "好感度サポート", "en": "Affection Support", "type": "event mechanic", "about": "Chance-based help from a Good Friend whose Affection level is 1 or higher."}
 {"jp": "好感度レベル0", "en": "Affection Level 0", "type": "name", "about": ""}
 {"jp": "好感度レベル1", "en": "Affection Level 1", "type": "name", "about": ""}
 {"jp": "好感度レベル10", "en": "Affection Level 10", "type": "name", "about": ""}
@@ -9612,9 +9738,12 @@
 {"jp": "好機を掴め", "en": "Seize the Chance", "type": "name", "about": ""}
 {"jp": "如夢", "en": "Ru Meng", "type": "name", "about": ""}
 {"jp": "如憶", "en": "Ru Yi", "type": "name", "about": ""}
+{"jp": "妖ノ市", "en": "Yokai Market", "type": "place/event", "about": "Market the Yokai Merchants bring from Qiyun to Fleece."}
+{"jp": "妖刀", "en": "cursed blade", "type": "term", "about": "Demonic sword of Qiyun that chooses its wielder by obsession; Oborokage and Magatsumaru are examples."}
 {"jp": "妖影斬り", "en": "Phantom Shadow Slash", "type": "name", "about": ""}
 {"jp": "妖狐", "en": "fox spirit", "type": "people_or_race", "about": "小玉's race; can take human or fox form."}
 {"jp": "妖狐の試験", "en": "~Fox Spirit Exam", "type": "event", "about": "End-of-month exam ranking fox spirits by the good bonds and followers they gained."}
+{"jp": "妖街道", "en": "Yokai Highway", "type": "place", "about": "Qiyun road between the sea of trees and the barren mountains, haunted by the legendary wolf yokai."}
 {"jp": "妙な噂を耳にする", "en": "Hear a strange rumor", "type": "name", "about": ""}
 {"jp": "妙筆丹青・煌", "en": "Masterful Brush: Brilliant", "type": "name", "about": ""}
 {"jp": "妙筆丹青・耀", "en": "Masterful Brush: Radiant", "type": "name", "about": ""}
@@ -9641,12 +9770,14 @@
 {"jp": "子猫の仲間だにゃ", "en": "A Fellow Kitten, Nya", "type": "name", "about": ""}
 {"jp": "子猿の爪とぎ", "en": "Little Monkey's Claw Sharpening", "type": "name", "about": ""}
 {"jp": "字を教えてあげるよ", "en": "I'll Teach You to Write", "type": "name", "about": ""}
+{"jp": "孤剣は鞘へ", "en": "The Lone Blade Returns to Its Sheath", "type": "title/cosmetic", "about": "Chiyo-related unlock name."}
 {"jp": "孤高", "en": "Aloof", "type": "name", "about": ""}
 {"jp": "孤高の実", "en": "Aloof Fruit", "type": "name", "about": ""}
 {"jp": "孤高・優良", "en": "Aloof · Fine", "type": "name", "about": ""}
 {"jp": "孤高・卓越", "en": "Aloof · Superb", "type": "name", "about": ""}
 {"jp": "孤高・普通", "en": "Aloof · Common", "type": "name", "about": ""}
 {"jp": "孤鷹が峡谷を越える", "en": "The Lone Hawk Crosses the Canyon", "type": "name", "about": ""}
+{"jp": "学園祭", "en": "School Festival", "type": "event", "about": "Festival at a Qiyun school; Chiyo hosted the first one held there and performed iai."}
 {"jp": "学者エイダの手帳", "en": "Scholar Ada's Notebook", "type": "name", "about": ""}
 {"jp": "孫岩", "en": "Sun Yan", "type": "name", "about": ""}
 {"jp": "孵化", "en": "Hatch", "type": "name", "about": ""}
@@ -9702,6 +9833,7 @@
 {"jp": "宛先", "en": "Recipient", "type": "name", "about": ""}
 {"jp": "宛先間違え", "en": "Wrong Address", "type": "name", "about": ""}
 {"jp": "宛名", "en": "Addressee", "type": "name", "about": ""}
+{"jp": "宝の地図", "en": "Treasure Map", "type": "event item", "about": "Marks hunting spots; treasures found with it can be exchanged for Uni."}
 {"jp": "宝を守る少女と泥棒ネズミ", "en": "~The Treasure-Guarding Girl and the Thief Rat", "type": "quest", "about": "Main story quest."}
 {"jp": "宝守りの少女とコソ泥", "en": "~The Treasure-Guarding Girl and the Petty Thief", "type": "quest", "about": "A main story quest required for Xiaoyu's quest."}
 {"jp": "宝探しに夢中な冒険家", "en": "Treasure-Hunting Adventurer", "type": "name", "about": ""}
@@ -9717,6 +9849,7 @@
 {"jp": "宝箱を調べる", "en": "Examine the Treasure Chest", "type": "name", "about": ""}
 {"jp": "宝箱を開ける", "en": "Open Chest", "type": "name", "about": ""}
 {"jp": "宝箱プレビュー", "en": "Chest Preview", "type": "name", "about": ""}
+{"jp": "宝藍のタマゴ", "en": "Sapphire Egg", "type": "Kibo egg", "about": "Water egg that may hatch a Lazurin."}
 {"jp": "実はこっちから手を出した", "en": "Actually, I Started It", "type": "name", "about": ""}
 {"jp": "実はわからないんだ", "en": "Honestly, I Don't Know", "type": "name", "about": ""}
 {"jp": "実は味見しちゃったんだ", "en": "I actually tried a taste.", "type": "name", "about": ""}
@@ -9744,6 +9877,7 @@
 {"jp": "宴会の準備作業を開始する", "en": "Start preparing for the banquet", "type": "name", "about": ""}
 {"jp": "宵の三日月", "en": "Evening Crescent", "type": "name", "about": ""}
 {"jp": "宵咲きの花", "en": "Evening Bloom", "type": "name", "about": ""}
+{"jp": "宵火のパレード", "en": "Evening Fire Parade", "type": "skin", "about": "Nebulion outfit: the Kibo holds its own parade among fireworks."}
 {"jp": "宵祭り", "en": "Evening Festival", "type": "name", "about": ""}
 {"jp": "宵越しの金麦", "en": "Overnight Golden Wheat", "type": "name", "about": ""}
 {"jp": "家に帰って休む", "en": "Go home and rest", "type": "name", "about": ""}
@@ -9758,6 +9892,7 @@
 {"jp": "寄り添う思い出", "en": "Memories by Your Side", "type": "name", "about": ""}
 {"jp": "寄り添う絆・アビィ", "en": "Bond of Closeness: Abby", "type": "name", "about": ""}
 {"jp": "寄り添う絆・塗山小玉", "en": "Bond of Closeness: Tushan Xiaoyu", "type": "name", "about": ""}
+{"jp": "寄り添う絆・源千代", "en": "Close Bond: Minamoto Chiyo", "type": "reward", "about": "Reward for clearing Chiyo's character quest."}
 {"jp": "寄生", "en": "Parasite", "type": "name", "about": ""}
 {"jp": "寄生穿刺の種", "en": "Parasitic Piercing Seed", "type": "name", "about": ""}
 {"jp": "密かな誓い", "en": "Secret Vow", "type": "name", "about": ""}
@@ -9770,6 +9905,7 @@
 {"jp": "密猟者を倒す", "en": "Defeat the Poachers", "type": "name", "about": ""}
 {"jp": "密猟者を連行する", "en": "Escort the Poacher Away", "type": "name", "about": ""}
 {"jp": "寒冷", "en": "Chill", "type": "status_effect", "about": "Ice stacks that turn into 凍結 (Freeze), which immobilizes, at 10 stacks."}
+{"jp": "寒夜の氷晶", "en": "Ice Crystal of the Cold Night", "type": "skin", "about": "Vespervamp outfit that descends on a silent snowy night."}
 {"jp": "寒悠悠", "en": "Han Youyou", "type": "character", "about": "Confident, mischievous girl who chases treasure using unusual martial arts and 機関 (mechanisms); birthday Dec 15."}
 {"jp": "寒悠悠 通常攻撃4発", "en": "Han Youyou Normal Attack 4 Shots", "type": "name", "about": ""}
 {"jp": "寒悠悠 通常攻撃5発", "en": "Han Youyou Normal Attack 5 Shots", "type": "name", "about": ""}
@@ -9865,6 +10001,7 @@
 {"jp": "小さな木彫り", "en": "Little Wood Carving", "type": "name", "about": ""}
 {"jp": "小さな部屋に隠れる", "en": "Hide in the small room", "type": "name", "about": ""}
 {"jp": "小凶獣スキル", "en": "Small Fiend Skill", "type": "name", "about": ""}
+{"jp": "小動物保護協会", "en": "Small Animal Protection Association", "type": "organization", "about": "Group Master Yang claims to preside over."}
 {"jp": "小型", "en": "Small", "type": "name", "about": ""}
 {"jp": "小型バブル", "en": "Small Bubble", "type": "name", "about": ""}
 {"jp": "小型ヘリバード", "en": "Mini Helibird", "type": "name", "about": ""}
@@ -9909,6 +10046,7 @@
 {"jp": "小翠", "en": "Xiaocui", "type": "character", "about": "Brings sweets from Jinghua Cape"}
 {"jp": "小翠の協力", "en": "Xiaocui's Aid", "type": "name", "about": ""}
 {"jp": "小袋", "en": "Small Pouch", "type": "name", "about": ""}
+{"jp": "小豆餅", "en": "Red Bean Cake", "type": "food", "about": "Granny Lisa's favorite treat; someone queued at its stall for her."}
 {"jp": "小豆餅屋台の主人", "en": "Red Bean Mochi Stall Owner", "type": "name", "about": ""}
 {"jp": "小食", "en": "Light Eater", "type": "name", "about": ""}
 {"jp": "小食の頼れる味方", "en": "Light Eater Ally", "type": "name", "about": ""}
@@ -9976,6 +10114,7 @@
 {"jp": "山折川断", "en": "Mountainsplitter", "type": "name", "about": ""}
 {"jp": "山盛り果物かご", "en": "Heaping Fruit Basket", "type": "name", "about": ""}
 {"jp": "山穿の猛撃", "en": "Mountain-Piercing Assault", "type": "name", "about": ""}
+{"jp": "山賊王", "en": "Bandit King", "type": "title", "about": "The title the possessed Ezio vows to claim so that no one looks down on him again."}
 {"jp": "山骨", "en": "Mountain Bone", "type": "name", "about": ""}
 {"jp": "屹湖の湾", "en": "Towering Lake Bay", "type": "name", "about": ""}
 {"jp": "岐路の幻境", "en": "~Crossroads Illusion", "type": "lore_concept", "about": "Xiaoyu's illusion."}
@@ -10054,6 +10193,7 @@
 {"jp": "左振り招雷", "en": "Left Swing Thunder Call", "type": "name", "about": ""}
 {"jp": "左目の色", "en": "Left Eye Color", "type": "name", "about": ""}
 {"jp": "巨万の富", "en": "Vast Fortune", "type": "name", "about": ""}
+{"jp": "巨侠", "en": "Great Hero", "type": "title", "about": "Juxia Pass garrison title for its strongest soldier, also called 大英雄."}
 {"jp": "巨大", "en": "Giant", "type": "name", "about": ""}
 {"jp": "巨大な", "en": "Giant", "type": "name", "about": ""}
 {"jp": "巨大な尾", "en": "Giant Tail", "type": "name", "about": ""}
@@ -10101,6 +10241,7 @@
 {"jp": "師匠の想い", "en": "Master's Feelings", "type": "name", "about": ""}
 {"jp": "師匠の教え", "en": "Master's Teachings", "type": "name", "about": ""}
 {"jp": "師匠の気遣い", "en": "Master's Care", "type": "name", "about": ""}
+{"jp": "帰勝の章", "en": "Chapter of the Victorious Return", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "帰路", "en": "The Way Home", "type": "name", "about": ""}
 {"jp": "帰還", "en": "Return", "type": "name", "about": ""}
 {"jp": "常時オン", "en": "Always On", "type": "name", "about": ""}
@@ -10170,6 +10311,7 @@
 {"jp": "幽寒柩", "en": "Chilling Coffin", "type": "name", "about": ""}
 {"jp": "幽岐島", "en": "Yuki Island", "type": "place", "about": "Japanese-styled island; a 妖ノ商 (~Yokai Merchant) from there visits Fleece."}
 {"jp": "幽庭の浮き舟", "en": "Drifting Boat of the Secluded Garden", "type": "name", "about": ""}
+{"jp": "幽影の潜襲者", "en": "Phantom Shadow Ambusher", "type": "title", "about": "Rubina's battle name for Nameless."}
 {"jp": "幽暗の突進", "en": "Gloom Charge", "type": "name", "about": ""}
 {"jp": "幽月の耳飾り", "en": "Pale Moon Earrings", "type": "name", "about": ""}
 {"jp": "幽浪の囁き", "en": "Whisper of Phantom Waves", "type": "name", "about": ""}
@@ -10221,6 +10363,7 @@
 {"jp": "庭園の陽光をまとう豊穣の花束", "en": "A Bouquet of Abundance Bathed in Garden Sunlight", "type": "name", "about": ""}
 {"jp": "庭師の身分を確認する", "en": "Confirm the gardener's identity", "type": "name", "about": ""}
 {"jp": "庭師ポール", "en": "Gardener Paul", "type": "name", "about": ""}
+{"jp": "廃刀令", "en": "Sword Abolition Edict", "type": "law", "about": "Qiyun law that seals all existing cursed blades and strictly bans forging new ones."}
 {"jp": "廃墟からの脱出", "en": "Escape from the Ruins", "type": "name", "about": ""}
 {"jp": "廃墟から脱出する", "en": "Escape the ruins", "type": "name", "about": ""}
 {"jp": "廃墟の下層へ向かう", "en": "Head to the lower level of the ruins", "type": "name", "about": ""}
@@ -10308,6 +10451,7 @@
 {"jp": "強壮・優良", "en": "Robust · Fine", "type": "name", "about": ""}
 {"jp": "強壮・卓越", "en": "Robust · Superior", "type": "name", "about": ""}
 {"jp": "強壮・普通", "en": "Robust · Common", "type": "name", "about": ""}
+{"jp": "強奏の章", "en": "Chapter of Forte", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "強気・優良", "en": "Bold · Fine", "type": "name", "about": ""}
 {"jp": "強気・卓越", "en": "Bold · Superior", "type": "name", "about": ""}
 {"jp": "強気・普通", "en": "Bold · Common", "type": "name", "about": ""}
@@ -10340,6 +10484,7 @@
 {"jp": "彫金数", "en": "Items to Engrave", "type": "name", "about": ""}
 {"jp": "彫金開始", "en": "Start Engraving", "type": "name", "about": ""}
 {"jp": "影", "en": "~Shadow", "type": "game_mechanic", "about": "Star-sand clone of the Starborn in the dragonkin tower."}
+{"jp": "影の刃", "en": "Shadow Blades", "type": "title", "about": "Rubina's name for Ezio's hidden underlings."}
 {"jp": "影の戦術", "en": "Shadow Tactics", "type": "name", "about": ""}
 {"jp": "影刃戦術", "en": "Shadow Blade Tactics", "type": "name", "about": ""}
 {"jp": "影絵芝居の舞台に入る", "en": "Enter the shadow play stage", "type": "name", "about": ""}
@@ -10349,6 +10494,7 @@
 {"jp": "影蝕の崖の採集小屋", "en": "Shadow-Eaten Cliff Gathering Hut", "type": "name", "about": ""}
 {"jp": "影蝕の崖の餌やり場", "en": "Shadow-Eaten Cliff Feeding Ground", "type": "name", "about": ""}
 {"jp": "影蝕の崖・星脈ノード", "en": "Shadow-Eaten Cliff: Star Vein Node", "type": "name", "about": ""}
+{"jp": "影衛門", "en": "Kageemon", "type": "character", "about": "Chiyo's former swordsmanship master (師匠), an Oni whose soul Magatsumaru devoured; he thanks Chiyo for freeing him, then passes on."}
 {"jp": "影襲", "en": "Shadow Raid", "type": "name", "about": ""}
 {"jp": "影響力", "en": "Influence", "type": "name", "about": ""}
 {"jp": "彼女とともに・1", "en": "Together with Her 1", "type": "name", "about": ""}
@@ -10356,11 +10502,13 @@
 {"jp": "彼女とともに・3", "en": "Together with Her 3", "type": "name", "about": ""}
 {"jp": "彼女とともに・一", "en": "With Her I", "type": "name", "about": ""}
 {"jp": "彼女にほかのことをお願いする", "en": "Ask Her for Something Else", "type": "name", "about": ""}
+{"jp": "彼岸の幽影", "en": "Phantom of the Far Shore", "type": "outfit", "about": "Outfit name listed next to Minamoto Chiyo's default outfit."}
 {"jp": "彼岸花の影", "en": "Shadow of the Spider Lily", "type": "name", "about": ""}
 {"jp": "往厄の残影", "en": "Afterimage of Past Calamity", "type": "game_mechanic", "about": "Related calamity content in pass tasks."}
 {"jp": "往厄の残影を2回クリアする", "en": "Clear Afterimage of Past Calamity 2 times", "type": "name", "about": ""}
 {"jp": "往時の輝き", "en": "Glory of Old", "type": "name", "about": ""}
 {"jp": "征服王", "en": "~Conqueror King", "type": "lore_concept", "about": "Legendary king who might revive someday."}
+{"jp": "征服王だ、ユニをよこせ！", "en": "I'm the Conqueror King, Hand Over Your Uni!", "type": "event encounter", "about": "A crumpled scam note."}
 {"jp": "征服王の約束", "en": "The Conqueror King's Promise", "type": "name", "about": ""}
 {"jp": "待ちきれなくて", "en": "Too Excited to Wait", "type": "name", "about": ""}
 {"jp": "待ちリスト", "en": "Queue", "type": "name", "about": ""}
@@ -10432,9 +10580,12 @@
 {"jp": "心得交流・はじめてのおつかい", "en": "Insight Exchange: First Errand", "type": "name", "about": ""}
 {"jp": "心得交流・交わされる刃", "en": "Insight Exchange: Crossed Blades", "type": "name", "about": ""}
 {"jp": "心得交流・働いた分だけの報酬", "en": "Insight Exchange: Pay for Honest Work", "type": "name", "about": ""}
+{"jp": "心得交流・働いた分の報酬", "en": "Insight Exchange: Pay for Work Done", "type": "bonus", "about": "Bonus: Mind's Eye gains +30% in training (the temporary MP job)."}
 {"jp": "心得交流・澄んだ心", "en": "Insight Exchange: Clear Mind", "type": "name", "about": ""}
 {"jp": "心得交流・澄んだ心と定まった意志", "en": "Insight Exchange: A Clear Mind and Resolute Will", "type": "name", "about": ""}
 {"jp": "心得交流・相手との接し方", "en": "Insight Exchange: Dealing with Opponents", "type": "name", "about": ""}
+{"jp": "心得交流・賢くやりくり", "en": "Insight Exchange: Smart Budgeting", "type": "bonus", "about": "Hunting Points bonus in Festival of the Hunt."}
+{"jp": "心得帖", "en": "Handbook of Insights", "type": "item", "about": "Tournament prize: notes compiled by generations of adventurers."}
 {"jp": "心得画面を開く", "en": "Open Insights Screen", "type": "name", "about": ""}
 {"jp": "心眼", "en": "Mind's Eye", "type": "game_mechanic", "about": "Chiyo stat."}
 {"jp": "心眼の修行", "en": "Mind's Eye Training", "type": "name", "about": ""}
@@ -10467,6 +10618,7 @@
 {"jp": "応援上手・卓越", "en": "Cheerleader · Superb", "type": "name", "about": ""}
 {"jp": "応援上手・普通", "en": "Cheerleader · Common", "type": "name", "about": ""}
 {"jp": "応龍天母", "en": "~Yinglong Heavenly Mother", "type": "lore_concept", "about": "Deity before whom the Lan ghosts report their completed duty."}
+{"jp": "忠実な赤蠍団のメンバー", "en": "Loyal Red Scorpion Member", "type": "character", "about": "Ezio's underling who used an Evolution Cult ring to unleash frenzied Kibo on the tournament."}
 {"jp": "忠誠の冠を戴き", "en": "Crowned in Loyalty", "type": "name", "about": ""}
 {"jp": "快活・優良", "en": "Lively · Fine", "type": "name", "about": ""}
 {"jp": "快活・卓越", "en": "Lively · Superb", "type": "name", "about": ""}
@@ -10481,6 +10633,7 @@
 {"jp": "怒火Ⅱ", "en": "Blazing Rage II", "type": "name", "about": ""}
 {"jp": "怒火Ⅲ", "en": "Blazing Rage III", "type": "name", "about": ""}
 {"jp": "怒雷の閃撃", "en": "Wrathful Lightning Flash", "type": "name", "about": ""}
+{"jp": "怒鬣の章", "en": "Chapter of the Raging Mane", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "怖くな～い", "en": "Not Scary~", "type": "name", "about": ""}
 {"jp": "思いがけない縁", "en": "Unexpected Bond", "type": "name", "about": ""}
 {"jp": "思いがけない臨時収入", "en": "An Unexpected Windfall", "type": "name", "about": ""}
@@ -10507,11 +10660,13 @@
 {"jp": "怨念に満ちた赤蠍団の戦士", "en": "Vengeful Red Scorpion Gang Warrior", "type": "name", "about": ""}
 {"jp": "怨念に満ちた赤蠍団の暴漢", "en": "Vengeful Red Scorpion Gang Thug", "type": "name", "about": ""}
 {"jp": "怨念の息吹", "en": "Breath of Grudges", "type": "name", "about": ""}
+{"jp": "怨鬼", "en": "Grudge Oni", "type": "enemy", "about": "Yokai that feeds on resentment and controls aggrieved people and Kibo."}
 {"jp": "怨鬼の仮面", "en": "Wraith Mask", "type": "name", "about": ""}
 {"jp": "怪しいお手紙", "en": "Suspicious Letter", "type": "name", "about": ""}
 {"jp": "怪しい古文書", "en": "A Suspicious Old Tome", "type": "name", "about": ""}
 {"jp": "怪しい場所へ向かう", "en": "Head to the Suspicious Spot", "type": "name", "about": ""}
 {"jp": "怪しい爪痕を調べる", "en": "Examine the suspicious claw marks", "type": "name", "about": ""}
+{"jp": "怪しい物音", "en": "Suspicious Noise", "type": "speaker", "about": "Speaker label for a noise in the Lost Forest."}
 {"jp": "怪しい石壁を調べる", "en": "Examine the suspicious stone wall", "type": "name", "about": ""}
 {"jp": "怪しい者", "en": "Suspicious Figure", "type": "name", "about": ""}
 {"jp": "怪しい行商", "en": "Suspicious Peddler", "type": "name", "about": ""}
@@ -10522,6 +10677,7 @@
 {"jp": "怪異について引き続き話し合う", "en": "Keep discussing the strange phenomena", "type": "name", "about": ""}
 {"jp": "怯えた声", "en": "Frightened Voice", "type": "name", "about": ""}
 {"jp": "恋愛の達人", "en": "Love Master", "type": "name", "about": ""}
+{"jp": "恐るべき監視者", "en": "The Fearsome Watcher", "type": "event encounter", "about": "An Otamit in Fiend costume scares children instead of guarding wheat."}
 {"jp": "恐るべき製薬技術", "en": "Fearsome Pharmacy Skills", "type": "name", "about": ""}
 {"jp": "恐れなき戦場", "en": "Fearless Battlefield", "type": "name", "about": ""}
 {"jp": "恐れ知らず・優良", "en": "Fearless · Fine", "type": "name", "about": ""}
@@ -10543,6 +10699,7 @@
 {"jp": "恒光の金穂のタマゴ", "en": "Everlight Golden Ear Egg", "type": "name", "about": ""}
 {"jp": "恒光の青華の子ぎつねのタマゴ", "en": "Everlight Qinghua Kitsune Kit Egg", "type": "name", "about": ""}
 {"jp": "恒常の躯", "en": "Enduring Body", "type": "name", "about": ""}
+{"jp": "恒常パック", "en": "Standard Pack", "type": "shop", "about": "Permanent shop pack category."}
 {"jp": "恒常観測", "en": "Standard Observation", "type": "name", "about": ""}
 {"jp": "恒序テスト", "en": "Constant Order Test", "type": "name", "about": ""}
 {"jp": "恒序テスト / 旅跡テスト", "en": "Constant Order Test / ~Journey Trace Test", "type": "other", "about": "Names of beta test periods."}
@@ -10587,6 +10744,7 @@
 {"jp": "悪意の感知", "en": "Sensing Malice", "type": "name", "about": ""}
 {"jp": "悪戯", "en": "Mischief", "type": "name", "about": ""}
 {"jp": "悪戯っ子", "en": "Little Rascal", "type": "name", "about": ""}
+{"jp": "悪戯の狼", "en": "The Prankster Wolf", "type": "event encounter", "about": "A Meefon scares Kibo dressed as Fiends."}
 {"jp": "悪縁", "en": "Ill Bond", "type": "lore_concept", "about": "Bad fate-ties Xiaoyu warns of."}
 {"jp": "悪縁を断つ", "en": "Sever the Ill Bond", "type": "name", "about": ""}
 {"jp": "悪質行為", "en": "Malicious Conduct", "type": "name", "about": ""}
@@ -10608,6 +10766,7 @@
 {"jp": "情報更新", "en": "Info Update", "type": "name", "about": ""}
 {"jp": "情報燃料", "en": "Intel Fuel", "type": "name", "about": ""}
 {"jp": "情報確認", "en": "View Info", "type": "name", "about": ""}
+{"jp": "情熱のステップ", "en": "Passionate Steps", "type": "encounter", "about": "Weaponless hunt quest in which Chiyo matches the tempo of a dancing Poniro."}
 {"jp": "情熱の実", "en": "Passion Fruit", "type": "name", "about": ""}
 {"jp": "情熱・優良", "en": "Passionate · Fine", "type": "name", "about": ""}
 {"jp": "情熱・卓越", "en": "Passionate · Superb", "type": "name", "about": ""}
@@ -10663,7 +10822,9 @@
 {"jp": "憲兵イーディス", "en": "Military Police Edith", "type": "character", "about": "Reports the crowd gathering at City Hall"}
 {"jp": "懐中時計", "en": "Pocket Watch", "type": "name", "about": ""}
 {"jp": "懐中時計の蓋", "en": "Pocket Watch Lid", "type": "name", "about": ""}
+{"jp": "懸賞令", "en": "Bounty Order", "type": "encounter", "about": "Treasure-map hunt in the Lost Forest."}
 {"jp": "成功", "en": "Success", "type": "name", "about": ""}
+{"jp": "成型", "en": "Shaping", "type": "crafting term", "about": "UI label, probably a crafting step."}
 {"jp": "成形", "en": "Shaping", "type": "name", "about": ""}
 {"jp": "成熟", "en": "Mature", "type": "name", "about": ""}
 {"jp": "成熟したアエルータ", "en": "Mature Aeruta", "type": "name", "about": ""}
@@ -10846,6 +11007,7 @@
 {"jp": "折れた長槍を調べる", "en": "Examine the broken long spear", "type": "name", "about": ""}
 {"jp": "抜け目ない", "en": "Shrewd", "type": "name", "about": ""}
 {"jp": "抜刀", "en": "Drawing the Blade", "type": "name", "about": ""}
+{"jp": "抜刀し水を断つ", "en": "Draw and Cleave the Water", "type": "encounter", "about": "Chiyo's iai training under the waterfall at Melt Lake."}
 {"jp": "押してクロディーメを数える", "en": "Press to Count the Clodimes", "type": "name", "about": ""}
 {"jp": "押してメッセージを入力", "en": "Tap to enter a message", "type": "name", "about": ""}
 {"jp": "押して判定を行う", "en": "Press to Judge", "type": "name", "about": ""}
@@ -11082,6 +11244,7 @@
 {"jp": "敵の退治", "en": "Vanquishing Foes", "type": "name", "about": ""}
 {"jp": "敵を30体倒す", "en": "Defeat 30 enemies", "type": "name", "about": ""}
 {"jp": "敵を倒す", "en": "Defeat enemies", "type": "name", "about": ""}
+{"jp": "敵を制する術", "en": "The Art of Subduing Foes", "type": "event encounter", "about": "Nameless's two secret manuals, both on subduing foes."}
 {"jp": "敵を探す", "en": "Look for the enemy", "type": "name", "about": ""}
 {"jp": "敵キャラクターを選択", "en": "Select Enemy Character", "type": "name", "about": ""}
 {"jp": "敵スキルエフェクトの不透明度", "en": "Enemy Skill Effect Opacity", "type": "name", "about": ""}
@@ -11096,6 +11259,7 @@
 {"jp": "文字どおりの意味かな", "en": "Probably the Literal Meaning", "type": "name", "about": ""}
 {"jp": "文字数制限を超えています", "en": "Character limit exceeded.", "type": "name", "about": ""}
 {"jp": "文学的な雰囲気を持つ女性", "en": "Woman with a Literary Air", "type": "name", "about": ""}
+{"jp": "文思豆腐", "en": "Wensi Tofu", "type": "dish", "about": "Finely threaded tofu dish at Meimei House that inspires Chiyo's swordplay."}
 {"jp": "料理", "en": "Cooking", "type": "name", "about": ""}
 {"jp": "料理によるダメージ増加1", "en": "Dish Damage Up 1", "type": "name", "about": ""}
 {"jp": "料理によるダメージ増加2", "en": "Dish Damage Up 2", "type": "name", "about": ""}
@@ -11293,6 +11457,7 @@
 {"jp": "斥候の耳飾り", "en": "Scout's Earring", "type": "name", "about": ""}
 {"jp": "斧", "en": "Axe", "type": "name", "about": ""}
 {"jp": "斬新な理念を持つ美容師", "en": "Hairdresser with Radical Ideas", "type": "name", "about": ""}
+{"jp": "斬雪式", "en": "Snow-Cleaving Form", "type": "technique", "about": "Name onlookers give Chiyo's move that bursts Howapo fluff like falling snow."}
 {"jp": "断る", "en": "Refuse", "type": "name", "about": ""}
 {"jp": "断牙キングラーガ", "en": "Brokenfang Kingraga", "type": "enemy", "about": "Thunder-like king of all Boaraga."}
 {"jp": "断空の凶翼・煌", "en": "Skyrending Wings of Ruin: Brilliant", "type": "name", "about": ""}
@@ -11302,6 +11467,7 @@
 {"jp": "断空の翼・爍", "en": "Skyrend Wings: Shuo", "type": "name", "about": ""}
 {"jp": "断空の翼・蛍", "en": "Skysunder Wings: Firefly", "type": "name", "about": ""}
 {"jp": "断空の翼・輝", "en": "Skyrend Wings: Shine", "type": "name", "about": ""}
+{"jp": "断罪の豪傑", "en": "Hero of Judgment", "type": "title", "about": "Legendary hero a child mistakes Chiyo for."}
 {"jp": "断裂箇所を調べる", "en": "Examine the fracture", "type": "name", "about": ""}
 {"jp": "断骨の爪", "en": "Bone-Cleaving Claws", "type": "name", "about": ""}
 {"jp": "新しいお薬調合", "en": "New Medicine Mixing", "type": "name", "about": ""}
@@ -11313,6 +11479,7 @@
 {"jp": "新しい料理を開発する", "en": "Develop a new dish", "type": "name", "about": ""}
 {"jp": "新しい服のオータミット", "en": "Otamit in New Clothes", "type": "name", "about": ""}
 {"jp": "新しい靴を渡す", "en": "Give the new shoes", "type": "name", "about": ""}
+{"jp": "新しい髪ひも", "en": "A New Hair Tie", "type": "tuning", "about": "Chiyo tuning item."}
 {"jp": "新しく挑戦を始める", "en": "Start a New Challenge", "type": "name", "about": ""}
 {"jp": "新たなる冒険", "en": "A New Adventure", "type": "name", "about": ""}
 {"jp": "新たな芽吹きを願う歌", "en": "Song for New Sprouts", "type": "name", "about": ""}
@@ -11403,6 +11570,8 @@
 {"jp": "既存の因子を1つ選択", "en": "Select 1 existing factor", "type": "name", "about": ""}
 {"jp": "既読", "en": "Read", "type": "name", "about": ""}
 {"jp": "既読メールを削除", "en": "Delete Read Mail", "type": "name", "about": ""}
+{"jp": "日常もまた修行", "en": "Daily Life Is Training Too", "type": "encounter", "about": "Chiyo trains on a basket of Aple; raises Bond Points with the Starborn."}
+{"jp": "日常依頼", "en": "Daily Requests", "type": "event encounter", "about": "Guild request board."}
 {"jp": "日月の守り", "en": "Sun and Moon Guard", "type": "name", "about": ""}
 {"jp": "日月の輪転", "en": "Sun and Moon Cycle", "type": "name", "about": ""}
 {"jp": "日本語", "en": "Japanese", "type": "name", "about": ""}
@@ -11413,10 +11582,12 @@
 {"jp": "日輪の誓い", "en": "Vow of the Sun", "type": "name", "about": ""}
 {"jp": "日進月歩", "en": "Steady Progress", "type": "name", "about": ""}
 {"jp": "旧き星墜つ", "en": "The Old Star Falls", "type": "name", "about": ""}
+{"jp": "旧習を断ち切る", "en": "Breaking with Old Ways", "type": "achievement", "about": "Clear Chiyo's character quest."}
 {"jp": "早朝", "en": "Early Morning", "type": "name", "about": ""}
 {"jp": "早期体験", "en": "Early Access", "type": "name", "about": ""}
 {"jp": "早期体験可能", "en": "Early Access Available", "type": "name", "about": ""}
 {"jp": "早熟", "en": "Precocious", "type": "name", "about": ""}
+{"jp": "昂揚の章", "en": "Chapter of Exaltation", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "昇臨", "en": "Ascension", "type": "name", "about": ""}
 {"jp": "昇臨の一番手", "en": "First to Ascend", "type": "name", "about": ""}
 {"jp": "昇臨の五番手", "en": "Fifth to Ascend", "type": "name", "about": ""}
@@ -11492,7 +11663,9 @@
 {"jp": "星啓経験値", "en": "Star Revelation EXP", "type": "game_mechanic", "about": "EXP for Star Insight Level."}
 {"jp": "星夜", "en": "Starry Night", "type": "name", "about": ""}
 {"jp": "星夜と夜風", "en": "Starry Night and Night Breeze", "type": "name", "about": ""}
+{"jp": "星夜に響く鈴の音", "en": "Bells Ringing in the Starry Night", "type": "event", "about": "Festival-season event or banner title."}
 {"jp": "星夜のパレード", "en": "Starlit Parade", "type": "name", "about": ""}
+{"jp": "星夜の巡礼", "en": "Pilgrimage of the Starry Night", "type": "title/cosmetic", "about": "Unlock name listed with Chiyo's items."}
 {"jp": "星夜の追憶", "en": "Starry Night Remembrance", "type": "name", "about": ""}
 {"jp": "星屑", "en": "Stardust", "type": "name", "about": ""}
 {"jp": "星巡る旅路", "en": "Journey of Wandering Stars", "type": "name", "about": ""}
@@ -11903,6 +12076,7 @@
 {"jp": "星臨者の新生活", "en": "Starborn's New Life", "type": "name", "about": ""}
 {"jp": "星臨者の衣装-ヘッドアクセサリー", "en": "Starborn Outfit - Headwear", "type": "name", "about": ""}
 {"jp": "星臨者の衣装変更", "en": "Change Starborn's Outfit", "type": "name", "about": ""}
+{"jp": "星臨者の賛助", "en": "Starborn's Sponsorship", "type": "system", "about": "Funds the Starborn gives Chiyo in Festival of the Hunt."}
 {"jp": "星臨者の農園", "en": "Starborn's Farm", "type": "place", "about": "Player farm with facilities (workbench, mines, kitchen, Resonance Pedestal, Lyrica's Shop)."}
 {"jp": "星臨者の野菜肉団子", "en": "Starborn's Veggie Meatballs", "type": "item", "about": "The Starborn's famous dish; Charlulu's trade good for the Wingfolk."}
 {"jp": "星臨者の野菜肉団子を製作する", "en": "Make Starborn's Veggie Meatballs", "type": "name", "about": ""}
@@ -11917,6 +12091,8 @@
 {"jp": "星虹", "en": "Star Rainbow", "type": "item", "about": "Premium currency."}
 {"jp": "星虹 交換", "en": "Star Rainbow Exchange", "type": "name", "about": ""}
 {"jp": "星虹交換", "en": "Star Rainbow Exchange", "type": "name", "about": ""}
+{"jp": "星誕の奇遇シーズン", "en": "Starbirth Serendipity Season", "type": "event", "about": "Seasonal banner announcing the new festival skins."}
+{"jp": "星誕祭", "en": "Starbirth Festival", "type": "festival", "about": "Winter festival; Shal's 'Pilgrimage of the Starry Night' outfit is themed on it."}
 {"jp": "星識レベル", "en": "Star Insight Level", "type": "game_mechanic", "about": "Account level; gates bond stories."}
 {"jp": "星識レベル10", "en": "Star Insight Level 10", "type": "name", "about": ""}
 {"jp": "星識レベル10で解放", "en": "Unlocks at Star Insight Level 10", "type": "name", "about": ""}
@@ -12223,6 +12399,7 @@
 {"jp": "暗華繚乱", "en": "Dark Bloom Riot", "type": "name", "about": ""}
 {"jp": "暗蝕連環", "en": "Dark Erosion Chain", "type": "name", "about": ""}
 {"jp": "暗雲の嵐の下で", "en": "Beneath the Dark Storm Clouds", "type": "name", "about": ""}
+{"jp": "暗黒なる極悪の徒", "en": "Villain of Utter Darkness", "type": "title", "about": "Rubina's name for Ezio."}
 {"jp": "暗黒の牽引", "en": "Dark Pull", "type": "name", "about": ""}
 {"jp": "暗黒レーザー", "en": "Dark Laser", "type": "name", "about": ""}
 {"jp": "暗黒攻勢Ⅰ", "en": "Dark Offensive I", "type": "name", "about": ""}
@@ -12249,6 +12426,7 @@
 {"jp": "更なる追求を・居合", "en": "Further Pursuit: Iai", "type": "name", "about": ""}
 {"jp": "更なる追求を・心眼", "en": "Further Pursuit: Inner Eye", "type": "name", "about": ""}
 {"jp": "更なる追求を・返し刀", "en": "Further Pursuit: Counter", "type": "name", "about": ""}
+{"jp": "更なる追求を・返技", "en": "Further Pursuit: Counter", "type": "event perk", "about": "After Counter reaches SS, each point of Counter raises energy recovery speed by a further 0.03%."}
 {"jp": "更新済み", "en": "Updated", "type": "name", "about": ""}
 {"jp": "書きかけの家族宛の手紙", "en": "Unfinished Letter to Family", "type": "name", "about": ""}
 {"jp": "書中に黄金あり", "en": "Gold in the Pages", "type": "name", "about": ""}
@@ -12271,6 +12449,7 @@
 {"jp": "最小", "en": "Min", "type": "name", "about": ""}
 {"jp": "最小生産数", "en": "Minimum Production", "type": "name", "about": ""}
 {"jp": "最強のハンター", "en": "Strongest Hunter", "type": "name", "about": ""}
+{"jp": "最後の出征", "en": "Final Expedition", "type": "event", "about": "Last day of the tournament, reenacting the first lord's final expedition."}
 {"jp": "最後の戒めよ――", "en": "The final restraint—", "type": "name", "about": ""}
 {"jp": "最後の時刻に向かう", "en": "Head to the final hour", "type": "name", "about": ""}
 {"jp": "最後の足掻き", "en": "Last Gasp", "type": "name", "about": ""}
@@ -12312,6 +12491,8 @@
 {"jp": "望郷沢", "en": "Homesong Marsh", "type": "place", "about": "Marsh resembling Jinghua Cape."}
 {"jp": "朝の挨拶", "en": "Morning Greeting", "type": "name", "about": ""}
 {"jp": "朝まで待つ", "en": "Wait until morning", "type": "name", "about": ""}
+{"jp": "朝寝坊キラー", "en": "Sleep-In Killer", "type": "event encounter", "about": "Homilow squabble on Karen's roof at dawn."}
+{"jp": "朝練クラブ", "en": "Morning Training Club", "type": "group", "about": "Fleece club promising a '30 million' prize for daily attendance."}
 {"jp": "朝露の贈りもの", "en": "Morning Dew Gift", "type": "event", "about": "Event rewarding headwear."}
 {"jp": "朝食", "en": "Breakfast", "type": "name", "about": ""}
 {"jp": "朝食対決", "en": "Breakfast Showdown", "type": "name", "about": ""}
@@ -12326,6 +12507,7 @@
 {"jp": "朧影の刀掛け", "en": "Oborokage Sword Rack", "type": "name", "about": ""}
 {"jp": "朧影抜刀", "en": "Oborokage Draw", "type": "name", "about": ""}
 {"jp": "朧月夜のベール", "en": "Hazy Moonlit Veil", "type": "name", "about": ""}
+{"jp": "朧月夜の刀狩り", "en": "Sword Hunt on a Hazy Moonlit Night", "type": "quest", "about": "Minamoto Chiyo's character quest."}
 {"jp": "木", "en": "Wood", "type": "name", "about": ""}
 {"jp": "木EX・開花", "en": "Wood EX: Bloom", "type": "name", "about": ""}
 {"jp": "木々の囁き", "en": "Whispers of the Trees", "type": "name", "about": ""}
@@ -12466,6 +12648,7 @@
 {"jp": "本日獲得可能なポイント", "en": "Points Available Today", "type": "name", "about": ""}
 {"jp": "本気の実", "en": "Earnest Fruit", "type": "name", "about": ""}
 {"jp": "本気を出すまでもない", "en": "No Need to Get Serious", "type": "name", "about": ""}
+{"jp": "本物と偽物のかかし", "en": "Real and Fake Scarecrows", "type": "event encounter", "about": "Guild observation hunt quest."}
 {"jp": "朽ちた", "en": "Decayed", "type": "name", "about": ""}
 {"jp": "朽ちた橋の修復", "en": "Repair the rotted bridge", "type": "name", "about": ""}
 {"jp": "材料を採集してルルカに渡す", "en": "Gather materials and give them to Luruka", "type": "name", "about": ""}
@@ -12522,6 +12705,7 @@
 {"jp": "条件未達成", "en": "Requirements Not Met", "type": "name", "about": ""}
 {"jp": "来たからには", "en": "Since We're Here", "type": "name", "about": ""}
 {"jp": "来た理由を説明する", "en": "Explain Why You Came", "type": "name", "about": ""}
+{"jp": "杯のなかの秘密", "en": "Secret in the Cups", "type": "event encounter", "about": "Pariri's cups-and-ball game."}
 {"jp": "松柏", "en": "Pine and Cypress", "type": "name", "about": ""}
 {"jp": "板台車", "en": "Plank Cart", "type": "name", "about": ""}
 {"jp": "析光の痕跡", "en": "Refracted Trace", "type": "name", "about": ""}
@@ -12659,6 +12843,7 @@
 {"jp": "楚期", "en": "Chu Qi", "type": "name", "about": ""}
 {"jp": "業火", "en": "~Hellfire", "type": "status_effect", "about": "Chiyo's stacking resource (max 8) consumed to make the 鬼の手 attack."}
 {"jp": "業火 / 鬼手", "en": "~Hellfire / ~Demon Hand", "type": "skill", "about": "Chiyo's stacks and follow-up hand."}
+{"jp": "業鬼", "en": "Karma Oni", "type": "term", "about": "What Magatsumaru chants it will become: 'Run the battlefield, bear the ravages of war, become a Karma Oni!'"}
 {"jp": "極上のあまキャベツ", "en": "Superior Sweet Cabbage", "type": "name", "about": ""}
 {"jp": "極上のあまキャベツの種", "en": "Superior Sweet Cabbage Seed", "type": "name", "about": ""}
 {"jp": "極上のうっとりカボチャパン", "en": "Superb Dreamy Pumpkin Bread", "type": "name", "about": ""}
@@ -12734,6 +12919,7 @@
 {"jp": "極地の吐息", "en": "Polar Breath", "type": "name", "about": ""}
 {"jp": "極寒の王威", "en": "Frigid Royal Might", "type": "name", "about": ""}
 {"jp": "極寒制圧", "en": "Absolute Freeze Suppression", "type": "name", "about": ""}
+{"jp": "極焔乱舞！星墜閃！", "en": "Ultimate Blaze Frenzy! Starfall Flash!", "type": "technique", "about": "Move name Rubina makes Chiyo shout to clear her mind."}
 {"jp": "極鋭", "en": "Utmost Edge", "type": "name", "about": ""}
 {"jp": "極限の勝利", "en": "Ultimate Victory", "type": "name", "about": ""}
 {"jp": "極限を見届けるとき", "en": "Time to Witness the Limit", "type": "name", "about": ""}
@@ -12759,6 +12945,7 @@
 {"jp": "機構の台座を回す", "en": "Turn the Mechanism Pedestal", "type": "name", "about": ""}
 {"jp": "機縁", "en": "Fateful Chance", "type": "game_mechanic", "about": "Bond-level perk named after a supporter (also 奇縁)."}
 {"jp": "機縁 / 奇縁", "en": "Fateful Chance", "type": "game_mechanic", "about": "Perks in the training events."}
+{"jp": "機縁の道", "en": "Path of Fateful Chance", "type": "encounter category", "about": "Festival of the Hunt category."}
 {"jp": "機縁を獲得", "en": "Fateful Chance Obtained", "type": "name", "about": ""}
 {"jp": "機縁未獲得", "en": "Fateful Chance Not Obtained", "type": "name", "about": ""}
 {"jp": "機能", "en": "Features", "type": "name", "about": ""}
@@ -12787,6 +12974,7 @@
 {"jp": "欲しいものリスト", "en": "Wish List", "type": "name", "about": ""}
 {"jp": "歌うアウラ", "en": "Singing Aura", "type": "name", "about": ""}
 {"jp": "歌声が聞こえる", "en": "A singing voice can be heard", "type": "name", "about": ""}
+{"jp": "歓待の贈りもの", "en": "Gift of Welcome", "type": "skin", "about": "Downybrinny outfit that brings joy as clear as ice and snow."}
 {"jp": "止まぬ漣", "en": "Unceasing Ripples", "type": "name", "about": ""}
 {"jp": "止まぬ狂風", "en": "Unceasing Gale", "type": "name", "about": ""}
 {"jp": "正義はあなたとともに", "en": "Justice Be with You", "type": "name", "about": ""}
@@ -12858,6 +13046,7 @@
 {"jp": "毒球の舌", "en": "Poison Orb Tongue", "type": "name", "about": ""}
 {"jp": "毒霧の噴霧", "en": "Poison Mist Spray", "type": "name", "about": ""}
 {"jp": "毒霧の舌", "en": "Toxic Mist Tongue", "type": "name", "about": ""}
+{"jp": "比翼のシェアプレート", "en": "Lovebirds' Share Plate", "type": "dish", "about": "Sweet Pair Set option: paired foods with elaborate plating."}
 {"jp": "比較", "en": "Compare", "type": "name", "about": ""}
 {"jp": "比較表示", "en": "Compare", "type": "name", "about": ""}
 {"jp": "毛が逆立つモーニャ", "en": "Bristling Monya", "type": "name", "about": ""}
@@ -12873,6 +13062,7 @@
 {"jp": "気刃爆発", "en": "Qi Blade Burst", "type": "name", "about": ""}
 {"jp": "気刃繚乱", "en": "Blade of Qi Flurry", "type": "name", "about": ""}
 {"jp": "気刃追尾", "en": "Homing Qi Blade", "type": "name", "about": ""}
+{"jp": "気分", "en": "Mood", "type": "stat", "about": "Chiyo's mood stat; raised by pleasant encounters."}
 {"jp": "気分アップ", "en": "Mood Boost", "type": "name", "about": ""}
 {"jp": "気旋", "en": "Air Cyclone", "type": "name", "about": ""}
 {"jp": "気楽・優良", "en": "Carefree · Fine", "type": "name", "about": ""}
@@ -13201,6 +13391,7 @@
 {"jp": "浪人の秘技", "en": "Ronin's Secret Art", "type": "name", "about": ""}
 {"jp": "浮かんだ水晶", "en": "Floating Crystal", "type": "name", "about": ""}
 {"jp": "浮世の夢のなかのひと", "en": "One Within the Dream of the Fleeting World", "type": "name", "about": ""}
+{"jp": "浮世万象", "en": "All the World's Myriad Things", "type": "achievement", "about": "Unlock every ending in Festival of the Hunt."}
 {"jp": "浮游炮-3連強化開花ミサイル", "en": "Floating Cannon: Triple Enhanced Bloom Missile", "type": "name", "about": ""}
 {"jp": "浮游炮-スーパーエネルギーボール", "en": "Floating Cannon: Super Energy Ball", "type": "name", "about": ""}
 {"jp": "浮遊", "en": "Levitation", "type": "name", "about": ""}
@@ -13224,6 +13415,7 @@
 {"jp": "海老のすっきりサラダ", "en": "Refreshing Shrimp Salad", "type": "name", "about": ""}
 {"jp": "海老の金麦ケーキ", "en": "Shrimp Golden Wheat Cake", "type": "name", "about": ""}
 {"jp": "海草を拾うつもりだったのに", "en": "I Meant to Gather Seaweed", "type": "name", "about": ""}
+{"jp": "海蟹王", "en": "Sea Crab King", "type": "joke", "about": "Silly ambition written in the adventurers' handbook."}
 {"jp": "海風と雲が留まる場所", "en": "Where Sea Breeze and Clouds Linger", "type": "name", "about": ""}
 {"jp": "消えた縁の足跡", "en": "Vanished Footprints of Fate", "type": "name", "about": ""}
 {"jp": "消えない余韻", "en": "Lingering Echo", "type": "name", "about": ""}
@@ -13239,10 +13431,13 @@
 {"jp": "深淵", "en": "~Abyss", "type": "game_mechanic", "about": "Endgame content."}
 {"jp": "深淵のトーテム", "en": "Abyss Totem", "type": "name", "about": ""}
 {"jp": "深淵をすでに凝視した", "en": "Already Gazed into the Abyss", "type": "name", "about": ""}
+{"jp": "深淵九層・火山地獄", "en": "Ninth Abyss: Volcanic Inferno", "type": "legend", "about": "Hell named in the storyteller's tale."}
 {"jp": "深窟の幽蘭", "en": "Orchid of the Deep Cave", "type": "name", "about": ""}
 {"jp": "深緑の斬撃", "en": "Verdant Slash", "type": "name", "about": ""}
 {"jp": "淵流の洗礼", "en": "Baptism of the Abyss", "type": "name", "about": ""}
 {"jp": "混乱", "en": "Chaos", "type": "name", "about": ""}
+{"jp": "混沌の悪獣", "en": "Evil Beasts of Chaos", "type": "title", "about": "Variant of Rubina's name for the frenzied Kibo."}
+{"jp": "混沌狂怒の獣", "en": "Beasts of Chaotic Fury", "type": "title", "about": "Rubina's name for the frenzied Kibo disrupting the tournament (also 混沌の悪獣)."}
 {"jp": "混血", "en": "Mixed Blood", "type": "name", "about": ""}
 {"jp": "添付アイテムを受け取る", "en": "Claim Attachments", "type": "name", "about": ""}
 {"jp": "清らかなる波のさざめき", "en": "The Murmur of Pure Waves", "type": "name", "about": ""}
@@ -13311,6 +13506,7 @@
 {"jp": "源千代鬼火刃光3", "en": "Minamoto Chiyo Ghost Fire Blade Light 3", "type": "name", "about": ""}
 {"jp": "源千代鬼火刃光4", "en": "Minamoto Chiyo Ghost Fire Blade Light 4", "type": "name", "about": ""}
 {"jp": "源家", "en": "Minamoto House", "type": "faction", "about": "Noble Oni family of Yuki Island."}
+{"jp": "源家当主", "en": "Head of House Minamoto", "type": "character label", "about": "Chiyo's father; in her memory he hands her Oborokage and charges her with the blade-hunting mission."}
 {"jp": "源流の地", "en": "Headwater Land", "type": "place", "about": "Where Rudalis was sealed."}
 {"jp": "源流の地へ向かう", "en": "Head to the Land of the Source", "type": "name", "about": ""}
 {"jp": "源流の地を離れる", "en": "Leave the Land of the Source", "type": "name", "about": ""}
@@ -13377,6 +13573,7 @@
 {"jp": "演出もファイトの芸術", "en": "Showmanship Is Fight Art", "type": "name", "about": ""}
 {"jp": "演出強化", "en": "Enhanced Staging", "type": "name", "about": ""}
 {"jp": "演奏家", "en": "Performer", "type": "name", "about": ""}
+{"jp": "演武", "en": "Martial Exhibition", "type": "event encounter", "about": "Fergut's show spreading the Conqueror King's deeds."}
 {"jp": "漫遊記", "en": "Travelogue", "type": "game_mechanic", "about": "Season pass."}
 {"jp": "漫遊記の期限切れ間近のお知らせ", "en": "Notice: Wanderer's Log Expiring Soon", "type": "name", "about": ""}
 {"jp": "漫遊記アニマ受取", "en": "Claim Travelogue Anima", "type": "name", "about": ""}
@@ -13437,6 +13634,7 @@
 {"jp": "激励Ⅰ", "en": "Encourage I", "type": "name", "about": ""}
 {"jp": "激励Ⅱ", "en": "Encourage II", "type": "name", "about": ""}
 {"jp": "激励Ⅲ", "en": "Encourage III", "type": "name", "about": ""}
+{"jp": "激奏の章", "en": "Chapter of Fervent Song", "type": "event stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "激戦態勢", "en": "Fierce Battle Stance", "type": "name", "about": ""}
 {"jp": "激流", "en": "Torrent", "type": "name", "about": ""}
 {"jp": "激流の怒り", "en": "Wrath of the Torrent", "type": "name", "about": ""}
@@ -13535,6 +13733,7 @@
 {"jp": "灶娘を探す", "en": "Find Zao Niang", "type": "name", "about": ""}
 {"jp": "灼ける長い道", "en": "Scorching Long Road", "type": "name", "about": ""}
 {"jp": "灼炎", "en": "Blazing Flame", "type": "name", "about": ""}
+{"jp": "灼炎の憤怒", "en": "Wrath of Blazing Flame", "type": "skill", "about": "Rubina's attack, 'revived from ancient times'."}
 {"jp": "灼焔の突進", "en": "Blazing Rush", "type": "name", "about": ""}
 {"jp": "灼熱", "en": "Scorching", "type": "name", "about": ""}
 {"jp": "灼熱の溶岩", "en": "Blazing Lava", "type": "name", "about": ""}
@@ -13546,6 +13745,7 @@
 {"jp": "灼熱の隕星", "en": "Scorching Meteor", "type": "name", "about": ""}
 {"jp": "灼熱の領域", "en": "Scorching Realm", "type": "name", "about": ""}
 {"jp": "灼熱火の玉", "en": "Scorching Fireballs", "type": "name", "about": ""}
+{"jp": "灼華のタマゴ", "en": "Scorchbloom Egg", "type": "Kibo egg", "about": "Fire egg that may hatch a Qinghua Kitsune Kit."}
 {"jp": "災位", "en": "~Catastrophe", "type": "lore_concept", "about": "Threat rank of Sunya power, ruby カタストロフィ."}
 {"jp": "災厄の包囲", "en": "Besieged by Calamity", "type": "name", "about": ""}
 {"jp": "災厄の残影", "en": "Lingering Shadow of Calamity", "type": "game_mechanic", "about": "Weekly boss content."}
@@ -13560,6 +13760,7 @@
 {"jp": "災厄の終焉", "en": "The End of Calamity", "type": "name", "about": ""}
 {"jp": "災厄の討滅", "en": "Annihilating the Calamity", "type": "name", "about": ""}
 {"jp": "災厄降臨", "en": "Calamity Descends", "type": "name", "about": ""}
+{"jp": "災獣", "en": "Calamity Beast", "type": "term", "about": "The Village Chief's word for the beast sealed by Karmana's power a hundred moons ago."}
 {"jp": "災隕", "en": "Calamity Fall", "type": "lore_concept", "about": "Epithet of Rudalis."}
 {"jp": "炎の足跡", "en": "Flame Footprints", "type": "name", "about": ""}
 {"jp": "炎の踏破", "en": "Flame Trek", "type": "name", "about": ""}
@@ -13575,12 +13776,14 @@
 {"jp": "炙り肉はこっちで準備するよ", "en": "I'll Prepare the Roast Meat", "type": "name", "about": ""}
 {"jp": "炙り肉丼の引換券", "en": "Roast Meat Bowl Voucher", "type": "name", "about": ""}
 {"jp": "炭火炙り肉", "en": "Charcoal-Grilled Meat", "type": "name", "about": ""}
+{"jp": "点将台", "en": "Command Platform", "type": "place", "about": "Drill ground at Juxia Pass where the Starborn trains recruits in the Lost Realm."}
 {"jp": "点火", "en": "Ignition", "type": "name", "about": ""}
 {"jp": "点火の匠", "en": "Ignition Artisan", "type": "name", "about": ""}
 {"jp": "点火用のキボを派遣する", "en": "Dispatch Kibo for Ignition", "type": "name", "about": ""}
 {"jp": "烈尾撃", "en": "Fierce Tail Strike", "type": "name", "about": ""}
 {"jp": "烈日", "en": "Blazing Sun", "type": "name", "about": ""}
 {"jp": "烈日レーザー", "en": "Blazing Sun Laser", "type": "name", "about": ""}
+{"jp": "烈火と溶岩の悪魔", "en": "Demon of Blaze and Lava", "type": "event encounter", "about": "Festival of the Hunt encounter."}
 {"jp": "烈火の噴出", "en": "Blazing Eruption", "type": "name", "about": ""}
 {"jp": "烈火の旋風", "en": "Blaze Whirlwind", "type": "name", "about": ""}
 {"jp": "烈火の猛進撃", "en": "Raging Fire Rush", "type": "name", "about": ""}
@@ -13608,6 +13811,7 @@
 {"jp": "焔光の原石を5つ採集する", "en": "Gather 5 Flameglow Raw Stones", "type": "name", "about": ""}
 {"jp": "焔光石", "en": "Blazelight Stone", "type": "item", "about": "Warm ore mistaken for Starshine Ore."}
 {"jp": "焔境の霊", "en": "Flame Realm Spirit", "type": "name", "about": ""}
+{"jp": "焔心を秘めし刀", "en": "Blade Harboring a Flame Heart", "type": "title/cosmetic", "about": "Chiyo-related unlock name."}
 {"jp": "焔晶爆撃", "en": "Flame Crystal Bombardment", "type": "name", "about": ""}
 {"jp": "焔火", "en": "Flame Fire", "type": "status_effect", "about": "Han Youyou debuff."}
 {"jp": "焔羽の鋭矢", "en": "Flamefeather Arrow", "type": "name", "about": ""}
@@ -13637,6 +13841,8 @@
 {"jp": "無属性ダメージ増幅", "en": "Neutral DMG Amp", "type": "name", "about": ""}
 {"jp": "無属性ダメージ軽減", "en": "Neutral DMG Reduction", "type": "name", "about": ""}
 {"jp": "無属性耐性アップ", "en": "Neutral Resistance Up", "type": "name", "about": ""}
+{"jp": "無我", "en": "No-Self", "type": "concept", "about": "State of an unmoved mind that Chiyo believes Nameless has reached in the rain."}
+{"jp": "無我の境地", "en": "State of No-Self", "type": "event encounter", "about": "Nameless stands motionless in a downpour."}
 {"jp": "無敵", "en": "Invincible", "type": "name", "about": ""}
 {"jp": "無料", "en": "Free", "type": "name", "about": ""}
 {"jp": "無料で入手", "en": "Get for Free", "type": "name", "about": ""}
@@ -13655,6 +13861,7 @@
 {"jp": "無邪気な言葉", "en": "Innocent Words", "type": "name", "about": ""}
 {"jp": "無鉄砲", "en": "Reckless", "type": "name", "about": ""}
 {"jp": "無限弾丸・万花星霰", "en": "Infinite Bullets: Myriad Blossom Starhail", "type": "skill", "about": "Rubina's technique."}
+{"jp": "無限弾丸・星霰散華", "en": "Infinite Bullets: Starhail Scatterbloom", "type": "technique", "about": "Rubina's showy move, demonstrated to Chiyo for speed training."}
 {"jp": "無限氷結", "en": "Endless Freeze", "type": "name", "about": ""}
 {"jp": "無駄遣い厳禁", "en": "No Wasting", "type": "name", "about": ""}
 {"jp": "焦る住民", "en": "Anxious Resident", "type": "name", "about": ""}
@@ -13675,6 +13882,7 @@
 {"jp": "照れた一瞬", "en": "A Flustered Moment", "type": "name", "about": ""}
 {"jp": "照れる", "en": "Shy", "type": "name", "about": ""}
 {"jp": "照準アシスト強度", "en": "Aim Assist Strength", "type": "name", "about": ""}
+{"jp": "熔火・雄心烈焔", "en": "Molten Fire: Valiant Blaze", "type": "skill", "about": "Rubina's named covering-fire technique."}
 {"jp": "熟したブルーヴィン", "en": "Ripe Bluevine", "type": "name", "about": ""}
 {"jp": "熟した源脈の実", "en": "Ripe Wellspring Fruit", "type": "name", "about": ""}
 {"jp": "熟練した見習い", "en": "Seasoned Apprentice", "type": "name", "about": ""}
@@ -13698,6 +13906,7 @@
 {"jp": "熱血ファイター", "en": "Hot-Blooded Fighter", "type": "name", "about": ""}
 {"jp": "熱量蓄積", "en": "Heat Buildup", "type": "name", "about": ""}
 {"jp": "熱風", "en": "Hot Wind", "type": "name", "about": ""}
+{"jp": "熾炎のタマゴ", "en": "Emberblaze Egg", "type": "Kibo egg", "about": "Fire egg that may hatch a Dorafi."}
 {"jp": "熾炎ストーム", "en": "Blaze Storm", "type": "name", "about": ""}
 {"jp": "熾烈のトーテム", "en": "Blazing Totem", "type": "name", "about": ""}
 {"jp": "熾脈", "en": "Blazing Vein", "type": "name", "about": ""}
@@ -13773,6 +13982,7 @@
 {"jp": "牧畜ポイント", "en": "Ranching Points", "type": "name", "about": ""}
 {"jp": "牧野の軽息I", "en": "Pasture Respite I", "type": "name", "about": ""}
 {"jp": "牧野の軽息Ⅱ", "en": "Pasture Respite II", "type": "name", "about": ""}
+{"jp": "物々交換", "en": "Barter", "type": "encounter", "about": "Three-part chain in which Chiyo trades a pen, a bookmark and a crystal ball with Tina, Jennifer and Pariri."}
 {"jp": "物売り", "en": "Peddler", "type": "name", "about": ""}
 {"jp": "物理ダメージ", "en": "Physical DMG", "type": "name", "about": ""}
 {"jp": "物理ダメージ軽減上昇", "en": "Physical damage reduction increases.", "type": "name", "about": ""}
@@ -13823,6 +14033,7 @@
 {"jp": "特異体", "en": "Anomaly", "type": "lore_concept", "about": "Special boss-like Kibo in the field."}
 {"jp": "特異体キボ", "en": "Anomaly Kibo", "type": "enemy", "about": "Special field Kibo enemies, counted with bosses."}
 {"jp": "特異個体", "en": "Unique Specimens", "type": "name", "about": ""}
+{"jp": "特級懸賞・伝説級巨獣", "en": "Special-Grade Bounty: Legendary Behemoth", "type": "title", "about": "Imaginary rare prey Rubina fears Chiyo might bag."}
 {"jp": "特製スパイス", "en": "Special Spice", "type": "name", "about": ""}
 {"jp": "特製タタの激辛焼き魚", "en": "Special Tata Extra-Spicy Grilled Fish", "type": "item", "about": "Signature dish."}
 {"jp": "特製ハーブティー", "en": "Special Herbal Tea", "type": "name", "about": ""}
@@ -13870,8 +14081,10 @@
 {"jp": "狩場を建設", "en": "Build Hunting Ground", "type": "name", "about": ""}
 {"jp": "狩影の丘", "en": "Huntshadow Hill", "type": "name", "about": ""}
 {"jp": "狩猟", "en": "Hunting", "type": "name", "about": ""}
+{"jp": "狩猟の幕間", "en": "Hunting Interlude", "type": "event encounter", "about": "Chiyo helps the injured Mira."}
 {"jp": "狩猟の直感", "en": "Hunting Intuition", "type": "name", "about": ""}
 {"jp": "狩猟の祭典", "en": "Hunting Festival", "type": "name", "about": ""}
+{"jp": "狩猟の道", "en": "Path of the Hunt", "type": "encounter category", "about": "Festival of the Hunt category."}
 {"jp": "狩猟ガイド", "en": "Hunting Guide", "type": "name", "about": ""}
 {"jp": "狩猟パイオニア", "en": "Hunting Pioneer", "type": "name", "about": ""}
 {"jp": "狩猟パス", "en": "Hunting Pass", "type": "item", "about": "Permit with rescue service needed to hunt in Lost Forest."}
@@ -13888,6 +14101,9 @@
 {"jp": "独特な外見", "en": "Unique Appearance", "type": "name", "about": ""}
 {"jp": "独特な恩恵のキボのタマゴ", "en": "Unique Blessing Kibo Egg", "type": "name", "about": ""}
 {"jp": "独特な豊穣のキボのタマゴ", "en": "Unique Bountiful Kibo Egg", "type": "name", "about": ""}
+{"jp": "独眼の巨獣", "en": "The One-Eyed Behemoth", "type": "quest", "about": "Festival of the Hunt hunt quest posted by the Adventurers' Guild; Foe-Taming and Counter checks."}
+{"jp": "独自の記憶法", "en": "A Unique Memory Method", "type": "event encounter", "about": "Rubina gives hunt targets grandiose names to remember them."}
+{"jp": "狭間の空隙", "en": "Void Between Worlds", "type": "place", "about": "Gap the Grudge Oni drags Chiyo and the Starborn into."}
 {"jp": "狱鬼面の爪", "en": "Hellfiend Mask's Claw", "type": "name", "about": ""}
 {"jp": "狼たち", "en": "Wolves", "type": "name", "about": ""}
 {"jp": "狼たちの声", "en": "Wolves' Voices", "type": "name", "about": ""}
@@ -13924,6 +14140,7 @@
 {"jp": "猪王の猛進撃", "en": "Boar King's Rampage", "type": "name", "about": ""}
 {"jp": "猪突猛進", "en": "Headlong Rush", "type": "name", "about": ""}
 {"jp": "猫のような鋭さ", "en": "Cat-Like Sharpness", "type": "name", "about": ""}
+{"jp": "猫の情熱", "en": "Feline Passion", "type": "event encounter", "about": "Old rancher Owen tries to dry hay."}
 {"jp": "猫人", "en": "~Catfolk", "type": "people_or_race", "about": "Race of uncertain existence (a joke)."}
 {"jp": "猿頭の黄水晶", "en": "Monkey-Head Citrine", "type": "name", "about": ""}
 {"jp": "獄火一閃", "en": "Hellfire Flash", "type": "name", "about": ""}
@@ -13979,6 +14196,8 @@
 {"jp": "王の剣技", "en": "Kingly Swordsmanship", "type": "name", "about": ""}
 {"jp": "王の擂台", "en": "~King's Arena", "type": "event", "about": "Arena contest Chiyo joins."}
 {"jp": "王の武芸", "en": "The King's Martial Arts", "type": "name", "about": ""}
+{"jp": "王の武芸の探究", "en": "Exploring the King's Martial Arts", "type": "event", "about": "Slogan of Fergut's sparring gatherings."}
+{"jp": "王の闘技場", "en": "King's Colosseum", "type": "event location", "about": "Venue where Chiyo competes against other contestants and learns from them (proposed; compare 王の擂台, King's Arena)."}
 {"jp": "王家の決意", "en": "Royal Resolve", "type": "name", "about": ""}
 {"jp": "王朝の若者", "en": "Youth of the Dynasty", "type": "name", "about": ""}
 {"jp": "珍しい鉱石", "en": "Rare Ore", "type": "name", "about": ""}
@@ -14042,6 +14261,7 @@
 {"jp": "環境", "en": "Environment", "type": "name", "about": ""}
 {"jp": "甘いテスト", "en": "The Sweet Test", "type": "name", "about": ""}
 {"jp": "甘いリッチモモ", "en": "Sweet Rich Momo", "type": "name", "about": ""}
+{"jp": "甘い借金", "en": "Sweet Debt", "type": "event encounter", "about": "Chiyo breaks a shelf at Shine's candy shop."}
 {"jp": "甘い反応", "en": "Sweet Reaction", "type": "name", "about": ""}
 {"jp": "甘い愛", "en": "Sweet Love", "type": "name", "about": ""}
 {"jp": "甘くていい香りの桃花餅～", "en": "Sweet, fragrant Peach Blossom Cakes~", "type": "name", "about": ""}
@@ -14196,6 +14416,7 @@
 {"jp": "異端の爪", "en": "Heretic Claw", "type": "name", "about": ""}
 {"jp": "異脈の星巣", "en": "Anomalous Star Nest", "type": "game_mechanic", "about": "Boss mode with hyper-mutant Kibo (超変異キボ) dropping hyper-mutation factors."}
 {"jp": "異臭の守護者", "en": "The Guardian of Stench", "type": "name", "about": ""}
+{"jp": "異郷の客", "en": "A Guest from Afar", "type": "encounter", "about": "Chain about the robbed Chen peddler Huaigu, who later writes to Chiyo."}
 {"jp": "疎遠な", "en": "Estranged", "type": "name", "about": ""}
 {"jp": "疑心", "en": "Suspicion", "type": "name", "about": ""}
 {"jp": "疾る若葉", "en": "Racing Leaves", "type": "name", "about": ""}
@@ -14257,6 +14478,7 @@
 {"jp": "百磨千錬", "en": "Endless Refinement", "type": "name", "about": ""}
 {"jp": "百般の武芸", "en": "Master of Arms", "type": "name", "about": ""}
 {"jp": "百錬", "en": "Hundredfold Forging", "type": "name", "about": ""}
+{"jp": "百鬼夜行", "en": "Night Parade of a Hundred Demons", "type": "term", "about": "Picture-scroll image the Yokai Market evokes."}
 {"jp": "皆さまへお知らせ：", "en": "Notice to everyone:", "type": "name", "about": ""}
 {"jp": "皇家の槍術", "en": "Imperial Spearmanship", "type": "name", "about": ""}
 {"jp": "皮革の宝の地図", "en": "Leather Treasure Map", "type": "name", "about": ""}
@@ -14268,6 +14490,7 @@
 {"jp": "監視塔の伝言板", "en": "Watchtower Message Board", "type": "name", "about": ""}
 {"jp": "盤石の礎", "en": "Solid Foundation", "type": "name", "about": ""}
 {"jp": "目", "en": "Eyes", "type": "name", "about": ""}
+{"jp": "目から鱗", "en": "Scales from the Eyes", "type": "event encounter", "about": "Shal teaches Chiyo counters: adapt in danger."}
 {"jp": "目にも違いがある", "en": "Eyes of Different Colors", "type": "name", "about": ""}
 {"jp": "目の形", "en": "Eye Shape", "type": "name", "about": ""}
 {"jp": "目まい", "en": "Dizzy", "type": "status_effect", "about": "Stun-type debuff."}
@@ -14327,6 +14550,7 @@
 {"jp": "眩い光Ⅱ", "en": "Dazzling Light II", "type": "name", "about": ""}
 {"jp": "眩い光Ⅲ", "en": "Dazzling Light III", "type": "name", "about": ""}
 {"jp": "眩しすぎる", "en": "Too Dazzling", "type": "name", "about": ""}
+{"jp": "眼差し", "en": "Gaze", "type": "tuning", "about": "Chiyo tuning: her keen gaze briefly lets slip feelings she can't put into words."}
 {"jp": "眼鏡をかけることもある", "en": "Sometimes Wears Glasses", "type": "name", "about": ""}
 {"jp": "着地点の中心", "en": "Landing Point Center", "type": "name", "about": ""}
 {"jp": "着替え", "en": "Change Outfit", "type": "name", "about": ""}
@@ -14345,6 +14569,7 @@
 {"jp": "瞳", "en": "Eyes", "type": "name", "about": ""}
 {"jp": "瞳のさきへ", "en": "Beyond the Eyes", "type": "name", "about": ""}
 {"jp": "矛盾を解決するには", "en": "Resolving the Contradiction", "type": "name", "about": ""}
+{"jp": "矢塔", "en": "Arrow Tower", "type": "structure", "about": "Defensive towers the villagers built to guard the Sacred Tree Wedges."}
 {"jp": "矢塔を建設する", "en": "Build Arrow Towers", "type": "name", "about": ""}
 {"jp": "知力係数", "en": "Intellect Coefficient", "type": "name", "about": ""}
 {"jp": "知恵のアウラ", "en": "~Aura of Wisdom", "type": "skill", "about": "Luruka's summon."}
@@ -14394,6 +14619,7 @@
 {"jp": "砂塵ハリケーン", "en": "Dust Hurricane", "type": "name", "about": ""}
 {"jp": "砂嵐", "en": "Sandstorm", "type": "name", "about": ""}
 {"jp": "砂糖", "en": "Sugar", "type": "name", "about": ""}
+{"jp": "研ぎ澄まされし魔剣使い", "en": "Honed Magic Swordswoman", "type": "title", "about": "Rubina's grander epithet for Chiyo."}
 {"jp": "研磨", "en": "Polishing", "type": "name", "about": ""}
 {"jp": "研磨パイオニア", "en": "Grinding Pioneer", "type": "name", "about": ""}
 {"jp": "研磨前の藍晶の原石", "en": "Unpolished Kyanite", "type": "name", "about": ""}
@@ -14451,6 +14677,7 @@
 {"jp": "破穹の翼", "en": "Heaven-Breaking Wings", "type": "name", "about": ""}
 {"jp": "破空の矢", "en": "Skybreaker Arrow", "type": "name", "about": ""}
 {"jp": "破空の風刃", "en": "Skybreaker Wind Blade", "type": "name", "about": ""}
+{"jp": "破空斬", "en": "Sky-Rending Slash", "type": "skill", "about": "Chiyo's shouted sword technique in the team attack on Ezio."}
 {"jp": "破竹の勢い", "en": "Unstoppable", "type": "name", "about": ""}
 {"jp": "破竹の勢いⅠ", "en": "Unstoppable Momentum I", "type": "name", "about": ""}
 {"jp": "破竹の勢いⅡ", "en": "Unstoppable Momentum II", "type": "name", "about": ""}
@@ -14515,6 +14742,7 @@
 {"jp": "神技・ライカウモ", "en": "Divine Skill: Raikaumo", "type": "name", "about": ""}
 {"jp": "神秘のステラカード", "en": "Mystery Stella Card", "type": "name", "about": ""}
 {"jp": "神秘のモフモフ", "en": "The Mysterious Fluffball", "type": "name", "about": ""}
+{"jp": "神秘の絵具・返技", "en": "Mysterious Pigment: Counter", "type": "event item", "about": "Marché item giving Counter +25. The paint is said to bring blessings when used to draw patterns on the hands."}
 {"jp": "神秘の色彩・制敵", "en": "Mystic Pigment: Foe-Taming", "type": "name", "about": ""}
 {"jp": "神秘の色彩・居合", "en": "Mystic Pigment: Iai", "type": "name", "about": ""}
 {"jp": "神秘の色彩・心眼", "en": "Mystic Pigment: Inner Sight", "type": "name", "about": ""}
@@ -14550,6 +14778,7 @@
 {"jp": "秘刃の破勢", "en": "Hidden Blade's Onslaught", "type": "name", "about": ""}
 {"jp": "秘宝の道標", "en": "Treasure Marker", "type": "name", "about": ""}
 {"jp": "秘密のノート", "en": "The Secret Notebook", "type": "name", "about": ""}
+{"jp": "秘密の追跡", "en": "Secret Pursuit", "type": "event encounter", "about": "Shiroro watches a curtained shop."}
 {"jp": "秘密基地", "en": "Secret Base", "type": "name", "about": ""}
 {"jp": "秘文の円盤", "en": "Runic Disc", "type": "name", "about": ""}
 {"jp": "秘文の円盤の大量買取", "en": "Bulk Cipher Disc Purchase", "type": "name", "about": ""}
@@ -14709,6 +14938,7 @@
 {"jp": "競売師の戦術観察", "en": "Auctioneer's Tactical Eye", "type": "name", "about": ""}
 {"jp": "竹の呼吸", "en": "Bamboo Breath", "type": "name", "about": ""}
 {"jp": "竹筒の巻物", "en": "Bamboo Tube Scroll", "type": "name", "about": ""}
+{"jp": "竹馬", "en": "Stilts", "type": "item", "about": "Two wooden poles that Han Youyou says come from the Chen Dynasty; a Carabecco gets stranded on them as the 'Sturdy Great Beast'."}
 {"jp": "笑般若", "en": "Laughing Hannya", "type": "kibo", "about": "Oni mask Kibo; line Laughing Hannya→Wrathful Grudge Monk→Hell Oni Mask; variant Pale Gold Oni lives in a Minamoto retainer's armor."}
 {"jp": "笑般若のレベルを100にする", "en": "Raise Laughing Hannya to Lv. 100", "type": "name", "about": ""}
 {"jp": "笑般若のレベルを30にする", "en": "Raise Laughing Hannya to Lv. 30", "type": "name", "about": ""}
@@ -14735,8 +14965,14 @@
 {"jp": "第2章・第1幕", "en": "Chapter 2 · Act 1", "type": "name", "about": ""}
 {"jp": "第3段階", "en": "Stage 3", "type": "name", "about": ""}
 {"jp": "第4エリア謎解きダンジョン", "en": "Area 4 Puzzle Dungeon", "type": "name", "about": ""}
+{"jp": "第一歩：決意を固める", "en": "Step One: Steeling Resolve", "type": "skill", "about": "First of Chiyo's six 'Step' upgrades: more Hellfire and Crit Rate."}
+{"jp": "第三歩：孤独への適応", "en": "Step Three: Growing Used to Solitude", "type": "skill", "about": "Chiyo stat upgrade."}
 {"jp": "第二次凶潮", "en": "~Second Fiend Tide", "type": "event", "about": "Fiend Tide about 500 moons ago that Avalian and other races repelled."}
+{"jp": "第二歩：旅に出る", "en": "Step Two: Setting Out", "type": "skill", "about": "Chiyo upgrade boosting her charged attack and Oni Hand Hellfire gain."}
+{"jp": "第五歩：乱れる足音", "en": "Step Five: Unsteady Footsteps", "type": "skill", "about": "Chiyo stat upgrade with DEF Penetration."}
 {"jp": "第六感", "en": "Sixth Sense", "type": "name", "about": ""}
+{"jp": "第六歩：ともに歩む", "en": "Step Six: Walking Together", "type": "skill", "about": "Chiyo upgrade that refills 6 Hellfire after her Star Zenith Skill."}
+{"jp": "第四歩：騒がしい出会い", "en": "Step Four: A Noisy Encounter", "type": "skill", "about": "Chiyo upgrade: Dark DMG up per Hellfire spent."}
 {"jp": "策謀Ⅰ", "en": "Scheming I", "type": "name", "about": ""}
 {"jp": "策謀Ⅱ", "en": "Scheming II", "type": "name", "about": ""}
 {"jp": "策謀Ⅲ", "en": "Scheming III", "type": "name", "about": ""}
@@ -14754,6 +14990,7 @@
 {"jp": "簡易的な建築工具箱", "en": "Simple Building Toolbox", "type": "name", "about": ""}
 {"jp": "簡易的な補修工具箱", "en": "Simple Repair Toolbox", "type": "name", "about": ""}
 {"jp": "籠いっぱいの薬草", "en": "Basket Full of Herbs", "type": "name", "about": ""}
+{"jp": "粉麦粉", "en": "Coarse Wheat Flour", "type": "item", "about": "Coarse-ground flour on the Barni's cargo list."}
 {"jp": "粘り強さ・優良", "en": "Tenacious · Fine", "type": "name", "about": ""}
 {"jp": "粘り強さ・卓越", "en": "Tenacious · Superb", "type": "name", "about": ""}
 {"jp": "粘り強さ・普通", "en": "Tenacious · Common", "type": "name", "about": ""}
@@ -14879,6 +15116,7 @@
 {"jp": "終了済み", "en": "Ended", "type": "name", "about": ""}
 {"jp": "終刻の風", "en": "~Wind of the Final Hour", "type": "lore_concept", "about": "Wind star vein, guarded by Aeolian."}
 {"jp": "終刻の風塁", "en": "~Final Hour Wind Bastion", "type": "place", "about": "Wind source powering windmills, sealed by High Elves."}
+{"jp": "終極凶獣", "en": "Ultimate Fiend", "type": "term", "about": "Maple's name for the runaway 'ghost' of Kibo Chiyo stopped."}
 {"jp": "終盤", "en": "Endgame", "type": "name", "about": ""}
 {"jp": "終結", "en": "Finisher", "type": "name", "about": ""}
 {"jp": "絆", "en": "Bond", "type": "name", "about": ""}
@@ -14895,6 +15133,7 @@
 {"jp": "絆を育む・五", "en": "Nurturing Bonds V", "type": "name", "about": ""}
 {"jp": "絆を育む・四", "en": "Nurturing Bonds IV", "type": "name", "about": ""}
 {"jp": "絆アシスト", "en": "~Bond Assist", "type": "game_mechanic", "about": "Supporter assist during training."}
+{"jp": "絆サポート", "en": "Bond Support", "type": "event mechanic", "about": "Supporter assist during training; some perks raise its trigger rate and effect."}
 {"jp": "絆プレゼント", "en": "Bond Gift", "type": "name", "about": ""}
 {"jp": "絆レベル10で解放", "en": "Unlocks at Bond Level 10", "type": "name", "about": ""}
 {"jp": "絆レベル2で解放", "en": "Unlocks at Bond Level 2", "type": "name", "about": ""}
@@ -14958,7 +15197,9 @@
 {"jp": "綺麗に決める", "en": "Finish It Cleanly", "type": "name", "about": ""}
 {"jp": "綿のようにふくらむ", "en": "Swelling Like Cotton", "type": "name", "about": ""}
 {"jp": "綿毛のマフラー", "en": "Fluff Scarf", "type": "name", "about": ""}
+{"jp": "綿毛の危機", "en": "Fluff Crisis", "type": "event encounter", "about": "Angry Howapo shed fluff into Meimei House food."}
 {"jp": "綿毛旋風", "en": "Fluff Whirlwind", "type": "name", "about": ""}
+{"jp": "綿雪のタマゴ", "en": "Fluffsnow Egg", "type": "Kibo egg", "about": "Ice egg that may hatch a Snobow."}
 {"jp": "緊張した女性", "en": "Nervous Woman", "type": "name", "about": ""}
 {"jp": "緊張した男性", "en": "Nervous Man", "type": "name", "about": ""}
 {"jp": "緊急の懸賞", "en": "Urgent Bounty", "type": "name", "about": ""}
@@ -14966,6 +15207,7 @@
 {"jp": "緊急回復", "en": "Emergency Recovery", "type": "name", "about": ""}
 {"jp": "緊急討伐・マルチプレイ", "en": "Emergency Suppression: Multiplayer", "type": "name", "about": ""}
 {"jp": "緊急防御", "en": "Emergency Defense", "type": "name", "about": ""}
+{"jp": "緋夜の潜行", "en": "Scarlet Night Infiltration", "type": "title/cosmetic", "about": "Chiyo-related unlock name."}
 {"jp": "緋色の幽霊・煌", "en": "Scarlet Specter: Brilliant", "type": "name", "about": ""}
 {"jp": "緋色の幽霊・爍", "en": "Scarlet Phantom: Shuo", "type": "name", "about": ""}
 {"jp": "緋色の幽霊・耀", "en": "Scarlet Specter: Radiant", "type": "name", "about": ""}
@@ -15034,6 +15276,7 @@
 {"jp": "縁結びの精進", "en": "Bond-Tying Devotion", "type": "name", "about": ""}
 {"jp": "縁結びの試験", "en": "Bond-Tying Trial", "type": "name", "about": ""}
 {"jp": "縁結びエリア", "en": "Bond-Tying Area", "type": "name", "about": ""}
+{"jp": "縁結び値", "en": "Bond-Tying Value", "type": "gauge", "about": "Xiaoyu's combat gauge, filled by Counters and Just Parries."}
 {"jp": "縁結び成功", "en": "Bond-Tying Successful", "type": "name", "about": ""}
 {"jp": "縁結び試験", "en": "Bond-Tying Test", "type": "name", "about": ""}
 {"jp": "縁解き", "en": "Unbinding Ties", "type": "name", "about": ""}
@@ -15060,6 +15303,8 @@
 {"jp": "織物工房", "en": "Weaving Workshop", "type": "name", "about": ""}
 {"jp": "織物工房でクモノワタの布地を織る", "en": "Weave Cloud Kumonowata Cloth at the Weaving Workshop", "type": "name", "about": ""}
 {"jp": "罠を仕掛ける", "en": "Set Trap", "type": "name", "about": ""}
+{"jp": "罪業の封印者", "en": "Sealer of Sins", "type": "title", "about": "Rubina's battle name for Chiyo."}
+{"jp": "罪業祓う剣豪", "en": "Sword Saint Who Purges Sin", "type": "achievement", "about": "Reach the top 10% of the Trials leaderboard in Festival of the Hunt."}
 {"jp": "美しい秘密", "en": "A Beautiful Secret", "type": "name", "about": ""}
 {"jp": "美しき秘宝", "en": "Beautiful Hidden Treasure", "type": "quest", "about": "Abby's character quest."}
 {"jp": "美夢の騎士", "en": "Knight of Sweet Dreams", "type": "name", "about": ""}
@@ -15204,6 +15449,7 @@
 {"jp": "育成目標", "en": "Training Goal", "type": "name", "about": ""}
 {"jp": "育成素材", "en": "Growth Materials", "type": "name", "about": ""}
 {"jp": "胃腸に注意して", "en": "Watch Your Stomach", "type": "name", "about": ""}
+{"jp": "胆力", "en": "Nerve", "type": "trait", "about": "Trait with tiers Normal, Good and Superior."}
 {"jp": "背の高い雇用兵", "en": "Tall Mercenary", "type": "name", "about": ""}
 {"jp": "背景", "en": "Background", "type": "name", "about": ""}
 {"jp": "背景切替", "en": "Change Background", "type": "name", "about": ""}
@@ -15214,6 +15460,7 @@
 {"jp": "胞子拡散", "en": "Spore Spread", "type": "name", "about": ""}
 {"jp": "胞子系", "en": "Spore", "type": "name", "about": ""}
 {"jp": "胞子解毒剤", "en": "Spore Antidote", "type": "name", "about": ""}
+{"jp": "胸で巨石を砕く", "en": "Breaking a Boulder on the Chest", "type": "term", "about": "Jinghua Cape street act that Chiyo copies, splitting the slab with her sword instead of a hammer."}
 {"jp": "胸の高鳴り", "en": "Racing Heart", "type": "name", "about": ""}
 {"jp": "能力", "en": "Abilities", "type": "name", "about": ""}
 {"jp": "能力アップ", "en": "Stat Boost", "type": "name", "about": ""}
@@ -15223,12 +15470,14 @@
 {"jp": "脱力", "en": "Drained", "type": "name", "about": ""}
 {"jp": "腐敗の草原", "en": "Rotting Meadow", "type": "name", "about": ""}
 {"jp": "腐食", "en": "Corrosion", "type": "status_effect", "about": "Stacking damage of 0.4% Max HP per second, 20% of it true damage."}
+{"jp": "腕力修行", "en": "Strength Training", "type": "event encounter", "about": "Chiyo asks Shal about her strength."}
 {"jp": "腕飾り", "en": "Bracelet", "type": "name", "about": ""}
 {"jp": "腫れ上がった拳", "en": "Swollen Fist", "type": "name", "about": ""}
 {"jp": "腰に下げた角笛", "en": "The Horn at Her Hip", "type": "name", "about": ""}
 {"jp": "膨張", "en": "Expansion", "type": "name", "about": ""}
 {"jp": "臆病な赤蠍団のメンバー", "en": "Cowardly Red Scorpion Gang Member", "type": "name", "about": ""}
 {"jp": "臨時の野営地へ向かう", "en": "Head to the temporary campsite", "type": "name", "about": ""}
+{"jp": "臨時スタッフ", "en": "Temporary Staff", "type": "title", "about": "Chiyo's position in the Colorful Parade Troupe."}
 {"jp": "臨時受付係", "en": "Temporary Receptionist", "type": "name", "about": ""}
 {"jp": "自らの手で", "en": "With My Own Hands", "type": "name", "about": ""}
 {"jp": "自分", "en": "Self", "type": "name", "about": ""}
@@ -15362,8 +15611,10 @@
 {"jp": "色調補正", "en": "Color Correction", "type": "name", "about": ""}
 {"jp": "色鮮やかな", "en": "Colorful", "type": "name", "about": ""}
 {"jp": "芙蓉の葉刃", "en": "Hibiscus Leaf Blade", "type": "name", "about": ""}
+{"jp": "芝生キラー", "en": "Lawn Killer", "type": "event encounter", "about": "Rowdy Carabecco on ranch grass."}
 {"jp": "芝生品質", "en": "Grass Quality", "type": "name", "about": ""}
 {"jp": "花", "en": "Flower", "type": "name", "about": ""}
+{"jp": "花と葉の狭間", "en": "Between Flower and Leaf", "type": "encounter", "about": "Mind's Eye training: cut thorny vines without harming the wildflowers."}
 {"jp": "花のつぼみ", "en": "Flower Bud", "type": "name", "about": ""}
 {"jp": "花の冠・爍", "en": "Flower Crown: Shuo", "type": "name", "about": ""}
 {"jp": "花の冠・耀", "en": "Flower Crown: Radiant", "type": "name", "about": ""}
@@ -15478,10 +15729,13 @@
 {"jp": "苔むした土の超大量買取", "en": "Mossy Soil Mass Purchase", "type": "name", "about": ""}
 {"jp": "苗", "en": "Sapling", "type": "name", "about": ""}
 {"jp": "苗の段階", "en": "Sprout Stage", "type": "name", "about": ""}
+{"jp": "苛立ったキボたち", "en": "Irritated Kibo", "type": "speaker", "about": "Speaker label for agitated Kibo during the hunt."}
 {"jp": "苛立つイグニープ", "en": "Irritated Igneep", "type": "name", "about": ""}
 {"jp": "若き旅人", "en": "Young Traveler", "type": "name", "about": ""}
+{"jp": "若木莓", "en": "Sapling Berry", "type": "object", "about": "Destructible field object, a berry bush on a young tree."}
 {"jp": "若葉の息吹", "en": "Young Leaf Breath", "type": "name", "about": ""}
 {"jp": "若葉の芽吹き", "en": "Budding Young Leaves", "type": "name", "about": ""}
+{"jp": "若領主さま", "en": "the young lord", "type": "title", "about": "Chiyo's term for Komugi, who arranged Guild hunt requests for her."}
 {"jp": "若鳥のブリトー", "en": "Young Chicken Burrito", "type": "name", "about": ""}
 {"jp": "苦しい", "en": "Suffering", "type": "name", "about": ""}
 {"jp": "苦痛の贈りものⅠ", "en": "Gift of Pain I", "type": "name", "about": ""}
@@ -15518,6 +15772,7 @@
 {"jp": "荒れ果てた遺跡の部屋を調査する", "en": "Investigate the Ruined Chamber", "type": "name", "about": ""}
 {"jp": "荒れ狂う雷雨", "en": "Raging Thunderstorm", "type": "name", "about": ""}
 {"jp": "荒地の開墾", "en": "Breaking Ground", "type": "name", "about": ""}
+{"jp": "荒野のサバイバル", "en": "Wilderness Survival", "type": "event encounter", "about": "Terara teaches Chiyo survival skills."}
 {"jp": "荒野の狼", "en": "Wolf of the Wilds", "type": "name", "about": ""}
 {"jp": "荘園へ向かう", "en": "Head to the estate", "type": "name", "about": ""}
 {"jp": "荷物", "en": "Package", "type": "name", "about": ""}
@@ -15554,6 +15809,7 @@
 {"jp": "葉刃ストーム", "en": "Leaf Blade Storm", "type": "name", "about": ""}
 {"jp": "葉刃速射", "en": "Leaf Blade Quickfire", "type": "name", "about": ""}
 {"jp": "葡萄栽培の手引き", "en": "Grape Cultivation Guide", "type": "name", "about": ""}
+{"jp": "葡萄棚の騒動", "en": "Grape Trellis Trouble", "type": "event encounter", "about": "Chiyo slices a vineyard trellis while hunting."}
 {"jp": "蒜絨", "en": "Garlic Fluff", "type": "kibo", "about": "Smelly lazy Kibo; Chen proverb for apathy."}
 {"jp": "蒜絨のレベルを100にする", "en": "Raise Garlic Fluff to Lv. 100", "type": "name", "about": ""}
 {"jp": "蒜絨のレベルを30にする", "en": "Raise Garlic Fluff to Lv. 30", "type": "name", "about": ""}
@@ -15640,6 +15896,7 @@
 {"jp": "薬剤", "en": "Medicine", "type": "name", "about": ""}
 {"jp": "薬材", "en": "Medicinal Ingredient", "type": "name", "about": ""}
 {"jp": "薬材不足", "en": "Lacking Herbs", "type": "name", "about": ""}
+{"jp": "薬膳料理", "en": "Medicinal Cuisine", "type": "dish", "about": "Luruka's herb-and-food fusion dishes. Poorly received; her 'Special Medicinal Cuisine' later appears in Abby's rehab."}
 {"jp": "薬草", "en": "Herbs", "type": "name", "about": ""}
 {"jp": "藍晶", "en": "Kyanite", "type": "name", "about": ""}
 {"jp": "藍晶の大量買取", "en": "Bulk Kyanite Purchase", "type": "name", "about": ""}
@@ -15716,6 +15973,7 @@
 {"jp": "行商人", "en": "Peddler", "type": "name", "about": ""}
 {"jp": "行商人の行方を発見する", "en": "Find the peddler's whereabouts", "type": "name", "about": ""}
 {"jp": "行方不明のモフンガを探す", "en": "Look for the missing Mohunga", "type": "name", "about": ""}
+{"jp": "行狩の章", "en": "Chapter of the Hunt Afield", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "行雲の体", "en": "Drifting Cloud Body", "type": "name", "about": ""}
 {"jp": "行雲流水", "en": "Flowing Clouds, Running Water", "type": "name", "about": ""}
 {"jp": "街のショップ", "en": "Town Shop", "type": "name", "about": ""}
@@ -15723,6 +15981,7 @@
 {"jp": "街のショップ-芽吹の谷", "en": "Town Shop - Sprout Valley", "type": "name", "about": ""}
 {"jp": "街の大富豪", "en": "Town Tycoon", "type": "name", "about": ""}
 {"jp": "街灯", "en": "Street Lamp", "type": "name", "about": ""}
+{"jp": "街角の異音", "en": "Strange Noise on the Corner", "type": "event encounter", "about": "Eerie voices from an old crate at dusk."}
 {"jp": "街角の言いがかり", "en": "Street Corner Squabble", "type": "name", "about": ""}
 {"jp": "衛兵", "en": "Guard", "type": "name", "about": ""}
 {"jp": "衝動的", "en": "Impulsive", "type": "name", "about": ""}
@@ -15948,6 +16207,7 @@
 {"jp": "観測特典", "en": "Observation Bonus", "type": "name", "about": ""}
 {"jp": "観測特典進捗", "en": "Observation Bonus Progress", "type": "name", "about": ""}
 {"jp": "観測結果", "en": "Observation Results", "type": "name", "about": ""}
+{"jp": "観測開催予告", "en": "Upcoming Observation Notice", "type": "UI", "about": "Banner notice for an upcoming event."}
 {"jp": "角曲がりの一族", "en": "Bent-Horn Clan", "type": "faction", "about": "Katal's clan."}
 {"jp": "角曲がりの意志", "en": "Bent-Horn Will", "type": "name", "about": ""}
 {"jp": "角笛を吹き鳴らし 同盟に応えよ", "en": "Sound the Horn, and answer the alliance!", "type": "name", "about": ""}
@@ -15964,6 +16224,7 @@
 {"jp": "解放状態", "en": "Unlock Status", "type": "name", "about": ""}
 {"jp": "触れてから言いな", "en": "Touch Me First", "type": "name", "about": ""}
 {"jp": "触れる", "en": "Touch", "type": "name", "about": ""}
+{"jp": "言葉は要らない", "en": "No Words Needed", "type": "event encounter", "about": "Nameless shares a new sword insight under the moon."}
 {"jp": "言語", "en": "Language", "type": "name", "about": ""}
 {"jp": "言語設定", "en": "Language Settings", "type": "name", "about": ""}
 {"jp": "計算しない", "en": "Do Not Count", "type": "name", "about": ""}
@@ -15981,6 +16242,7 @@
 {"jp": "訓練不可", "en": "Can't Train", "type": "name", "about": ""}
 {"jp": "訓練効果絶大", "en": "Highly Effective Training", "type": "name", "about": ""}
 {"jp": "訓練場へ向かう", "en": "Head to the training ground", "type": "name", "about": ""}
+{"jp": "訓練後のひと休み", "en": "A Break After Training", "type": "tuning", "about": "Chiyo tuning of her catching her breath after training."}
 {"jp": "訓練用の草巻き", "en": "Training Straw Bundle", "type": "name", "about": ""}
 {"jp": "訓練開始", "en": "Start Training", "type": "name", "about": ""}
 {"jp": "託言の祭壇", "en": "Altar of Oracles", "type": "name", "about": ""}
@@ -16046,6 +16308,7 @@
 {"jp": "誇り高き", "en": "Proud", "type": "name", "about": ""}
 {"jp": "認証コードを送信", "en": "Send Verification Code", "type": "name", "about": ""}
 {"jp": "誓いの下に立ち", "en": "Standing Under the Oath", "type": "name", "about": ""}
+{"jp": "誓鼓の章", "en": "Chapter of the Oath Drum", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "誕生日", "en": "Birthday", "type": "name", "about": ""}
 {"jp": "誕生日のお祝い", "en": "Birthday Celebration", "type": "name", "about": ""}
 {"jp": "誕生日メールを受け取る", "en": "Receive a birthday mail.", "type": "name", "about": ""}
@@ -16091,6 +16354,7 @@
 {"jp": "調理系設備", "en": "Cooking Facilities", "type": "name", "about": ""}
 {"jp": "調理鍋", "en": "Cooking Pot", "type": "name", "about": ""}
 {"jp": "諦める", "en": "Give Up", "type": "name", "about": ""}
+{"jp": "諧楽の章", "en": "Chapter of Harmony", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "諸般の武芸", "en": "Martial Mastery", "type": "name", "about": ""}
 {"jp": "謎の『行商』と話す", "en": "Talk to the mysterious \"peddler\"", "type": "name", "about": ""}
 {"jp": "謎のキボ", "en": "Mysterious Kibo", "type": "name", "about": ""}
@@ -16116,6 +16380,7 @@
 {"jp": "謎解きの達人", "en": "Puzzle Master", "type": "name", "about": ""}
 {"jp": "謎解きダンジョン", "en": "Puzzle Dungeon", "type": "name", "about": ""}
 {"jp": "謎解きチーム", "en": "Puzzle Team", "type": "name", "about": ""}
+{"jp": "講武台", "en": "Martial Drill Platform", "type": "place", "about": "Training platform at Juxia Pass where the Starborn meets Xiaoyu disguised as a soldier."}
 {"jp": "識海の弦現を洞観する", "en": "Behold the Strings of the Sea of Consciousness", "type": "name", "about": ""}
 {"jp": "警備隊", "en": "Guard Corps", "type": "faction", "about": "Fleece's security force led by Sheriff Jils."}
 {"jp": "警告", "en": "Warning", "type": "name", "about": ""}
@@ -16173,6 +16438,7 @@
 {"jp": "貴族の悩み", "en": "A Noble's Troubles", "type": "name", "about": ""}
 {"jp": "貴重なお休みなんだから", "en": "It's Precious Time Off", "type": "name", "about": ""}
 {"jp": "買いものの極意", "en": "Secrets of Shopping", "type": "name", "about": ""}
+{"jp": "買いもの抽選", "en": "Shopping Lottery", "type": "event encounter", "about": "Bazaar lottery; Han Youyou wins the grand prize."}
 {"jp": "貿易商に芽生えし戦意", "en": "Merchant's Budding Fighting Spirit", "type": "name", "about": ""}
 {"jp": "資源不足", "en": "Insufficient Resources", "type": "name", "about": ""}
 {"jp": "資源交換", "en": "Resource Exchange", "type": "name", "about": ""}
@@ -16180,6 +16446,7 @@
 {"jp": "資質「天賦の才」", "en": "Potential: Natural Genius", "type": "game_mechanic", "about": "Top Kibo potential grade."}
 {"jp": "資金不足", "en": "Insufficient Funds", "type": "name", "about": ""}
 {"jp": "資金決済法に基づく表示", "en": "Notice Under the Payment Services Act", "type": "name", "about": ""}
+{"jp": "賞金3千万！", "en": "30 Million Prize!", "type": "event encounter", "about": "Morning Training Club poster."}
 {"jp": "賢くなったね", "en": "You've Gotten Smarter", "type": "name", "about": ""}
 {"jp": "質問する", "en": "Ask", "type": "name", "about": ""}
 {"jp": "質素・優良", "en": "Frugal · Fine", "type": "name", "about": ""}
@@ -16196,9 +16463,11 @@
 {"jp": "赤き幻影", "en": "Crimson Phantom", "type": "name", "about": ""}
 {"jp": "赤チシキ", "en": "Red Chishiki", "type": "name", "about": ""}
 {"jp": "赤晶弾", "en": "Red Crystal Shot", "type": "name", "about": ""}
+{"jp": "赤津", "en": "Akatsu", "type": "place", "about": "Capital of Qiyun; Chiyo attended school there after the peace."}
 {"jp": "赤焔の余燼", "en": "Embers of Red Flame", "type": "name", "about": ""}
 {"jp": "赤焰の轟撃", "en": "Crimson Flame Blast", "type": "name", "about": ""}
 {"jp": "赤牙", "en": "Red Fang", "type": "name", "about": ""}
+{"jp": "赤砂の蠍王", "en": "Scorpion King of the Red Sands", "type": "title", "about": "Ezio's self-styled title as the 'star' of the Red Scorpion Gang."}
 {"jp": "赤色炎光", "en": "Crimson Flame", "type": "name", "about": ""}
 {"jp": "赤蠍団", "en": "~Red Scorpion Gang", "type": "faction", "about": "Bandit gang (archers, thugs, brawlers, plunderers, mages) led in one squad by Ezio."}
 {"jp": "赤蠍団のメンバー", "en": "Red Scorpion member", "type": "character", "about": "Hired thugs; bring an uncontrollable large Kibo."}
@@ -16261,6 +16530,7 @@
 {"jp": "躍動する活力", "en": "Bounding Vitality", "type": "name", "about": ""}
 {"jp": "躍動せし雷轟", "en": "Surging Thunderclap", "type": "name", "about": ""}
 {"jp": "躍動の星湧", "en": "Star Surge of Vitality", "type": "name", "about": ""}
+{"jp": "身だしなみ", "en": "Grooming", "type": "tuning", "about": "Chiyo tuning: she re-ties her hair before returning to the Starborn's side."}
 {"jp": "身の安全を確保したいな", "en": "I Want to Stay Safe", "type": "name", "about": ""}
 {"jp": "身を以て範を示すⅠ", "en": "Lead by Example I", "type": "name", "about": ""}
 {"jp": "身を以て範を示すⅡ", "en": "Lead by Example II", "type": "name", "about": ""}
@@ -16639,6 +16909,7 @@
 {"jp": "迅雷の狩人", "en": "Swift Thunder Hunter", "type": "name", "about": ""}
 {"jp": "迅霆断岳", "en": "Swift Thunder Cleaver", "type": "name", "about": ""}
 {"jp": "迅風の矢", "en": "Swift Wind Arrow", "type": "name", "about": ""}
+{"jp": "迎福の宵語り", "en": "Evening Tales to Welcome Fortune", "type": "event", "about": "New-beginnings event of all-night storytelling."}
 {"jp": "近", "en": "Near", "type": "name", "about": ""}
 {"jp": "近くで夜になるのを待つ", "en": "Wait nearby until night", "type": "name", "about": ""}
 {"jp": "近くで小玉の行方を探す", "en": "Search nearby for Xiaoyu's whereabouts", "type": "name", "about": ""}
@@ -16655,11 +16926,16 @@
 {"jp": "返し刀試験", "en": "Counter Trial", "type": "name", "about": ""}
 {"jp": "返し技修行施設のレベルアップ", "en": "Counter Training Facility Level Up", "type": "name", "about": ""}
 {"jp": "返信者（星臨者）", "en": "Replier (Starborn)", "type": "name", "about": ""}
+{"jp": "返技", "en": "Counter", "type": "stat", "about": "Training stat in Chiyo's Festival of the Hunt event, alongside Iai, Mind's Eye and Foe-Taming; supporter bond perks raise how much of it training grants."}
+{"jp": "返技の修行", "en": "Counter Training", "type": "training action", "about": "Chiyo's training option for the Counter stat."}
+{"jp": "返技修行施設", "en": "Counter Training Facility", "type": "facility", "about": "Upgradable training facility in Festival of the Hunt."}
+{"jp": "返技試験", "en": "Counter Check", "type": "event check", "about": "Check unlocked when Chiyo's Counter stat reaches rank S."}
 {"jp": "迫りくる嵐", "en": "The Approaching Storm", "type": "name", "about": ""}
 {"jp": "迫り来る", "en": "Looming", "type": "name", "about": ""}
 {"jp": "迫り来る凶獣を撃退する", "en": "Fend off the approaching Fiends", "type": "name", "about": ""}
 {"jp": "迫り来る影", "en": "The Looming Shadow", "type": "quest", "about": "A quest that unlocks 'Bonds Sworn Beneath Blossoms'."}
 {"jp": "迫り来る災いの影", "en": "Shadow of Looming Calamity", "type": "name", "about": ""}
+{"jp": "迷える魔剣使い", "en": "Lost Demon-Blade Wielder", "type": "nickname", "about": "Rubina's name for Chiyo; later 'Honed Demon-Blade Wielder' (研ぎ澄まされし魔剣使い)."}
 {"jp": "迷ったときは改造だ", "en": "When in Doubt, Modify", "type": "name", "about": ""}
 {"jp": "迷子になったトランゴを探す", "en": "Find the lost Trango", "type": "name", "about": ""}
 {"jp": "迷子のアウラ", "en": "Lost Aura", "type": "name", "about": ""}
@@ -16711,6 +16987,7 @@
 {"jp": "追撃・2段目", "en": "Follow-Up: Hit 2", "type": "name", "about": ""}
 {"jp": "追撃・3段目", "en": "Follow-Up: Hit 3", "type": "name", "about": ""}
 {"jp": "追猟", "en": "Pursuit", "type": "status_effect", "about": "Thunder vulnerability."}
+{"jp": "追猟の章", "en": "Chapter of the Pursuit", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "追猟の翼", "en": "Pursuing Wings", "type": "name", "about": ""}
 {"jp": "追猟本能", "en": "Chasing Instinct", "type": "name", "about": ""}
 {"jp": "追跡", "en": "Track", "type": "name", "about": ""}
@@ -16806,6 +17083,7 @@
 {"jp": "進化教団女祭司 / 進化教団のボス", "en": "Evolution Cult Priestess / Evolution Cult Boss", "type": "character", "about": "Evolution Cult leaders who stole windmill Kibo as Aeolian substitutes"}
 {"jp": "進化教団宣教師", "en": "Evolution Cult Missionary", "type": "name", "about": ""}
 {"jp": "進化教団護教家", "en": "Evolution Cult Apologist", "type": "name", "about": ""}
+{"jp": "進奏の章", "en": "Chapter of the Advancing Song", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "進行中", "en": "In Progress", "type": "name", "about": ""}
 {"jp": "進行度報酬", "en": "Progress Rewards", "type": "name", "about": ""}
 {"jp": "進行度：", "en": "Progress:", "type": "name", "about": ""}
@@ -16908,6 +17186,7 @@
 {"jp": "運命の赤い糸", "en": "The Red Thread of Fate", "type": "name", "about": ""}
 {"jp": "運営戦闘シミュレーションシーン", "en": "Live Ops Battle Simulation Scene", "type": "name", "about": ""}
 {"jp": "運河沿いの町民に知らせに行く", "en": "Go warn the townsfolk along the canal", "type": "name", "about": ""}
+{"jp": "運糧道", "en": "Supply Road", "type": "place", "about": "Grain supply road of Juxia Pass; Guo Xiaobao escorted a supply train there during the fall."}
 {"jp": "過剰労働禁止", "en": "No Overwork Allowed", "type": "name", "about": ""}
 {"jp": "過去", "en": "Past", "type": "name", "about": ""}
 {"jp": "過去の幻影を調べる", "en": "Examine the vision of the past", "type": "name", "about": ""}
@@ -17037,6 +17316,7 @@
 {"jp": "金 ", "en": "Gold ", "type": "name", "about": ""}
 {"jp": "金の宝箱", "en": "Golden Chest", "type": "name", "about": ""}
 {"jp": "金儲けの秘伝書", "en": "Money-Making Secret Manual", "type": "name", "about": ""}
+{"jp": "金儲けの道", "en": "Path of Moneymaking", "type": "encounter category", "about": "Festival of the Hunt category."}
 {"jp": "金属の欠片1", "en": "Metal Fragment 1", "type": "name", "about": ""}
 {"jp": "金属の欠片2", "en": "Metal Fragment 2", "type": "name", "about": ""}
 {"jp": "金属の欠片3", "en": "Metal Fragment 3", "type": "name", "about": ""}
@@ -17084,14 +17364,17 @@
 {"jp": "釣り餌", "en": "Fishing Bait", "type": "name", "about": ""}
 {"jp": "釣具屋のラニに挨拶する", "en": "Greet Rani the tackle shop owner", "type": "name", "about": ""}
 {"jp": "鈍感なお嬢さま", "en": "The Oblivious Young Lady", "type": "name", "about": ""}
+{"jp": "鈴と願いを馳せて", "en": "Bells and Wishes Afar", "type": "item (mount/cosmetic)", "about": "Ancient star-crossing sleigh that trails golden stardust and carries endless presents; needs no feeding."}
 {"jp": "鉄の宝箱", "en": "Iron Chest", "type": "name", "about": ""}
 {"jp": "鉄の蹄", "en": "Iron Hooves", "type": "name", "about": ""}
 {"jp": "鉄壁", "en": "Iron Wall", "type": "name", "about": ""}
 {"jp": "鉄壁強化", "en": "Iron Wall Boost", "type": "name", "about": ""}
 {"jp": "鉄火の響き", "en": "Echo of Iron and Fire", "type": "name", "about": ""}
 {"jp": "鉄牙", "en": "Ironfang", "type": "name", "about": ""}
+{"jp": "鉄甲艦", "en": "Ironclad", "type": "vehicle", "about": "Roginia Federation armored warships that outclassed Qiyun's technology."}
 {"jp": "鉄製の花園の彫像", "en": "Iron Garden Statue", "type": "name", "about": ""}
 {"jp": "鉄輪の貴婦人", "en": "~Lady of the Iron-Wheeled", "type": "title_or_role", "about": "Title of Lord Helwen."}
+{"jp": "鉄鍋アーマー", "en": "Iron Pot Armor", "type": "item", "about": "Sponsor costume from an iron-pot seller."}
 {"jp": "鉱", "en": "Ore", "type": "name", "about": ""}
 {"jp": "鉱洞の出口", "en": "Mine Cave Exit", "type": "name", "about": ""}
 {"jp": "鉱洞上層-エディターマップ探索", "en": "Upper Mine Cave - Editor Map Exploration", "type": "name", "about": ""}
@@ -17138,6 +17421,7 @@
 {"jp": "錦朔 / 豊朔", "en": "~Bloom season / Harvest season", "type": "lore_concept", "about": "Seasons in the year cycle; 朔 is the year unit."}
 {"jp": "錦箱", "en": "Brocade Box", "type": "item", "about": "Zao Niang's box, catalyst of the Lost Realm."}
 {"jp": "錬金", "en": "Alchemy", "type": "name", "about": ""}
+{"jp": "錬金の秘術『投資』", "en": "The Alchemical Secret: \"Investment\"", "type": "event encounter", "about": "Chiyo's Master teaches her about investing Uni."}
 {"jp": "錬金台", "en": "Alchemy Table", "type": "name", "about": ""}
 {"jp": "錬金溶液瓶", "en": "Alchemy Solution Bottle", "type": "name", "about": ""}
 {"jp": "錬金炉", "en": "Alchemy Furnace", "type": "item", "about": "Furnace used in the Kibo growth ritual."}
@@ -17149,6 +17433,7 @@
 {"jp": "鍛冶屋のエンカクに挨拶する", "en": "Greet Enkaku the blacksmith", "type": "name", "about": ""}
 {"jp": "鍛冶屋のモモに挨拶する", "en": "Greet Momo the blacksmith", "type": "name", "about": ""}
 {"jp": "鍛冶屋へ向かう", "en": "Head to the blacksmith", "type": "name", "about": ""}
+{"jp": "鍛刀の名匠", "en": "Master Swordsmith", "type": "event encounter", "about": "Chiyo assists Leon while his apprentice is ill."}
 {"jp": "鍛造", "en": "Forging", "type": "name", "about": ""}
 {"jp": "鍛造の匠", "en": "Forging Artisan", "type": "name", "about": ""}
 {"jp": "鍛造の天性", "en": "Forging Knack", "type": "name", "about": ""}
@@ -17239,6 +17524,7 @@
 {"jp": "開花ミサイル", "en": "Bloom Missile", "type": "name", "about": ""}
 {"jp": "開花打撃", "en": "Bloom Strike", "type": "name", "about": ""}
 {"jp": "開運のお守り", "en": "Good Fortune Charm", "type": "name", "about": ""}
+{"jp": "開運のギフトボックス", "en": "Lucky Gift Box", "type": "item", "about": "Event reward box."}
 {"jp": "開錠ボタンを押す", "en": "Press the Unlock button", "type": "name", "about": ""}
 {"jp": "間章", "en": "Interlude", "type": "name", "about": ""}
 {"jp": "間章サンドボックス", "en": "Interlude Sandbox", "type": "name", "about": ""}
@@ -17246,6 +17532,7 @@
 {"jp": "闇", "en": "Dark", "type": "name", "about": ""}
 {"jp": "闇EX・属性耐性ダウン", "en": "Dark EX: Element RES Down", "type": "name", "about": ""}
 {"jp": "闇EX・崩壊", "en": "Dark EX: Collapse", "type": "name", "about": ""}
+{"jp": "闇に侵されし邪道", "en": "Darkness-Tainted Heresy", "type": "concept", "about": "Rubina's dismissal of Ezio's dirty tactics."}
 {"jp": "闇に潜む者", "en": "Lurker in the Dark", "type": "name", "about": ""}
 {"jp": "闇のアウラ", "en": "Dark Aura", "type": "name", "about": ""}
 {"jp": "闇のトーテム1", "en": "Dark Totem 1", "type": "name", "about": ""}
@@ -17314,6 +17601,7 @@
 {"jp": "防御塔の耐久度：", "en": "Defense Tower Durability:", "type": "name", "about": ""}
 {"jp": "防御弱化", "en": "DEF Weakened", "type": "name", "about": ""}
 {"jp": "防御破壊一撃", "en": "Defense-Breaking Blow", "type": "name", "about": ""}
+{"jp": "防御貫通", "en": "DEF Penetration", "type": "stat", "about": "Combat stat."}
 {"jp": "防御貫通アップ・中", "en": "DEF Penetration Up (Medium)", "type": "name", "about": ""}
 {"jp": "防御貫通アップ・大", "en": "DEF Penetration Up (Large)", "type": "name", "about": ""}
 {"jp": "防御貫通アップ・小", "en": "DEF Penetration Up (Small)", "type": "name", "about": ""}
@@ -17404,6 +17692,7 @@
 {"jp": "雨", "en": "Rain", "type": "name", "about": ""}
 {"jp": "雨が降ってきた", "en": "It Started Raining", "type": "name", "about": ""}
 {"jp": "雨のメロディー", "en": "Melody of Rain", "type": "name", "about": ""}
+{"jp": "雨中の剣技", "en": "Swordplay in the Rain", "type": "encounter", "about": "Foe-Taming training on slippery ground during a downpour."}
 {"jp": "雨爆弾", "en": "Rain Bomb", "type": "name", "about": ""}
 {"jp": "雪", "en": "Snow", "type": "name", "about": ""}
 {"jp": "雪の呪い", "en": "Snow Curse", "type": "name", "about": ""}
@@ -17452,6 +17741,7 @@
 {"jp": "雷元素の微粒子", "en": "Thunder Element Particles", "type": "name", "about": ""}
 {"jp": "雷元素の達人", "en": "Lightning Element Master", "type": "name", "about": ""}
 {"jp": "雷光なぎ払い", "en": "Lightning Beam Sweep", "type": "name", "about": ""}
+{"jp": "雷光のタマゴ", "en": "Lightning Egg", "type": "Kibo egg", "about": "Thunder egg that may hatch an Electrilly."}
 {"jp": "雷光線", "en": "Lightning Beam", "type": "name", "about": ""}
 {"jp": "雷光貫通", "en": "Lightning Pierce", "type": "name", "about": ""}
 {"jp": "雷冠の力", "en": "Thundercrown Power", "type": "name", "about": ""}
@@ -17543,6 +17833,7 @@
 {"jp": "霊の呼び声", "en": "Call of the Spirits", "type": "name", "about": ""}
 {"jp": "霊光狂閃", "en": "~Spiritlight Frenzy", "type": "status_effect", "about": "Light and crit damage buff."}
 {"jp": "霊光護体", "en": "Spirit Light Ward", "type": "name", "about": ""}
+{"jp": "霊奏の章", "en": "Chapter of Spirit Song", "type": "stage", "about": "Stage of War Song of the Spirits."}
 {"jp": "霊妙の星流", "en": "Star Stream of Mystery", "type": "name", "about": ""}
 {"jp": "霊子経験値素材", "en": "Spirit Particle EXP Material", "type": "name", "about": ""}
 {"jp": "霊晶の実", "en": "Spirit Crystal Fruit", "type": "name", "about": ""}
@@ -17793,10 +18084,12 @@
 {"jp": "風秘める翼", "en": "Wings Hiding the Wind", "type": "name", "about": ""}
 {"jp": "風精の烈風", "en": "Wind Sprite Gale", "type": "name", "about": ""}
 {"jp": "風縛の煙", "en": "Wind-Binding Smoke", "type": "name", "about": ""}
+{"jp": "風翼のタマゴ", "en": "Windwing Egg", "type": "Kibo egg", "about": "Wind egg that may hatch a Griffa."}
 {"jp": "風翼の猛撃", "en": "Windwing Assault", "type": "name", "about": ""}
 {"jp": "風舞", "en": "~Wind Dance", "type": "status_effect", "about": "ATK stacks."}
 {"jp": "風語", "en": "Wind Whisper", "type": "name", "about": ""}
 {"jp": "風語 / 風の息吹", "en": "Wind Whisper / Breath of Wind", "type": "status_effect", "about": "Symphoria's stacking buff."}
+{"jp": "風語のトーテム", "en": "Windspeech Totem", "type": "totem", "about": "A Charlulu totem."}
 {"jp": "風語るトーテム", "en": "Windspeaker Totem", "type": "name", "about": ""}
 {"jp": "風車の危機を解決する", "en": "Resolve the Windmill Crisis", "type": "name", "about": ""}
 {"jp": "風車の管理者", "en": "Windmill Keeper", "type": "name", "about": ""}
@@ -17945,6 +18238,7 @@
 {"jp": "骨取りの名手", "en": "Bone-Fetching Expert", "type": "name", "about": ""}
 {"jp": "高", "en": "High", "type": "name", "about": ""}
 {"jp": "高いところの宝箱を開ける", "en": "Open the treasure chest up high", "type": "name", "about": ""}
+{"jp": "高くつく修行", "en": "Costly Training", "type": "encounter", "about": "Chiyo copies a Chen street act of flipping with a porcelain plate on her head."}
 {"jp": "高らかな勝利・爍", "en": "Resounding Victory: Shuo", "type": "name", "about": ""}
 {"jp": "高らかな勝利・蛍", "en": "Resounding Victory: Firefly", "type": "name", "about": ""}
 {"jp": "高らかな勝利・輝", "en": "Resounding Victory: Shine", "type": "name", "about": ""}
@@ -17969,36 +18263,46 @@
 {"jp": "高級ファイター", "en": "Advanced Fighter", "type": "name", "about": ""}
 {"jp": "高級木製工芸品", "en": "Premium Wooden Crafts", "type": "name", "about": ""}
 {"jp": "高級狩猟", "en": "~High-Class Hunting", "type": "event", "about": "Journey events unlocked by Hunting Passes in Lost Forest."}
+{"jp": "高級狩猟許可証", "en": "High-Class Hunting Pass", "type": "event item", "about": "Hunting permit with a rescue service included, required to hunt the treasure-guarding Kibo of the Lost Forest."}
 {"jp": "高級皮革工芸品", "en": "Premium Leather Crafts", "type": "name", "about": ""}
 {"jp": "高級鏡鉄工芸品", "en": "Premium Mirror Iron Crafts", "type": "name", "about": ""}
 {"jp": "高速代謝", "en": "Fast Metabolism", "type": "name", "about": ""}
 {"jp": "高速治療", "en": "Rapid Healing", "type": "name", "about": ""}
 {"jp": "高速飛行", "en": "High-Speed Flight", "type": "name", "about": ""}
 {"jp": "高電圧", "en": "High Voltage", "type": "name", "about": ""}
+{"jp": "高額報酬！即日即金！", "en": "Big Pay! Cash Same Day!", "type": "event encounter", "about": "A crumpled job flyer on a tree."}
 {"jp": "髪", "en": "Hair", "type": "name", "about": ""}
 {"jp": "髪型", "en": "Hairstyle", "type": "name", "about": ""}
 {"jp": "髪色1", "en": "Hair Color 1", "type": "name", "about": ""}
 {"jp": "鬼の手", "en": "~Oni's Hand", "type": "skill", "about": "Chiyo's summoned hand that attacks with her."}
 {"jp": "鬼人", "en": "Oni", "type": "people_or_race", "about": "Race of Chiyo."}
+{"jp": "鬼手", "en": "Oni's Hand", "type": "skill element", "about": "Chiyo's follow-up attacker, which consumes Hellfire stacks."}
 {"jp": "鬼火", "en": "Wisp", "type": "status_effect", "about": "Dark DoT."}
 {"jp": "鬼火の息", "en": "Wisp Breath", "type": "name", "about": ""}
 {"jp": "鬼火付着", "en": "Wisp Attach", "type": "name", "about": ""}
 {"jp": "鬼火爆発", "en": "Wisp Explosion", "type": "name", "about": ""}
 {"jp": "魂の声が響く場所", "en": "Where Soul Voices Echo", "type": "name", "about": ""}
+{"jp": "魂の影", "en": "Hun Shade", "type": "skill element", "about": "Greater soul-shadows summoned by the coffin's Third Form."}
 {"jp": "魂の還る場所 自由の地よ", "en": "Place where souls return, land of freedom!", "type": "name", "about": ""}
 {"jp": "魂は結びつく", "en": "Souls Intertwine", "type": "name", "about": ""}
 {"jp": "魂引き", "en": "Soul Pull", "type": "name", "about": ""}
 {"jp": "魂火の呪符を獲得する", "en": "Obtain the Soulfire Talisman", "type": "name", "about": ""}
 {"jp": "魂燃の袈裟", "en": "Soulburn Slash", "type": "name", "about": ""}
 {"jp": "魂魄安寧", "en": "Souls at Rest", "type": "name", "about": ""}
+{"jp": "魄の影", "en": "Po Shade", "type": "skill element", "about": "Lesser soul-shadows summoned by Lan Xiangzi's coffin in its Initial and Second Forms."}
 {"jp": "魅惑のステップ", "en": "Enchanting Steps", "type": "name", "about": ""}
 {"jp": "魅惑的な", "en": "Enchanting", "type": "name", "about": ""}
 {"jp": "魏峻嶺", "en": "Wei Junling", "type": "name", "about": ""}
+{"jp": "魔剣の咎を負いし者", "en": "Bearer of the Demon Blade's Sin", "type": "nickname", "about": "Another of Rubina's names for Chiyo."}
+{"jp": "魔剣使い", "en": "Magic Swordswoman", "type": "title", "about": "Rubina's name for Chiyo."}
 {"jp": "魔力の伝声筒", "en": "Magic Speaking Tube", "type": "name", "about": ""}
 {"jp": "魔力耐性", "en": "Magic Resistance", "type": "name", "about": ""}
 {"jp": "魔女", "en": "~Witch", "type": "title_or_role", "about": "Gondolo rumor name for Rubina."}
+{"jp": "魔導の創造主", "en": "Creator of Magitech", "type": "nickname", "about": "Part of Rubina's long epithet, which Chiyo recites in full."}
+{"jp": "魔導太刀", "en": "Magitech Tachi", "type": "item", "about": "Rubina's powerful but recoil-heavy invention."}
 {"jp": "魔導技術", "en": "~magitech", "type": "lore_concept", "about": "Federation technology fairies loathe; Fleece's ships run on magic power instead."}
 {"jp": "魔導炉", "en": "~Magitech Reactor", "type": "item", "about": "Federation precision engine."}
+{"jp": "魔導銃", "en": "Magitech Gun", "type": "weapon", "about": "Federation firearm; children argue whether it beats a sword."}
 {"jp": "魔晶核", "en": "~Magic Crystal Core", "type": "item", "about": "Rosian airship power source converting wind karma from the Air Sac."}
 {"jp": "魔法の鍬物語集", "en": "Magic Hoe Tales", "type": "name", "about": ""}
 {"jp": "魔法ダメージ", "en": "Magic DMG", "type": "name", "about": ""}
@@ -18104,6 +18408,7 @@
 {"jp": "鼓舞", "en": "Inspire", "type": "name", "about": ""}
 {"jp": "鼓舞の穀粒", "en": "Inspiring Grain", "type": "name", "about": ""}
 {"jp": "鼻に触れる", "en": "Touch its nose", "type": "name", "about": ""}
+{"jp": "龍儀の封箱・蘇生", "en": "Dragon Rite Sealed Box: Revival", "type": "item", "about": "Reward box item."}
 {"jp": "龍儀の封箱・霊枢", "en": "Dragon Rite Sealed Box: Spirit Pivot", "type": "name", "about": ""}
 {"jp": "龍紋のユニ", "en": "Dragon Crest Uni", "type": "name", "about": ""}
 {"jp": "龍紋の石碑を調べる", "en": "Examine the dragon-crest stele", "type": "name", "about": ""}

@@ -408,3 +408,195 @@
   - Dur Run; Mount Trials (Surge/Soar/Torrent); Kibo pairing.
   - Hide-and-seek (Rubina, Fumo, Kelly, Ozzie, Abby); Umii/Cabbird in pots.
   - Windmill Crisis / Great Windmill; Armaro's Challenge.
+
+## Added 2026-12-21
+
+- **A Request for Rare Materials**: A woman developing a new medicine asks the Starborn for help. The rare material she needs drops only from Kibo deep in the Dragonkin Ruins. Trusting the Starborn's strength against those Kibo, she asks them to gather it in her place and thanks them for their constant help.
+
+- **A Medicinal Experiment**: Inspired by the Starborn, Luruka tried making medicinal cuisine that fused herbs and food, and it was badly received. The Starborn's Veggie Meatballs, made with Nono's doubanjiang and New Moon Potatoes, were a hit instead.
+
+- **Mitty's Memory of the Peachy**: While lost, Mitty remembered helping her father rescue an injured Peachy. Her father told her the Peachy returned to the sky because it had met her.
+
+- **Arrow Towers for the Wedges**: The Charlulu villagers joined in building the defense line around the Sacred Tree Wedges. With their help two arrow towers went up, and the valley gained a sense of unity and hope.
+
+- **Seekrid Watches Through the Scale**: In the dream, Seekrid learned Rudalis's true identity and sighed, recalling how her former subordinate had defended the Oracle Castle with her. Judging the Starborn's nerve sound, she resolved to watch their battle through the dragon scale.
+
+- **Rudalis's Last Wish**: Cornered and dying, Rudalis asked the Starborn to show him the dragon scale once more. Seekrid's form appeared from it and erased his body with her own hand, and dawn returned to the valley.
+
+- **Night at the Windmill Tower**: While sheltering at a windmill tower with the peddler Rabin, the Starborn found Lily gazing into the distance alone. They talked about the purpose of their journeys, agreeing to keep walking and searching even without knowing what lies at the end.
+
+- **Traps of the Lan Family Village**: In the mine, Lumi gleefully opened an untouched chest and set off a trap. A cage fell on the party at a Chen stele covered in graffiti, and a great bell dropped from a dead-end chest without hurting anyone, apparently ghostly attempts to scare intruders away. Lily's holy light felled the fake ghosts, who turned out to be Xiaoyu and Han Youyou.
+
+- **Shine's Pepe Candy Secret**: Shine told Shal there is no secret to Pepe Candy: it is only Pepe and sugar, and the real secret is to taste every delicious thing. He gave her the shop's full tasting set.
+
+- **Glittering Adventures**: As she fell asleep after her rehab meal, Abby remembered the storybook about a little dragon unlike the others seeking friends who did not fear it, and wondered whether it ever found its answer. The Starborn told her everyone can find their own answer, and she slept peacefully.
+
+- **Abby's Gift at Karmana Lake**: Abby takes the Starborn to the shore of Karmana Lake and gives them a sparkling present, wishing they can always be together. Tired from play, she falls asleep, and the Starborn promises always to find her at hide-and-seek and never leave her alone again.
+
+- **Xiaoyu in Disguise**: At the Adventurers' Guild the Starborn spots a woman with a familiar tail: Xiaoyu in disguise, posting a request. They follow her out of town, where she explains it concerns her old friend Zao Niang, who served at Juxia Pass fifty moons ago with someone she loved. Zao Niang wished she had never tied that bond, so Xiaoyu resolves to find the source of her sorrow.
+
+- **The Road to Juxia Pass**: At Renyang Pass, guards say Juxia Pass, once a rear base against the Fiends, was destroyed and sank underground. The old gardener Paul, a survivor rescued by his Kibo, shows them the way in. In the ruins they find a box matching Zao Niang's brocade box, wrapped in an Ill Bond, and Xiaoyu's Illusory Realm of the Lost swallows them both.
+
+- **The New Recruit**: In the past Juxia Pass, the Chief Instructor mistakes the Starborn for a new recruit and puts them through training. The Starborn wins recognition as a contender for the garrison's 'Great Hero' title. They befriend the kind, hungry recruit Guo Xiaobao and sneak to the kitchen for food.
+
+- **Peach Blossom Cakes**: Xiaobao is caught stealing Zao Niang's peach blossom cakes, and Xiaoyu's attempt to stop their meeting backfires. At night Xiaobao rams a peach tree to gather blossoms to make amends and finds the injured Kibo Xiaotao. He trips in the kitchen in a burst of petals, which wins Zao Niang's heart, and Xiaoyu leaves sadly, sensing the bond is fated.
+
+- **Half a Moon Later**: Snow falls, and half a moon passes overnight in the illusion. The Starborn drills the recruits until the Chief Instructor is called to the front. Zao Niang now loves Xiaobao, who has gone out on patrol; Xiaoyu finds him alive after Fiends kill his comrades, and vows to protect the bond rather than interfere.
+
+- **The Fall of Juxia Pass**: Fiends breach the pass, and Xiaobao is killed protecting Zao Niang on the supply road. Xiaoyu reverses the illusion and is caught in the Ill Bond's vortex, but the Starborn follows a thread of fate from their own hand to pull her out. They repel the Fiends with the soldiers, yet an earthquake still sends Xiaobao over the cliff, and Zao Niang's grief collapses the realm.
+
+- **Paul Is Xiaobao**: Back in reality the brocade box's Ill Bond is gone. Paul's familiar Kibo reveals he is the amnesiac Xiaobao, who remembers only the fall, the Kibo that saved him and cake crumbs in a dark cave. He and Zao Niang reunite, and at Homesong Marsh Xiaoyu tells her past and credits the Starborn's encouragement.
+
+- **The Shopping List Mystery**: On a shopping run, Shine already knows the candy is for Lumi, Lyudmila pushes 'Karma and Words', and 'Jiang Li' already knows the list and flees. Following her to the Lost Forest with Xiaoyu, the Starborn catches a peddler handing smuggled Xiaotao and Peach Jelly to the Red Scorpion Gang and fights them off. At night at Homesong Marsh Xiaoyu dances with the rescued Kibo, until the Starborn realizes they have forgotten something important.
+
+- **The Sleepwalking Hoe Solved**: Lyrica's hoe vanishes and holes appear around the village, so Lumi drags the Starborn into the search. They find Katal asleep at the village edge: she took an old hoe she found to practise farming every night after combat training, too shy to ask the busy Lyrica. Lyrica forgives her and teaches her the Blessing Stone, and Uru sniffs the storage jar to help find the stones.
+
+- **Alliance and Spitehorn (summaries)**: The Starborn tells the Chief about the Evolution Cult, and he sees an alliance with the Wingfolk, bought with farm-made food, as their hope. Faridah identifies the attacking bird as Spitehorn, puts the Wingguard on top alert and descends into the valley with the Starborn. Meanwhile Terara rouses the grieving Mitty underground by challenging her to see who downs Spitehorn first.
+
+- **Tower of Heaven (summary)**: Following star-sand phantoms, the party learns that the ancient dragonkin remade their own bodies with Sunya. At the summit a voice draws the Starborn into a dream where Seekrid acknowledges them and gives them the scale.
+
+- **Chiyo Trains with Friends**: In Festival of the Hunt, Rubina insists on training with Chiyo for 'friendship and bonds' and demonstrates Infinite Bullets: Starhail Scatterbloom. Xiaoyu is drawn by bonds to help, and Han Youyou comes to cheer after Chiyo humbly studies Chen customs. Shal, Shiroro and Nameless teach counters, deduction and subduing foes, while Chiyo works odd jobs to pay down the damage she causes.
+
+- **Hunt Quests of the Festival**: The Adventurers' Guild keeps posting hunt quests: the Demon of Blaze and Lava, the One-Eyed Behemoth, the Great Nine-Tailed Fox at Melt Lake, a Sturdy Great Beast, a Howapo dodging test, costumed Scrain and a dancing Poniro. Chiyo takes them on, using Mind's Eye, Foe-Taming and Counter.
+
+- **Training Montage**: Chiyo trains blindfolded at the Lost Forest's edge, splits Suimitsuka, draws against the Melt Lake waterfall, cuts vines without hurting flowers, and copies a Chen plate-balancing act. She then studies the waterfall, swaying wheat, a vine-choked tree and a sea of clouds, and gains insight into Iai, Counter, Foe-Taming and Mind's Eye.
+
+- **The Debtors' Society**: Chiyo joins the Lifelong Debtors' Mutual Aid Society. Members report their monthly spending and share thrift tips, and the society crowns a 'Star of Debt'.
+
+- **The Half-Price Swindle**: A market stall's half-price goods turn out to be junk, and the Hell Oni Mask had been trying to warn Chiyo. When Shiroro cracks down on shady vendors, the Mask spots the swindler; he is caught and made to sign for tenfold compensation. The 'compensation' is also junk, which the Master turns into a recycling business or Shiroro converts into cash.
+
+- **The Master's Lessons**: Seeing Chiyo cram every day with training, her Master (the Starborn) takes her on outings to rest, teaches her investing and seeking sponsors, and treats her to dinner at Meimei House. Walking behind the Master, Chiyo quietly keeps a petal from their shoulder in her handkerchief. She blushes through the Sweet Pair Set dishes.
+
+- **Rubina's Inventions**: Rubina tells Chiyo all she lacks is cool move names, then builds her a junk-firing training machine (Infinite Bullets: Starhail Scatterbloom), a 'Blade Song' speaker, an auto-drawing device and a Magitech Tachi. Chiyo chooses honest practice, and Rubina declares her a worthy rival.
+
+- **Ezio's Spice-Shop Trick**: Chiyo wrecks a spice shop while hunting. Ezio tries to dump his own breakages on the pile, but Chiyo or Shiroro catches him.
+
+- **Shiroro's Mind's Eye Lessons**: Shiroro trains Chiyo's observation with a warehouse memory test and a tail of a Red Scorpion member who meets a black-clad group. She also poses a blizzard-lodge poisoning mystery, then offers Chiyo a salaried sheriff's job and the Exemplary Citizen medal.
+
+- **Nameless's Teachings**: Nameless holds a wordless moonlit lesson that baffles the Starborn. She hands Chiyo bundles of secret manuals, some of which are actually romance guides, and stands motionless in the rain, though only because her hat is waterproof. Chiyo and Nameless also perform a stage fight for Romimi's Colorful Parade Troupe.
+
+- **Training with Shal**: At Fergut's martial exhibition Chiyo spars with Shal, whose raw strength beats technique. Shal teaches night-market strategy, credits her strength to eating, and suggests smashing walls in tight spaces as long as you budget for compensation.
+
+- **Repaying Damages**: Chiyo repairs a shop sign, which ends up upside down and is praised as art, as well as a flowerbed, a vineyard trellis, event fences that become the 'Monument to Entropy', and Shine's candy shelf. She also draws children to Shine's shop with sword forms.
+
+- **Get-Rich Schemes**: Chiyo tries a Morning Training Club contest, invests in Black's Kibo bath service and Edo's pickle stall, and falls for a 'Conqueror King' scam letter. She answers a recruitment note and uncovers a gang tunneling to Fleece's vault, and she prays to the 'Lady Celestial Fox'.
+
+- **Odd Jobs Around Fleece**: Chiyo runs deliveries for Jeff and Meimei House and street-performs fruit-cutting. She dices vegetables for Federica, assists Leon at the forge, and demonstrates techniques to the mercenary Log. She also wears sponsor costumes of a doughnut and iron-pot armor while hunting.
+
+- **Terara's Survival Lessons**: Hearing of Chiyo's debts, Terara teaches her bare-handed fishing and leaf shelters. Chiyo ends up soaked both times, and the Starborn offers to treat her instead.
+
+- **Mischievous Kibo Hunts**: Chiyo deals with Bomark dynamite-fishing at Melt Lake, a Carabecco crushing festival decorations, Piad scaring people from crates, angry Howapo shedding fluff into Meimei House, Homilow waking Karen at dawn, and a gassy Gururu. Marsha and Maple thank her for being the most diligent hunter in many moons.
+
+- **The Sleepy Gururu**: A Gururu's gas puts the tournament hunters to sleep. Chiyo either cuts a gap in the hypnotic zone with a quick draw, or circles upwind to subdue it. If she fails, she yawns and collapses into her Master's arms.
+
+- **Snack Thieves**: Waokki snatch Pepe Candy, pumpkin bread and cheese sticks from thirty watching children. Chiyo recovers mostly crumbs, and the delighted children crown her 'Snack Reclamation King'. If she trips on a fruit peel instead, the Waokki's mocking somersaults make the children laugh, which is a blessing in disguise.
+
+- **Trouble at Owen's Ranch**: Carabecco peck the ranch lawn bare, and a Monya tries to set Owen's drying hay alight with its head flame. Chiyo stuns or frightens the Carabecco and douses or grabs the Monya. Owen bows and rewards her with fruit, though a clumsy attempt can send a clod of turf into his face.
+
+- **Costumed Kibo and Sweet Thieves**: A Downybrinny takes one bite of every sweet at Grace's supply station and steals Xiaoyu's snack. Chiyo lures it away with a plate or snags its spinning ears. At the Guild, a prankster Meefon scares the Kibo dressed as Fiends, wilting Maple's ears, until the Hell Oni Mask's scary face or a back-of-the-blade tap humbles it.
+
+- **Dung, Scarecrows and Paint**: The Red Scorpion Gang pays Chofuko in fruit for their dung; Chiyo plugs her nose with Kumonowata and clears them out. She scares an unruly Otamit by leading it to a fire-tailed Melarid, picks the breathing Scark out of a row of scarecrows, and finds the 'Demon of Blaze and Lava' is Gourmank throwing red-paint water balls.
+
+- **Fake Monsters of the Tournament**: The 'One-Eyed Behemoth' is a costume crammed with Kibo, and the 'Great Nine-Tailed Fox' is a Downybrinny with seven cloth tails tangled in its ears, which Chiyo gently unties. The 'Sturdy Great Beast' is a Carabecco stuck on Han Youyou's Chen stilts, which Chiyo rescues. She also hunts Howapo without collecting fluff, consoles a crushed Scrain with a gift, and matches a Poniro's dance steps.
+
+- **Lessons from Daily Life**: Chiyo learns from books bought at Lyudmila's stall, practises plate-balancing in the Chen style, and cuts thorns without hurting flowers. She trains her footing in a downpour and peels Aple skins thin as cicada wings, then offers to share one with her Master.
+
+- **Part-Time King**: Chiyo works so hard at odd jobs that the neighbours dub her 'Part-Time King' and raise her pay. Market vendors, moved that she works five jobs while training and breaking equipment, teach her repairs and give her a tool set.
+
+- **Too-Good-to-Be-True Books**: Following her house motto 'there is gold in books', Chiyo eyes a get-rich book. The Starborn finds it is nonsense, and the outraged stallkeeper slips her a thank-you. A thrift book proves genuinely useful.
+
+- **The Barter Chain**: Refusing to profit from others' sentiment, Chiyo trades Tina a pen for a Kibo bookmark, gives Jennifer the bookmark for an amethyst bracelet, and swaps the bracelet with Pariri for a crystal ball that recalls her home seas. She gives the ball to her Master, who quietly cuts her debt by a large amount.
+
+- **Debtors' Society Meetings**: Members share their hardships: Brenda's family lives in a wagon after Rare Ore Gambling, Aira's grandmother buys junk discount goods, and Carol's grandfather spent everything chasing Master Yang's course. Thrift reports and coupon strategies follow, and Chiyo is unanimously elected 'Star of Debt'.
+
+- **The Chen Peddler Huaigu**: Chiyo helps the robbed Chen peddler Huaigu with rice balls or 5,000 Uni. He later sends a letter from Chen with a gem, which she keeps or sells.
+
+- **Lessons at Meimei House**: At dinner with her Master, Chiyo studies the Wensi Tofu knifework and a waiter who flings eight plates to their tables. An elf guest who claims to be the Hakuon heir teaches her to carve meat. Her technique improves, but her wallet empties.
+
+- **Leaves and Feathers**: After cutting falling leaves, Chiyo pays Owen for Carabecco feathers to practise on, leaving several birds bald.
+
+- **Lost Forest Treasure Maps**: With Hunting Passes, Chiyo follows a series of treasure maps marked with a 'strong foe', past Greyny, Chofuko, a clingy Starmy, Homy, Waokki snares, Clodime herds, Otamit, fog, a hungry Melarid, brawling Karabird, swamps, a Kronek, rockfalls and rivers. Treasures include a Chen chest with Pammy footprints holding a picture-book kung fu manual (sold to a Chen bookseller), a sign reading 'Treasure here' over a bag of Uni, Fergut's Conqueror King book, an empty jeweled chest and a golden chest that rescue Kibo carry off. When she fails, rescue Kibo carry her out.
+
+- **The Burnt Manual**: On Maple's map, Chiyo helps Waver build a dam and Mustiva perfect a hut, then puts out a smoldering leaf fire, possibly set by a Kibo, at the very spot where a secret manual was buried. The grateful Kibo give her shells containing pearls, and Maple hands her a new map.
+
+- **Life-Reaping Three-Headed Shark**: A Mailjark Chiyo evades on a river crossing returns with two friends as the 'Life-Reaping Three-Headed Shark' and chases her while her ankle is twisted. She escapes with dust, tripping or rhythm tricks, or waits on a boulder until dark.
+
+- **Lyrica's Big Dream**: A quest series opens: little Lyrica has a big dream and asks the Boss to help make it come true.
+
+- **The Book of the Great War**: Romimi tells the Starborn where Chiyo is, and Chiyo invites them to Rosk's bookstore. Rosk recommends a costly book on a great war between a Qiyun swordsman and a wolf yokai. Chiyo's haggling, learned from Federica, ends absurdly: the back cover reads 'free copy'. The Starborn buys it for her, and while reading at the Audi Winery she learns that a Yokai Merchant and a great yokai are coming from Qiyun, and resolves to challenge it.
+
+- **Waterfall Training**: Chiyo trains at Melt Lake and picks a waterfall as her training ground. Feeling stuck, she follows the book's method of meditating under the falls, with the Starborn beside her, and senses a new level. After sparring, the Starborn encourages her.
+
+- **The Yokai Market's 'Great War'**: At the Yokai Market the pair find Shiroro and Korokoro helping set up; the two Pammy hurry off mysteriously. With a Schnelf they use smoke and roars to scare challengers away. Chiyo takes the charge as an accepted challenge and defeats the Schnelf, then learns the legendary war was only Schnelf staring each other down over a sapling until the elder fell asleep. Consoled by the Starborn, she sees her growth is real.
+
+- **The Floating Blade**: Maple tells of an old Qiyun sword that floated up and attacked its owner without leaving a wound, and the Starborn takes the case. Chiyo hurries past, denies the rumor, and promises to protect everyone. Back in the plaza, the Starborn feels piercing killing intent.
+
+- **The Possessed Ronin**: Outside Fleece, a ronin woman wielding a sword controls Fiends and attacks; the blade seeks the 'peak of martial arts' and wants the Starborn as its new vessel. Chiyo joins and drives it off. The weakened woman is taken to the Sanatorium.
+
+- **Chiyo's Clumsy Tailing**: The next day the Starborn notices Chiyo following them, superb with a sword but hopeless at tailing, and leads her around the shops. Confronted, she changes the subject to her money troubles, and the Starborn proposes she find better-paying work.
+
+- **Temp at the Parade Troupe**: With the Starborn as her guarantor and 'manager', Chiyo answers the Colorful Parade Troupe's call for temporary cast, but she is lost among the energetic Pammy and her skills fail. Troupe leader Romimi gives a second chance. Exploring the troupe reminds Chiyo of the school festivals back home, and she marvels that no one fears her sword. They repel a Fiend that attacks the troupe, and Romimi hires her as 'temporary temporary staff'.
+
+- **Magatsumaru Takes Ezio**: The cursed blade Magatsumaru appears before Red Scorpion boss Ezio. At the waterfall Chiyo tells the Starborn about cursed blades and the Oni's past. Magatsumaru moves only at night; when Oborokage trembles, they find a possessed Ezio. His underlings beg him to come back, and he fights the blade's hold long enough for the pair to strike it from his hand.
+
+- **The Barrier of the Warring Age**: Magatsumaru's released power drags them into a barrier recreating Qiyun's war-torn era. The blade fights with the techniques of Oni it has devoured, including Chiyo's former teacher, and mocks her as livestock tamed by an illusion of peace. Only Oborokage's 'Unbinding' can break the barrier; hearing a voice that once haunted her, Chiyo finally draws it.
+
+- **Promises Kept**: The victims recover at the Sanatorium, and Chiyo prepares to hand the blade's fragments to the Guild. Citing her house motto, she plans to stay and earn money to repay the peddler for the destroyed blade. The Starborn had already bought the blade out so that debt would not hinder her blade-hunting mission, which she will no longer walk alone.
+
+- **The Reed Field and the Grudge Oni**: In a reed field outside Fleece, Chiyo tells how she was shunned for being Oni and hopes to open a new path for her people beside the Starborn. Her stone-on-the-chest street act, with Lumi helping, is wrecked when an overworked Trango goes frenzied. Fed and given better work, the Trango releases a black mist the pair trail to the Lost Forest. There the Grudge Oni fails to draw resentment from Chiyo, who is only glad to perform beside the Starborn, and she cuts it down, including in the Void Between Worlds.
+
+- **The Loan**: Chiyo wrecks Red Scorpion goods while proving Oborokage for a hunt poster, and they demand 50,000 Uni. The Starborn, now called 'Master', talks it down to 3,000, pays it, and introduces her to a loan with interest.
+
+- **The Fiend Hunter Tournament**: The tournament commemorates the first lord's slaying of Fiends around Fleece. The winner gets 1,000,000 Uni and a Handbook of Insights by past adventurers. Having found how shallow her training was after drawing Oborokage against Magatsumaru, Chiyo enters to master it.
+
+- **Ghost of Runaway Kibo**: On opening day, frenzied Kibo from the Guild venue flee wrapped in banners like a giant ghost. Chiyo draws Oborokage, loses all strength and faints, letting them escape. Maple awards points for the clue, a stall owner demands 20,000 Uni for slashed goods, and the Starborn covers it. Later Chiyo stops the Kibo and Maple gives the pair all the 'Ultimate Fiend' points, to the gang's outrage.
+
+- **The World-Destroying Demon**: An old man tells children how the first lord slew a world-destroying demon on his second expedition. The 'demon', a stray Flameraga from the Lost Forest, appears behind him. Chiyo cuts it down and collapses, hailed as a true hero. The vendor waives the damages, but Chiyo insists on paying from a wallet already emptied, and the Starborn steps in.
+
+- **The Final Expedition**: As the bells ring, frenzied Kibo disrupt the hunt and a Sunya-tainted Raikaumo charges the Red Scorpions. Unwilling to endanger bystanders, Chiyo draws Oborokage anyway and hears a dream voice asking whether she will bear House Minamoto's fate. She wakes to learn she was unanimously named champion; the prize and handbook are hers, though the handbook's 'reasons to fight' turn out to be nonsense.
+
+- **Fergut's Joint Training**: Fergut pays well for a live-blade 'joint training' to show the spirit of Old Eldenland's knights. Shiroro breaks it up and arrests him for inciting a brawl, after earlier all-night banquets and a march through the wheat fields. Chiyo realizes that receiving blows means reading each opponent's intent and style.
+
+- **The King's Colosseum**: Chiyo proposes a dueling arena with Fergut, who names it the 'King's Colosseum'. The Starborn's clickbait flyers draw crowds, then a frenzied Raikaumo, which Chiyo stops with one stroke. After the third bell Fergut is arrested again for inciting armed fighting, and Old Eldenland's 'shocking secrets' stay untold.
+
+- **Gun Versus Sword**: Two children ask Rubina and Chiyo to settle whether gun or sword is faster. Chiyo hesitates and loses, too embarrassed to shout the move name Rubina invented. Practising in the forest, she learns to roar 'Ultimate Blaze Frenzy! Starfall Flash!', which all Fleece now knows as her secret technique. She proves the sword faster within ten paces, defeats another frenzied Raikaumo, and recites Rubina's full epithet in thanks.
+
+- **Training with Nameless**: Nameless offers hunt points to train with Chiyo. The Starborn has them act in the troupe play 'The Sword Princess and the Seven Pammy', then take gardening jobs and swap work sites daily. Both improve fast, and their pay clears the debt. The Starborn admits the plan was only to help them recover their daily rhythm after Magatsumaru.
+
+- **The Last Day**: On the final expedition, fleeing gang members report a Qiyun warrior holding off a monster; Chiyo and the Starborn join Nameless and slay it. Nameless concedes and hands over the points, crediting Chiyo's true master. Chiyo can now sheathe Oborokage, and the Starborn treats everyone to dinner, with Rubina noting the four now share a path.
+
+- **Ezio's Stolen Prey**: Chiyo, Rubina, Nameless and Fergut compete for a Fiend, and Ezio blinds them with dirt from a Chofuko's rear and steals the kill. He boasts of his intel on each rival. Chiyo asks him what other weaknesses she has, and he leaves her the lesson that even dried Trango dung makes tinder. She takes it as the essence of Mind's Eye: finding hidden strengths and flaws.
+
+- **Fergut Framed**: With frenzied Kibo increasing and Fergut missing, Ezio's underlings steal another kill. Ezio reveals he had underlings read Fergut fake Conqueror King orders while he was drunk, which goaded him into staging a plaza duel tournament and getting arrested by Shiroro. Ezio's parting line about Pepe seeds gives Chiyo a new insight: a fight is decided long before the blade is drawn.
+
+- **The Suspicious Underling**: Chiyo turns Ezio's own dirt trick on an ambushing underling and senses the uneasy aura coming from him. Ezio accuses the underling of sabotage, since he has been missing from the nightly Pepe Candy roll call, but irritated Kibo break up the confrontation. Chiyo suspects the Evolution Cult and heads to Fleece to tell her Master.
+
+- **The Missing Champion**: On the final expedition, mercenaries and rivals notice the favorite is absent, and Rubina, Nameless, Fergut and Ezio search for Chiyo. Ezio steps into a trap. Blood, foul smells and signs of the Evolution Cult lead deeper into the Lost Forest.
+
+- **The Grape Woman's Ring**: The cornered underling begs for help. He had only meant to unleash dangerous prey to win the tournament for Ezio, but a woman dressed like a big grape gave him a wish-granting ring that created frenzied Kibo. They broke out and stampeded toward the hunting ground. Chiyo puts everyone's safety above the prize and has him lead them there.
+
+- **Victory in the Forest**: Chiyo cleanly draws and sheathes Oborokage to fell the beast as the third bell rings. Maple, sent by worried mercenaries, declares her champion for protecting the townsfolk, and the rivals agree. Ezio slips away, chased by something biting his backside.
+
+- **A Lesson in Money**: While Chiyo tails the Starborn badly, she spends on purchases she can't afford, and she admits her savings have fallen to 603 Uni after she broke a stall. The Starborn lectures her on competitiveness and cash flow. Chiyo dubs them 'Teacher' and, despite asking countless preparatory questions, takes the Parade Troupe job.
+
+- **Chiyo's Confession**: The Starborn finds Chiyo practising unsuccessfully with her horns revealed, and she tells them the Oni's history and that her clan forged ninety-nine cursed blades. Magatsumaru is one of them: an antique dealer held it and raised his price to 10 million Uni the more she warned him. She admits that letting it slip from her watch was her fault.
+
+- **Chiyo's Explanation**: Chiyo explains that Magatsumaru controls its wielders through desire and now wants the Starborn as its next host. She admits she tailed the Starborn both to protect them and to use them as bait. The Starborn reveals they had taken a Guild request to find the old sword, and the two agree to hunt it together. Chiyo shows that Oborokage senses other cursed blades, but she cannot draw it because her resolve is weak.
+
+- **Night Hunt in the City**: After nightfall Oborokage trembles toward Fleece's streets. There they find Ezio possessed and raving that he will become the Bandit King, while his underlings refuse to abandon him. After they defeat him, Magatsumaru speaks: the true 'yokai' is human desire, and the Oni forged blades like it to fulfill their own endless wants. It then traps the pair in its war-torn barrier.
+
+- **Chiyo Reveals Her True Form**: Chiyo recalls her father handing her Oborokage, whose essence is 'Unbinding', and urging her to open a new era. She confesses that she was once shunned for showing her Oni power to save a friend. She then reveals her horns, and the Starborn calls her beautiful and promises to support her as her 'capable manager'. In tears, she draws the blade.
+
+- **Aftermath at the Sanatorium**: Ezio, under orders to rest for months, insists he is the Red Scorpion Gang's star and swears revenge. Nameless explains that she sought strength because her former lord was defeated by the Oni. Fleece's lord pardoned her, since she had been controlled by the blade. She will stay in Fleece and one day challenge Chiyo again.
+
+- **The 100,000-Uni Blade**: At the Guild, Chiyo means to return the shattered blade and honor her 10-million-Uni promise, but Maple says the dealer has already sold it. The Starborn reveals they bought it themselves: with Shiroro threatening to arrest the dealer for trading dangerous weapons, they haggled him down to 100,000 Uni, and they offer to carry the debt. Chiyo now calls them 'Master' and starts a savings plan.
+
+- **Kageemon's Farewell**: Freed from Magatsumaru, the spirit of Chiyo's old master Kageemon praises her stroke and her resolve to draw Oborokage. He calls himself a rusted blade left behind by the old era and urges her to walk her path with the Starborn. Then he fades, and Chiyo prays that his soul reaches home.
+
+- **School Days in Akatsu**: Chiyo plans to return to her school in Akatsu once her mission is done. There she had been student council president until revealing her Oni power isolated her. Peace in Fleece showed her the new path her father spoke of. Under the moon she wishes such nights for her home.
+
+- **Haiku in the Rain**: Caught in a sudden shower, Chiyo takes the Starborn's advice to treat it as training too. She composes a short verse about fleeting dew and passing rain, and the Starborn praises it.
+
+- **Night at the Yokai Market**: Chiyo guides the Starborn through the one-night Yokai Market. She likens the fear people feel toward yokai to the fear the Oni face. The Starborn calls the place cute and says they want to face Chiyo seriously, which flusters her.
+
+- **The Boulder Act and the Grudge Oni**: For their stone-breaking act, the Starborn has Lumi shield them in exchange for cake money. A Trango, overworked and cheated of its fish pay by a greedy employer, goes frenzied. After the employer is made to pay, Meimei House adopts the Trango. Its black mist leads to the Grudge Oni, which feeds on petty envy in Red Scorpion members, a child and Kibo. It cannot find resentment in Chiyo, and she cuts it down.

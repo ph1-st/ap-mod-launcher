@@ -1,7 +1,8 @@
 # One English translation, owned by the launcher
 
 Status (December 2026): all four steps done; published in 1.0.0, the lore book and the
-two-step pipeline in the launcher with 1.0.1.
+two-step pipeline in the launcher with 1.0.1. Database 2026.12.21.1 covers the game as of
+its update of 2026-12-21.
 
 ## Goal
 
@@ -138,6 +139,16 @@ missing lines are about 182,000 characters.
   the lore book first), review, `tools/merge_translation.py local.jsonl --lore
   lore-local.jsonl --version ...` (the lines into the database, the readings into
   `lore/`), push.
+- The game updates of 2026-12-09 and 2026-12-21 (game content 35620693) brought 4,520 new
+  game lines. Claude Opus 5.5 read them into the lore book (305 new names in the glossary,
+  95 scenes, new characters and world) and translated them with it, the way Translate
+  missing lines does (ph1st's `lorebook/tools/launcher_update.py` runs the launcher's own
+  functions with smaller reading requests and four translation requests at a time), for
+  $39.08. Version 2026.12.21.1 has them (status `machine`): game text 80,812 of 80,812
+  Japanese lines, and all menus, start-up messages and account screens.
+- Until then the scan listed the lines the database marks `skip` (its developer labels) as
+  missing, so every Translate missing lines sent them again: 3,993 of that update's 8,761
+  lines. Now they count, and are listed, with the labels (`textscan.coverage`).
 
 ## Step 3: in-game mode with our DLL (done)
 
@@ -204,6 +215,8 @@ quote brackets 「」『』 left in 81 English lines, was fixed in version 2026.
 - Today's missing lines (about 182,000 characters): about $5-15.
 - One full re-translation (75,000 lines): about $80 (Batches) to $160.
 - A game patch (about 2,000 lines): $2-5.
+- The December 2026 updates, done as the launcher does it (4,520 new lines read into the
+  lore book and translated, with 3,993 skipped labels sent again, see Step 2): $39.08.
 - Building the Japanese part of the lore book once: about $20-40.
 - Live: about 1 cent per line, plus about 20 cents for the first request of a session.
   Google Translate and DeepL are free within their limits; a local model costs

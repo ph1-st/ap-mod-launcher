@@ -1294,3 +1294,325 @@
 - **Tutorial guide (にゃ):** probably Maple.
 - **Fleece (フリス):** the city-state, not a character.
 - **Anima selector "Vow of Woven Time":** the Animas Call of the Spirits (Luruka), Secret of the Kitchen (Moren), Feelings Taking Wing at Night (Shal), Beneath the Azure Sky (Faridah), Secret Rite Beneath the Moon (Rubina), Dream of a Thousand Moons (Lan Xiangzi), Thorough Cleaning! (Cathbelle; proposed).
+
+## Added 2026-12-21
+
+### Shal (シャル)
+- In Chiyo's Festival of the Hunt event, her supporter perks raise stat gains from training and add extra "Counter" gains.
+- At higher Bond Levels she grants the Fateful Chance "Knight's Promise" (騎士の約束), which further increases Counter gains (attribution inferred from the perk name).
+
+### Tushan Xiaoyu (塗山小玉)
+- As a supporter in Chiyo's event, she also adds extra "Counter" gains.
+- Her Fateful Chance "Celestial Fox's Wisdom" (仙狐の心得) raises the rate at which Bond Points are earned.
+
+### Seekrid (シークリッド)
+- The new narration refers to Seekrid as 彼女 (she) throughout (lines 238, 239, 258). This contradicts the lore book's 'his'. Flag it, and follow the source pronoun in these lines.
+- She was at first unwilling to get involved. Learning what Rudalis had become, she sighed sorrowfully and chose to watch the Starborn's fight through the scale.
+
+### Rudalis (ルダリス)
+- His dying wish was to see Seekrid's dragon scale once more.
+
+### Morphore and Vespervamp (モルフォーレ / ナイトフォール)
+- Narration calls them 彼女たち (female).
+- Once beaten, they dropped their taunting and begged pitifully for forgiveness, and Lumi let them go.
+
+### Mitty (ミィティ)
+- As a child she helped her father save an injured Peachy.
+- She once ate a tasty red berry alone so the Starborn wouldn't misunderstand.
+
+### Terara (テララ)
+- Luruka's language elixir had no effect on her, so she resolved to learn the Common Tongue from Symphoria.
+- She and Uru seem to prefer Sprout Valley to the luxury of the Lord's Manor.
+
+### Abby (アビィ)
+- She mistook Ral's Finwolf for an instructor too; her dragon aura froze it in fear, and she decided it was a coward.
+- Ral ended her training at once when she said she would go all out.
+- She gave Luruka's Special Medicinal Cuisine to Terara and kept the grilled meat for herself.
+- She misses Lors Lains' ores and the days she played alone.
+- She says she found her own 'sparkle' (ピカピカ) in the dream.
+
+### Lily (リリィ)
+- She defeated the fake ghosts Xiaoyu and Han Youyou with her holy light.
+- She recalls that cave-ins in Fleece's mines are very rare.
+
+### Han Youyou (寒悠悠)
+- Flavor line: she always believed treasure would leap into her pocket of its own accord.
+
+### Shal (シャル)
+- Tuning 'Bearing a Glorious Name' voice line: a gentle bedside reassurance that no nightmare can come while she is there.
+
+### Rubina (ルビーナ)
+- Tuning 'Unfinished Orange Verse' voice line: she invites the Starborn to help design her next work and boasts she is not easily satisfied.
+
+### Pale Gold Oni (薄金鬼)
+- In Chiyo's event it moves about anxiously when it wants to warn Chiyo of something important.
+
+### Minamoto Chiyo (源千代)
+- Only those the sword acknowledges can draw Oborokage, a symbol of House Minamoto. She refused a collector who wanted to buy it, and its power startled her the first time she drew it.
+- She studies training manuals hoping to challenge a 'legendary great yokai'.
+- On a trip home she talked with her mother under the blooming garden cherry, where she learned tea ceremony moons ago. She invites the Starborn to visit next spring for her herbal tea.
+- Character quest: 'Sword Hunt on a Hazy Moonlit Night'.
+- Her event Master teaches her to rest, invest and seek sponsors. In her event she breaks a candy shelf, a vineyard trellis and event facilities, which adds to her debt.
+
+### Nameless (名無し)
+- Line 363 refers to Nameless as 彼女 (she), contradicting the lore book's 'himself' and 'Sir Nameless'. Flag this and follow the source.
+- Collects secret manuals on travels; trains standing still in the rain.
+
+### Katal (カタル)
+- She was the hoe's 'sleepwalker': she took an old hoe from the roadside and practised farming at night. Lyrica then taught her the Blessing Stone.
+
+### Lyrica (リリカ)
+- Thought she had been too strict with her hoe.
+- Plans her own agricultural fair and recruits all of Sprout Valley.
+
+### Guo Xiaobao / Paul (郭小宝 / ポール)
+- Recruit at the pass; found the injured Xiaotao while gathering peach blossoms.
+- As Paul he remembers only being saved by a Kibo and surviving in a cave on cake crumbs.
+
+### Zao Niang (灶娘)
+- Kept a brocade box from her time at Juxia Pass.
+- Lamented that she should never have tied the bond.
+
+### Chief Instructor (大教官)
+- Mistook the Starborn for a reporting recruit and later let them run the drills.
+
+### Ezio (エツィオ)
+- Claims he takes money but never lives.
+- Pays for his underlings' blunders even if it costs him his Pepe Candy.
+- Calls his tournament tricks 'tactics'.
+
+### Rubina (ルビーナ)
+- Gives hunt targets grandiose names as a memory aid.
+- Builds inventions to help Chiyo's iai.
+
+### Shiroro (シロロ)
+- Event supporter perks raise Xiaoyu's starting Magic Power.
+- Learns deduction from classic mystery novels; cracks down on shady stalls.
+
+### Moren (モーレン)
+- Kit: her Counter grants 'Gleam'. Her ultimate consumes Thunder and Wind Sigils, then resets her other skills.
+- Rushes to see a limited-time sword exhibition.
+
+### Shal (シャル)
+- Kit: her 6th hit grants 'Valor', enabling a thrown-lance second charged form.
+
+### Lan Xiangzi (蘭香子)
+- Her coffin summons Po Shades, and Hun Shades in its Third Form.
+
+### Komugi (コムギ)
+- Accepts that her family expects much of her as Fleece's heir.
+
+### Fergut (フェルグット)
+- Holds martial exhibitions to spread the Conqueror King's deeds in Fleece.
+
+### Marsha (マーシャ)
+- Tournament figure who notices more prankster Kibo than in past tournaments.
+
+### Log (ログ)
+- Mercenary impressed by Chiyo's movement; offers to pay for lessons.
+
+### Owen (オーウェン)
+- Old rancher drying hay on a sunny day.
+
+### Mira (ミラ)
+- Tournament entrant injured on a rock.
+
+### Leon (レオン)
+- His apprentice falls ill, so he hires Chiyo as a temporary helper.
+
+### Minamoto Chiyo (源千代)
+- In Festival of the Hunt she calls the Starborn 師匠 ("Master"). She keeps a petal from the Master's shoulder in her handkerchief and blushes through the couples' set meals.
+- She writes down daily lessons in a notebook and gives her experiences names, Rubina-style. The Starborn wonders how the head of House Minamoto will feel reading her letters.
+- Thrifty to a fault. She once got cheaper whetstone work at Leon's forge, and she worries more about Oborokage's upkeep than about skipping meals.
+
+### Hell Oni Mask (獄鬼面)
+- Chiyo's companion Kibo in the event.
+- Circles anxiously to warn her of scams, and erupts in anger or celebration ("Fooo—fooo" laugh).
+- Shiroro nearly arrested it for arson.
+
+### Nameless (名無し)
+- Line 426 again uses 彼女 (she).
+- Her "Foe-Taming" manuals include romance guides such as "How to Make Your Crush Notice You".
+- Wears a waterproof broad hat.
+
+### Shiroro (シロロ)
+- Runs on short legs.
+- Offers Chiyo a salaried sheriff's post and awards her the "Exemplary Citizen" medal.
+
+### Shal (シャル)
+- Doesn't find her lance heavy.
+- Thinks eating a lot makes her strong.
+- Expert on night-market routes and on pairing salty with sweet.
+
+### Rubina (ルビーナ)
+- Argues with Chiyo over whether guns beat swords.
+- Calls Chiyo her worthy rival (好敵手).
+
+### Marsha (マーシャ)
+- Rina is her best friend; it is unclear whether this is the island Rina.
+
+### Han Youyou (寒悠悠)
+- Won the special prize in a market lottery.
+
+### Komugi (コムギ)
+- Introduces Chiyo to shop owners willing to sponsor her.
+
+### Minamoto Chiyo (源千代)
+- House Minamoto mottos she quotes: 「書中に黄金あり」 ("there is gold in books") and 「失敗は成功の礎なり」 ("failure is the foundation of success"). She also heeds her Master's 「急いては事を仕損じる」 ("haste makes waste").
+- Refuses to exploit others' sentiment in trades. Gives her Master a crystal ball whose swirling crystal recalls her home seas.
+- Earns the titles "Part-Time King", "Snack Reclamation King" and "Star of Debt".
+- Carries dried meat and rice balls, and knows cat's-cradle knots.
+
+### Owen (オーウェン)
+- Gardener and rancher whose Carabecco, Chofuko and hay Chiyo protects. Sells her Carabecco feathers for training.
+
+### Grace (グレイス)
+- Guards the tournament's sweets supply station.
+
+### Han Youyou (寒悠悠)
+- Introduces Chen 'stilts' to the hunters; a Carabecco gets stranded on them.
+
+### Lyudmila (リュドミラ)
+- Runs a book stall and digs out old books for Chiyo.
+
+### Tina (ティナ) / Jennifer (ジェニファー)
+- Tina's late grandmother owned a pen identical to Chiyo's.
+- Jennifer's lost pet Kibo looked like the bookmark; she trades her amethyst bracelet for it.
+
+### Pariri (パリリ)
+- Says her cards led her to Chiyo.
+
+### Fergut (フェルグット)
+- Eagerly buys the complete set of "Shocking! 99 Untold Secrets of the Conqueror King".
+
+### Huaigu (槐谷)
+- Finely dressed Chen peddler, robbed in Fleece; repays Chiyo with a gem sent from Chen.
+
+### Brenda / Aira / Carol (ブレンダ / アイラ / キャロル)
+- Debtors' Society members:
+  - Brenda's father lost the family smithy to Rare Ore Gambling; the family lives in a single wagon.
+  - Aira's grandmother is addicted to dubious discount buys.
+  - Carol's grandfather bankrupted the family chasing a Kibo master's course.
+
+### Moren (モーレン)
+- Probably the elegant elf diner at Meimei House who calls such carving trivial for the Hakuon heir and teaches Chiyo to carve meat.
+
+### Lyrica (リリカ)
+- Quest series "little Lyrica has a big dream".
+
+### Minamoto Chiyo (源千代)
+- Kit upgrades are six 'Steps'. Her Star Flash Skill and fully charged attacks give extra Hellfire; Hellfire raises her Crit Rate and Dark DMG; after a Star Zenith Skill she refills 6 Hellfire and her normal attack restarts from the 3rd hit.
+- Loves reading to calm her mind and buys books at Rosk's. Considers grooming the basis of serious training.
+- Can now draw Oborokage at will (first while shouting 'Ultimate Blaze Frenzy! Starfall Flash!'). Early on, drawing it drains her until she faints; by the end she can sheathe it.
+- Was shunned for being Oni and wants to open a new path for the Oni. Her former teacher was devoured by Magatsumaru.
+- Becomes champion of the Fiend Hunter Tournament after felling a frenzied Raikaumo.
+- Her mission is hunting cursed blades. House motto 一諾千金.
+- Her dorm talk hints her obsession is becoming tied to the Starborn.
+- Calls Rubina by her full epithet; once calls the Starborn 'Brightest Star of the Night Sky' in Rubina's style.
+
+### Magatsumaru (禍津丸)
+- Qiyun cursed blade that possesses wielders (a ronin woman, then Ezio) seeking 'the peak of martial arts'. Active only at night; emits Sunya waves.
+- Holds the souls of the Oni it devoured and recreates Qiyun's war-torn era in a barrier. Despises the peace of the new world.
+
+### Grudge Oni (怨鬼)
+- Yokai that gathers the resentment of mistreated beings (an overworked Trango) and controls them from the Lost Forest.
+
+### Pale Gold Oni (薄金鬼)
+- Unlike ordinary Hell Oni Masks, its true body dwells in ornate pale-gold armor, the relic of a Minamoto house elder who fearlessly remonstrated with his lord. Enshrined after his death, the armor is a symbol of 'righteousness'.
+
+### Nameless (名無し)
+- Calls herself 某 and calls Chiyo 千代殿. Pays Chiyo in hunt points to train with her and does topiary as 'garden design'. Too fixated on winning; concedes the final contest.
+
+### Ezio (エツィオ)
+- Self-styled 'Scorpion King of the Red Sands'. Possessed by Magatsumaru, he resisted it for his devoted underlings, who call him 兄貴 / 親分.
+
+### Romimi (ロミミ)
+- Leader (団長) of the Colorful Parade Troupe; hires Chiyo as 'temporary temporary staff'.
+
+### Fergut (フェルグット)
+- Arrested twice by Shiroro: for noisy 'King's banquets', a march that trampled wheat fields, and inciting brawls. Writes clickbait-style flyers about the Conqueror King.
+
+### Rubina (ルビーナ)
+- Full epithet: 'Legendary-class Weapon Artist of the Federation, Supreme Radiance Illuminating This World, Great Creator of Magitech'. Coached Chiyo with incantations and the move name.
+
+### Lucy (ルーシー) / Walter (ウォルター)
+- Children listening to an old storyteller's tale of the first lord.
+
+### Shal (シャル)
+- Starbirth Festival outfit 'Pilgrimage of the Starry Night': she offers the Starborn a gift and hopes to stay by their side always.
+
+### Lyrica (リリカ)
+- Event 'Lyrica's Grand Plan': to hold her own agricultural fair, she asks all of Sprout Valley and the Starborn for materials.
+
+### Minamoto Chiyo (源千代)
+- Calls the Starborn 先生 "Teacher" (and 我が師) in her story quest, distinct from 師匠 "Master" in the event.
+- Further house mottos: 「一切万物、皆これ剣たり」 ("All things in creation are blades"), 「抜刀は一瞬、養刀は千日」 ("The draw takes an instant; tending the blade, a thousand days"), 「敗北を認め、勝利に至る」 ("Admit defeat to reach victory").
+- Recurring Mind's Eye metaphors: "Trango dung" (hidden strengths and flaws) and "Pepe seeds" (outcomes decided before the draw).
+- Hides her horns and suppresses her power to pass as an ordinary person.
+- Her mother trained her by blowing in her ear to test her breathing.
+- Learned dance as well as flower arranging. Hosted and performed iai at the first School Festival held at a Qiyun school.
+- Calls Yuki Island, not Qiyun, her home: an isolated island some call a prison. Her mission is to free it from the past's shackles by gathering the scattered cursed blades and returning them to Qiyun for disposal.
+- Savings fell to 603 Uni.
+- Uneasy with Pammy small talk.
+- Hit the Starborn in a sparring bout, sending them to the Sanatorium for bandages.
+
+### Ezio (エツィオ)
+- Gathers intel on rivals and steals kills with tricks such as a sling load of Chofuko-rump dirt.
+- Framed Fergut with fake Conqueror King orders.
+- Comes to respect Chiyo as an equal.
+- Fled the forest while a Kibo bit his backside.
+
+### Loyal Red Scorpion Member (忠実な赤蠍団のメンバー)
+- Ezio's underling. A grape-dressed woman of the Evolution Cult gave him a ring that frenzied Kibo; he lost control of them.
+
+### Rubina (ルビーナ)
+- A neat freak (潔癖症), per Ezio.
+- Gives everyone battle names.
+- Insists she and Chiyo are destined rivals who team up only against frenzied Kibo.
+
+### Nameless (名無し)
+- With hat and mask on she can barely see and locates foes by sound.
+- Refuses to be called 姉御 ("sis").
+
+### Fergut (フェルグット)
+- Wept and believed Ezio's forged royal command, leading to his arrest.
+
+### Romimi (ロミミ)
+- Tests applicants by their 'Pammy Meter'.
+- Offers temporary staff meals, lodging, Pepe Candy and afternoon tea.
+
+### Boubou (ボウボウ)
+- Parade Troupe member who claims 65,636 secret arts, all built on two or three basics.
+
+### Korokoro (コロコロ)
+- Helped the Yokai Merchants because they brought many Qiyun Kibo.
+
+### Minamoto Chiyo (源千代)
+- Was student council president at her school in Akatsu. Using her Oni power in public to save a friend got her shunned, so in Fleece she hid her horns.
+- Her father taught her that good and evil exist only in the heart, and that Oborokage cuts away all karma; its essence is 'Unbinding'.
+- After the Magatsumaru affair she calls the Starborn 師匠 ("Master"). She vows to repay the 100,000 Uni the Starborn paid and plans to return to school after her mission.
+- Composes haiku-like verse and calls herself unworthy of a warrior's daughter.
+
+### Starborn ({playerName})
+- Calls themself Chiyo's 'capable manager' (敏腕マネージャー).
+- Secretly took a Guild request to search for the old sword. Bought Magatsumaru's remains for 100,000 Uni.
+
+### Magatsumaru (禍津丸)
+- Says it only grants the power to fulfill a host's own desire. Wants the Starborn's body so it can become 'the strongest weapon'.
+
+### Kageemon (影衛門)
+- Chiyo's former master, devoured by Magatsumaru; calls Chiyo 千代さま.
+
+### Nameless (名無し)
+- Her former lord was defeated by the Oni, and she has sought strength ever since to overcome them.
+- Pardoned by Fleece's lord. Will stay in Fleece to atone and plans to challenge Chiyo one day.
+
+### Ezio (エツィオ)
+- Dreams of being the Bandit King. His underlings' creed with him is 'die together'.
+- Hospitalized for months after the possession. The nurse (probably Anais) scolds him.
+
+### Lumi (ルミィ)
+- Shielded the Starborn with wind during the boulder act in exchange for cake money, then lost it all.
+
+### Shiroro (シロロ)
+- Helped force down the dealer's price by threatening arrest for trading dangerous weapons.
